@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T17:47:25.589Z",
-  "date": "2026-11-27",
+  "generatedAt": "2026-11-28T16:34:47.267Z",
+  "date": "2026-11-28",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -32,7 +32,7 @@
     {
       "title": "Introducing the Anthropic Cyber Mission",
       "source": "Anthropic News",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -43,13 +43,36 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
+    {
+      "title": "datasette-charts 0.4a0",
+      "source": "Simon Willison",
+      "date": "2026-11-27",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an exp...",
+      "tags": [
+        "Claude"
+      ],
+      "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp"
+    },
+    {
+      "title": "datasette-mcp 0.4",
+      "source": "Simon Willison",
+      "date": "2026-11-27",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+      "tags": [
+        "MCP",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -211,32 +234,6 @@
         "Models"
       ],
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ecf6fcd5b73dc5eb-efs-figure1-v10b.png"
-    },
-    {
-      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24",
-      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
-      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
-      "tags": [
-        "Dev Tools",
-        "Multimodal",
-        "Models"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/ai-model-768x432.jpg"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "OpenAI News",
-      "date": "2026-11-24",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "tags": [
-        "ChatGPT",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill"
     }
   ],
   "candidates": [
@@ -249,19 +246,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-11-27"
+          "date": "2026-11-28"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-11-27"
+          "date": "2026-11-28"
         },
         {
-          "title": "Quoting Jack Despain Zhou",
+          "title": "datasette-charts 0.4a0",
           "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-          "date": "2026-11-26"
+          "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+          "date": "2026-11-27"
         }
       ]
     },
@@ -274,7 +271,7 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-11-27"
+          "date": "2026-11-28"
         },
         {
           "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -287,6 +284,19 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "datasette-mcp 0.4",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+          "date": "2026-11-27"
         }
       ]
     },
@@ -394,19 +404,6 @@
           "source": "Azure Blog",
           "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
           "date": "2026-11-17"
-        }
-      ]
-    },
-    {
-      "label": "Multimodal AI product workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-          "date": "2026-11-11"
         }
       ]
     }
