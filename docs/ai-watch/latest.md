@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-11-28
+# Daily AI maintenance report — 2026-11-29
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -21,18 +21,20 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-11-28
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-11-28
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-11-28
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Security** — Anthropic News · 2026-11-28
+- **Security** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/security
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-11-28
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/cyber-verification-program
-- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-11-28
+- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-11-29
   https://www.anthropic.com/news/barclays-scales-claude
+- **Code-driven AI illustrations are more useful than images from dedicated image models** — Simon Willison · 2026-11-28
+  https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 - **datasette-charts 0.4a0** — Simon Willison · 2026-11-27
   https://simonwillison.net/2026/Nov/27/datasette-charts/
 - **datasette-mcp 0.4** — Simon Willison · 2026-11-27
@@ -85,8 +87,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/business/customer-stories/clay-plugins-openai
 - **Three LLM inflection points in twelve months** — Simon Willison · 2026-11-24
   https://simonwillison.net/2026/Nov/24/llm-inflection-points/
-- **GPT 6.2 Astra Solves a Historical Mystery** — Simon Willison · 2026-11-24
-  https://simonwillison.net/2026/Nov/24/astra-historical-mystery/
 - **Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI** — Ars Technica AI · 2026-11-23
   https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/
 - **Issue statuses and repository boards are in public preview** — GitHub Changelog · 2026-11-23
@@ -186,11 +186,11 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
