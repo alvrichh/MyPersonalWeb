@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T20:45:10.782Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-02T05:19:38.809Z",
+  "date": "2026-12-02",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -32,7 +32,7 @@
     {
       "title": "Introducing the Anthropic Cyber Mission",
       "source": "Anthropic News",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -43,13 +43,184 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
+    {
+      "title": "Targeted organization model rules are closing down",
+      "source": "GitHub Changelog",
+      "date": "2026-12-01",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted o...",
+      "tags": [
+        "Copilot",
+        "Models"
+      ],
+      "image": "https://blog.github.com/changelog-social/deprecations.jpg"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": "Google DeepMind",
+      "date": "2026-12-01",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "source": "Hugging Face",
+      "date": "2026-12-01",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "source": "MIT Technology Review AI",
+      "date": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "source": "MIT Technology Review AI",
+      "date": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840"
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "tags": [
+        "Agents",
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900-768x432.jpg"
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "tags": [
+        "Agents",
+        "Dev Tools",
+        "Automation"
+      ],
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/earth-with-satellite-768x432.jpg"
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "tags": [
+        "Agents",
+        "Dev Tools"
+      ],
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing-768x432.png"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI News",
+      "date": "2026-12-01",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "source": "Simon Willison",
+      "date": "2026-12-01",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this Decemb...",
+      "tags": [
+        "Multimodal"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+    },
+    {
+      "title": "ty 1.0",
+      "source": "Simon Willison",
+      "date": "2026-12-01",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lin...",
+      "tags": [
+        "ChatGPT"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/1/ty/"
+    },
+    {
+      "title": "Quoting Josh Dunsterville",
+      "source": "Simon Willison",
+      "date": "2026-12-01",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by S...",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "source": "The Verge AI",
+      "date": "2026-12-01",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from ear...",
+      "tags": [
+        "Models"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "source": "The Verge AI",
+      "date": "2026-12-01",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "source": "The Verge AI",
+      "date": "2026-12-01",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny ...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -61,189 +232,6 @@
         "Agents"
       ],
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "source": "Ars Technica AI",
-      "date": "2026-11-30",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "tags": [
-        "Claude",
-        "Models"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
-    },
-    {
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "source": "AWS Machine Learning",
-      "date": "2026-11-30",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single ...",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/REVBLOG-1352-1.png"
-    },
-    {
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "source": "GitHub AI & ML Blog",
-      "date": "2026-11-30",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "tags": [
-        "Agents",
-        "Copilot",
-        "Dev Tools"
-      ],
-      "image": "https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559"
-    },
-    {
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "source": "GitHub Changelog",
-      "date": "2026-11-30",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation an...",
-      "tags": [
-        "Copilot",
-        "Automation",
-        "Models"
-      ],
-      "image": "https://github.com/user-attachments/assets/3b19c419-c7ad-4164-ab01-1c2e2360cbfc"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "source": "Google AI Blog",
-      "date": "2026-11-30",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "tags": [
-        "Agents",
-        "Gemini"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "source": "Google AI Blog",
-      "date": "2026-11-30",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "tags": [
-        "Gemini",
-        "Models"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "source": "Hugging Face",
-      "date": "2026-11-30",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "source": "Hugging Face",
-      "date": "2026-11-30",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Multimodal",
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "source": "MIT Technology Review AI",
-      "date": "2026-11-30",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense...",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png"
-    },
-    {
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-30",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
-      "tags": [
-        "Agents",
-        "Dev Tools",
-        "Automation"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-tech-blog-post-training-vlm-csi-nemotron-600x338-5983241.gif"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "source": "OpenAI News",
-      "date": "2026-11-30",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "tags": [
-        "Agents",
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "source": "OpenAI News",
-      "date": "2026-11-30",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "tags": [
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "source": "The Verge AI",
-      "date": "2026-11-30",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legi...",
-      "tags": [
-        "Claude",
-        "Models"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "source": "Simon Willison",
-      "date": "2026-11-29",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in...",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Claude",
-        "Dev Tools"
-      ],
-      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "source": "Simon Willison",
-      "date": "2026-11-28",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea...",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ],
-      "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
     }
   ],
   "candidates": [
@@ -256,19 +244,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-11-30"
+          "date": "2026-12-02"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-11-30"
+          "date": "2026-12-02"
         },
         {
-          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "date": "2026-11-29"
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+          "date": "2026-11-30"
         }
       ]
     },
@@ -281,19 +269,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-11-30"
+          "date": "2026-12-02"
         },
         {
-          "title": "Amazon takes another shot at productivity software, this time with AI agents",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-          "date": "2026-11-30"
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "date": "2026-12-01"
         },
         {
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "date": "2026-11-30"
+          "title": "Building the next cognitive network",
+          "source": "MIT Technology Review AI",
+          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -303,22 +291,47 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Targeted organization model rules are closing down",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+          "date": "2026-12-01"
+        },
+        {
           "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "source": "GitHub AI & ML Blog",
-          "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "date": "2026-11-30"
         },
         {
-          "title": "Automation and more in GitHub Copilot for JetBrains",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "source": "GitHub Changelog",
-          "link": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
           "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+          "date": "2026-12-01"
         },
         {
-          "title": "How to choose the next safe step in application modernization",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-          "date": "2026-11-25"
+          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -330,7 +343,7 @@
         {
           "title": "Automation and more in GitHub Copilot for JetBrains",
           "source": "GitHub Changelog",
-          "link": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
           "date": "2026-11-30"
         }
       ]
@@ -361,31 +374,6 @@
       ]
     },
     {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    {
       "label": "ChatGPT workflow design",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -405,15 +393,21 @@
       ]
     },
     {
-      "label": "MCP / tool-connected assistants",
+      "label": "AI developer tooling",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "datasette-mcp 0.4",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-          "date": "2026-11-27"
+          "title": "Art of play in the age of AI",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "These are the gifts developers will actually want",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+          "date": "2026-11-24"
         }
       ]
     }
