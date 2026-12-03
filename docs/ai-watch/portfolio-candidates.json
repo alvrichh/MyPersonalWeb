@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:19:38.809Z",
+  "generatedAt": "2026-12-03T09:45:03.056Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,13 +10,13 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
           "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
@@ -35,19 +35,119 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
           "date": "2026-12-02"
         },
         {
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "How agents are reshaping software engineering",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
           "date": "2026-12-01"
         },
         {
-          "title": "Building the next cognitive network",
-          "source": "MIT Technology Review AI",
-          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-          "date": "2026-12-01"
+          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "label": "AI developer tooling",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Art of play in the age of AI",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "These are the gifts developers will actually want",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+          "date": "2026-11-24"
         }
       ]
     },
@@ -77,31 +177,6 @@
       ]
     },
     {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-11-28"
-        }
-      ]
-    },
-    {
       "label": "AI automation and workflow design",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -111,69 +186,6 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
           "date": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "How agents are reshaping software engineering",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "A more tailored Google Search that’s uniquely yours",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "date": "2026-11-23"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "label": "AI developer tooling",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Art of play in the age of AI",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "These are the gifts developers will actually want",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-          "date": "2026-11-24"
         }
       ]
     }
