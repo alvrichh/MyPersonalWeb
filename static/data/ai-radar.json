@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T09:45:03.056Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T16:36:43.080Z",
+  "date": "2026-12-04",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -31,7 +31,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -43,7 +43,7 @@
     {
       "title": "Introducing the Anthropic Cyber Mission",
       "source": "Anthropic News",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -52,192 +52,188 @@
       "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "source": "Ars Technica AI",
-      "date": "2026-12-02",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-04",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control...",
       "tags": [
-        "Gemini",
-        "Models"
+        "Agents"
       ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-1.png"
     },
     {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "source": "GitHub AI & ML Blog",
-      "date": "2026-12-02",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of th...",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "source": "GitHub Changelog",
+      "date": "2026-12-04",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Cop...",
       "tags": [
+        "Agents",
+        "Copilot"
+      ],
+      "image": "https://blog.github.com/media/changelog/github-copilot-server-to-server-authentication-is-now-generally-available/image-1.png"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face",
+      "date": "2026-12-04",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Models"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-04",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "tags": [
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI News",
+      "date": "2026-12-04",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "source": "The Verge AI",
+      "date": "2026-12-04",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "source": "GitHub Changelog",
+      "date": "2026-12-03",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency v...",
+      "tags": [
+        "Copilot",
         "Dev Tools"
       ],
-      "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
+      "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg"
     },
     {
-      "title": "Per-model token breakdown in the AI usage REST API",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
       "source": "GitHub Changelog",
-      "date": "2026-12-02",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST AP...",
+      "date": "2026-12-03",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Az...",
       "tags": [
-        "Models"
+        "MCP",
+        "Copilot"
       ],
       "image": "https://blog.github.com/changelog-social/improvements.jpg"
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "source": "Hugging Face",
-      "date": "2026-12-02",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "source": "Hugging Face",
-      "date": "2026-12-02",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Dev Tools"
-      ],
-      "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
-    },
-    {
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-02",
-      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI Blog",
+      "date": "2026-12-03",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "tags": [
         "Agents",
-        "Dev Tools"
+        "Gemini"
       ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image4-5-768x432.png"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     },
     {
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-02",
-      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI Blog",
+      "date": "2026-12-03",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "tags": [
-        "Dev Tools"
+        "Gemini"
       ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/gtc26-dc-groq-3-lpu-featured-768x432.jpg"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "source": "OpenAI News",
-      "date": "2026-12-02",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "source": "Hugging Face",
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "AI update detected from an official or high-signal source.",
       "tags": [
-        "ChatGPT",
-        "Models"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "source": "OpenAI News",
-      "date": "2026-12-02",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "tags": [
-        "ChatGPT",
-        "Automation"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "source": "OpenAI News",
-      "date": "2026-12-02",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "tags": [
-        "ChatGPT",
-        "Dev Tools"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "source": "OpenAI News",
-      "date": "2026-12-02",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Automation"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "source": "The Verge AI",
-      "date": "2026-12-02",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi...",
-      "tags": [
-        "Gemini",
-        "Dev Tools",
         "Multimodal",
         "Models"
       ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
     },
     {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "source": "The Verge AI",
-      "date": "2026-12-02",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, whi...",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-03",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
       "tags": [
-        "Agents",
-        "ChatGPT"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Targeted organization model rules are closing down",
-      "source": "GitHub Changelog",
-      "date": "2026-12-01",
-      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted o...",
-      "tags": [
-        "Copilot",
+        "Dev Tools",
         "Models"
       ],
-      "image": "https://blog.github.com/changelog-social/deprecations.jpg"
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Alpamayo_short_600x338.gif"
     },
     {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "source": "Google DeepMind",
-      "date": "2026-12-01",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "title": "How we measure alignment",
+      "source": "OpenAI News",
+      "date": "2026-12-03",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "tags": [
-        "AI"
+        "ChatGPT"
       ],
-      "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Securing the enterprise with AI detection and response",
-      "source": "MIT Technology Review AI",
-      "date": "2026-12-01",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result...",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI News",
+      "date": "2026-12-03",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "tags": [
+        "ChatGPT",
+        "Automation"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "source": "Simon Willison",
+      "date": "2026-12-03",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require ...",
+      "tags": [
+        "Dev Tools"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "source": "The Verge AI",
+      "date": "2026-12-03",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s...",
       "tags": [
         "Agents"
       ],
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "candidates": [
@@ -250,19 +246,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
-          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-          "date": "2026-11-30"
+          "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+          "date": "2026-11-24"
         }
       ]
     },
@@ -275,19 +271,82 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GitHub Copilot server-to-server authentication is now generally available",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "GitHub Copilot server-to-server authentication is now generally available",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
           "date": "2026-12-03"
         },
         {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/allenai/molmoweb2",
+          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
           "date": "2026-12-02"
         },
         {
-          "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+          "title": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
           "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -297,22 +356,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
           "source": "Ars Technica AI",
           "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "How agents are reshaping software engineering",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "date": "2026-11-30"
         }
       ]
     },
@@ -334,35 +393,10 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "date": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "OpenAI just dropped the cost of Dots by $80 a month",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-          "date": "2026-12-02"
+          "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
+          "date": "2026-11-21"
         }
       ]
     },
@@ -371,12 +405,6 @@
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
-        {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "date": "2026-12-02"
-        },
         {
           "title": "Art of play in the age of AI",
           "source": "GitHub AI & ML Blog",
@@ -388,44 +416,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
           "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Targeted organization model rules are closing down",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-          "date": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Automation and more in GitHub Copilot for JetBrains",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-          "date": "2026-11-30"
         }
       ]
     }
