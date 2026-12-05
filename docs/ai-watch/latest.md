@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-04
+# Daily AI maintenance report — 2026-12-05
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -15,40 +15,54 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
-- Ars Technica AI: OK (5 relevant items)
+- Ars Technica AI: OK (4 relevant items)
 - MIT Technology Review AI: OK (5 relevant items)
 - The Verge AI: OK (3 relevant items)
 
 ## Relevant AI updates
 
-- **Security** — Anthropic News · 2026-12-04
+- **Security** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/security
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-04
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-04
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-04
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-04
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/cyber-verification-program
-- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-04
+- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-05
   https://www.anthropic.com/news/barclays-scales-claude
+- **How to train your robot, with Odyssey CEO Oliver Cameron** — The Verge AI · 2026-12-05
+  https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
 - **Monitor AWS Quick and Kiro usage and adoption across your organization** — AWS Machine Learning · 2026-12-04
   https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/
+- **Copilot usage metrics API adds user pull request activity** — GitHub Changelog · 2026-12-04
+  https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
+- **GitHub Copilot in VS Code, November 2026 releases** — GitHub Changelog · 2026-12-04
+  https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/
 - **GitHub Copilot server-to-server authentication is now generally available** — GitHub Changelog · 2026-12-04
   https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/
 - **Ash: a leading Physical AI model built for the edge** — Hugging Face · 2026-12-04
   https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+- **How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models** — NVIDIA Developer · 2026-12-04
+  https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
 - **Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization** — NVIDIA Developer · 2026-12-04
   https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/
 - **Expanding AI access for California’s public servants** — OpenAI News · 2026-12-04
   https://openai.com/index/expanding-ai-access-california-government
+- **Sierra completes 3 months of work in 2 days with Codex** — OpenAI News · 2026-12-04
+  https://openai.com/business/customer-stories/sierra-internal-ai-codex
+- **Talk Python: Hello Python 3.15, now we can use 3.11** — Simon Willison · 2026-12-04
+  https://simonwillison.net/2026/Dec/4/talk-python/
+- **Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)** — Simon Willison · 2026-12-04
+  https://simonwillison.net/2026/Dec/4/datasette-lite/
+- **November sponsors-only newsletter** — Simon Willison · 2026-12-04
+  https://simonwillison.net/2026/Dec/4/november/
 - **DoorDash systems were hacked using ‘automated AI tools’** — The Verge AI · 2026-12-04
   https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
 - **Copilot code review: Dependency vulnerability and license compliance scans** — GitHub Changelog · 2026-12-03
   https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/
-- **Connect Azure DevOps, Trello, Cypress, and more to Copilot** — GitHub Changelog · 2026-12-03
-  https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/
 - **Introducing mid-conversation instructions in the Gemini API** — Google AI Blog · 2026-12-03
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
 - **3 Gemini holiday trends — and prompts to try** — Google AI Blog · 2026-12-03
@@ -69,16 +83,12 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/3/matthew-prince/
 - **My AI shopping agent failed me on Black Friday** — The Verge AI · 2026-12-03
   https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test
-- **Bitcoin prices plunge after warnings of AI cryptography risks** — The Verge AI · 2026-12-03
-  https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security
 - **Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost** — Ars Technica AI · 2026-12-02
   https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 - **From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026** — Azure Blog · 2026-12-02
   https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
 - **How do you build securely when AI is writing more of the code?** — GitHub AI & ML Blog · 2026-12-02
   https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/
-- **Per-model token breakdown in the AI usage REST API** — GitHub Changelog · 2026-12-02
-  https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/
 - **Voice Code Bench joins the Open ASR Leaderboard** — Hugging Face · 2026-12-02
   https://huggingface.co/blog/voice-code-bench
 - **Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain** — NVIDIA Developer · 2026-12-02
@@ -91,8 +101,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/expanding-our-salesforce-partnership
 - **How GoDaddy brings OpenAI Daybreak into everyday security work** — OpenAI News · 2026-12-02
   https://openai.com/business/customer-stories/godaddy
-- **Bringing dots to more people in ChatGPT** — OpenAI News · 2026-12-02
-  https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
 - **Momentic builds software tests that adapt as products change** — OpenAI News · 2026-12-02
   https://openai.com/business/customer-stories/momentic
 - **Accurate scientific data curation and citation verification with Google Antigravity** — Google DeepMind · 2026-12-01
@@ -115,12 +123,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
 - **datasette 1.0a46** — Simon Willison · 2026-12-01
   https://simonwillison.net/2026/Dec/1/datasette-2/
-- **ty 1.0** — Simon Willison · 2026-12-01
-  https://simonwillison.net/2026/Dec/1/ty/
-- **AT Protocol: The Spaces Public Beta is Now Live** — Simon Willison · 2026-12-01
-  https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
-- **Quoting Josh Dunsterville** — Simon Willison · 2026-12-01
-  https://simonwillison.net/2026/Dec/1/josh-dunsterville/
 - **Amazon takes another shot at productivity software, this time with AI agents** — Ars Technica AI · 2026-11-30
   https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
 - **Anthropic delays AI model training to address safety, "self improvement" concerns** — Ars Technica AI · 2026-11-30
@@ -141,8 +143,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
 - **Greater Zurich: A frontier lab for physical AI** — MIT Technology Review AI · 2026-11-30
   https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
-- **Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents** — NVIDIA Developer · 2026-11-30
-  https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/
 - **Evaluating agents entirely on the Hub** — Hugging Face · 2026-11-28
   https://huggingface.co/blog/agent-evals-on-the-hub
 - **Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon** — Hugging Face · 2026-11-26
@@ -159,8 +159,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/
 - **These are the gifts developers will actually want** — GitHub AI & ML Blog · 2026-11-24
   https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/
-- **Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI** — Ars Technica AI · 2026-11-23
-  https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/
 - **A more tailored Google Search that’s uniquely yours** — Google AI Blog · 2026-11-23
   https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
 - **Finding faster quantum algorithms with agents and formal verification** — Google DeepMind · 2026-11-23
@@ -181,6 +179,8 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
 - **The Gemini app is now available on lower-memory Android devices.** — Google AI Blog · 2026-11-18
   https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
+- **Introducing Gemini 4 Neon** — Google DeepMind · 2026-11-18
+  https://deepmind.google/blog/introducing-gemini-4-neon/
 
 ## Portfolio candidates
 
@@ -188,9 +188,8 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment

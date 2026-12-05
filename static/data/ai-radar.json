@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T16:36:43.080Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T16:46:01.426Z",
+  "date": "2026-12-05",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -31,7 +31,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -43,13 +43,25 @@
     {
       "title": "Introducing the Anthropic Cyber Mission",
       "source": "Anthropic News",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge AI",
+      "date": "2026-12-05",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an...",
+      "tags": [
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
@@ -61,6 +73,29 @@
         "Agents"
       ],
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-1.png"
+    },
+    {
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "source": "GitHub Changelog",
+      "date": "2026-12-04",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot us...",
+      "tags": [
+        "Copilot"
+      ],
+      "image": "https://blog.github.com/changelog-social/improvements.jpg"
+    },
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "source": "GitHub Changelog",
+      "date": "2026-12-04",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "tags": [
+        "Copilot",
+        "Dev Tools"
+      ],
+      "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png"
     },
     {
       "title": "GitHub Copilot server-to-server authentication is now generally available",
@@ -86,6 +121,18 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
     },
     {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-04",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "tags": [
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg"
+    },
+    {
       "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
       "source": "NVIDIA Developer",
       "date": "2026-12-04",
@@ -107,6 +154,54 @@
         "ChatGPT"
       ],
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI News",
+      "date": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "tags": [
+        "ChatGPT",
+        "Dev Tools"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "source": "Simon Willison",
+      "date": "2026-12-04",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , ...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/4/talk-python/"
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "source": "Simon Willison",
+      "date": "2026-12-04",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodi...",
+      "tags": [
+        "Multimodal"
+      ],
+      "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "source": "Simon Willison",
+      "date": "2026-12-04",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact...",
+      "tags": [
+        "Agents",
+        "Claude",
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/4/november/"
     },
     {
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
@@ -132,18 +227,6 @@
       "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg"
     },
     {
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "source": "GitHub Changelog",
-      "date": "2026-12-03",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Az...",
-      "tags": [
-        "MCP",
-        "Copilot"
-      ],
-      "image": "https://blog.github.com/changelog-social/improvements.jpg"
-    },
-    {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "source": "Google AI Blog",
       "date": "2026-12-03",
@@ -154,86 +237,6 @@
         "Gemini"
       ],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "source": "Google AI Blog",
-      "date": "2026-12-03",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "tags": [
-        "Gemini"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "source": "Hugging Face",
-      "date": "2026-12-03",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Multimodal",
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
-    },
-    {
-      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-03",
-      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
-      "tags": [
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Alpamayo_short_600x338.gif"
-    },
-    {
-      "title": "How we measure alignment",
-      "source": "OpenAI News",
-      "date": "2026-12-03",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI News",
-      "date": "2026-12-03",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "tags": [
-        "ChatGPT",
-        "Automation"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "datasette-graphql 3.1a0",
-      "source": "Simon Willison",
-      "date": "2026-12-03",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require ...",
-      "tags": [
-        "Dev Tools"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "source": "The Verge AI",
-      "date": "2026-12-03",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "candidates": [
@@ -246,19 +249,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         },
         {
-          "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-          "date": "2026-11-24"
+          "title": "November sponsors-only newsletter",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/4/november/",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -271,7 +274,7 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-04"
+          "date": "2026-12-05"
         },
         {
           "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
@@ -293,22 +296,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "date": "2026-12-04"
+        },
+        {
           "title": "GitHub Copilot server-to-server authentication is now generally available",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -328,25 +331,31 @@
           "source": "OpenAI News",
           "link": "https://openai.com/index/expanding-our-salesforce-partnership",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "date": "2026-12-02"
         }
       ]
     },
     {
-      "label": "MCP / tool-connected assistants",
+      "label": "AI coding assistant workflows",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-          "date": "2026-12-03"
+          "title": "November sponsors-only newsletter",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/4/november/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -372,31 +381,6 @@
           "source": "Ars Technica AI",
           "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
-          "date": "2026-11-21"
         }
       ]
     },
