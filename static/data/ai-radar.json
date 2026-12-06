@@ -1,15 +1,28 @@
 {
-  "generatedAt": "2026-12-05T16:46:01.426Z",
-  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T16:46:11.233Z",
+  "date": "2026-12-06",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
   "portfolioAngle": "Use these signals to decide whether new AI/agent capabilities deserve a future portfolio card.",
   "items": [
     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic News",
+      "date": "2026-12-06",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Models"
+      ],
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
+    {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -20,7 +33,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -31,7 +44,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -41,15 +54,55 @@
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     },
     {
-      "title": "Introducing the Anthropic Cyber Mission",
-      "source": "Anthropic News",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "source": "Simon Willison",
       "date": "2026-12-05",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "summary": "AI update detected from an official or high-signal source.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat...",
       "tags": [
+        "Agents",
+        "Multimodal",
+        "Models"
+      ],
+      "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "source": "Simon Willison",
+      "date": "2026-12-05",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the sta...",
+      "tags": [
+        "Agents",
+        "ChatGPT",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "source": "Simon Willison",
+      "date": "2026-12-05",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics ...",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "source": "The Verge AI",
+      "date": "2026-12-05",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph...",
+      "tags": [
+        "ChatGPT",
         "Claude"
       ],
-      "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -179,31 +232,6 @@
       "image": "https://simonwillison.net/2026/Dec/4/talk-python/"
     },
     {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "source": "Simon Willison",
-      "date": "2026-12-04",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodi...",
-      "tags": [
-        "Multimodal"
-      ],
-      "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "source": "Simon Willison",
-      "date": "2026-12-04",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact...",
-      "tags": [
-        "Agents",
-        "Claude",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/4/november/"
-    },
-    {
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "source": "The Verge AI",
       "date": "2026-12-04",
@@ -213,30 +241,6 @@
         "Agents"
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "source": "GitHub Changelog",
-      "date": "2026-12-03",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency v...",
-      "tags": [
-        "Copilot",
-        "Dev Tools"
-      ],
-      "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "source": "Google AI Blog",
-      "date": "2026-12-03",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "tags": [
-        "Agents",
-        "Gemini"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     }
   ],
   "candidates": [
@@ -249,13 +253,13 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "title": "November sponsors-only newsletter",
@@ -274,19 +278,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
           "date": "2026-12-05"
         },
         {
-          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GitHub Copilot server-to-server authentication is now generally available",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-          "date": "2026-12-04"
+          "title": "datasette-llm 0.2a0",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "date": "2026-12-05"
         }
       ]
     },

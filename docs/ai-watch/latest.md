@@ -1,11 +1,11 @@
-# Daily AI maintenance report — 2026-12-05
+# Daily AI maintenance report — 2026-12-06
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
 ## Source status
 
 - OpenAI News: OK (8 relevant items)
-- Anthropic News: OK (6 relevant items)
+- Anthropic News: OK (7 relevant items)
 - Google AI Blog: OK (8 relevant items)
 - Google DeepMind: OK (8 relevant items)
 - Hugging Face: OK (8 relevant items)
@@ -21,18 +21,28 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Security** — Anthropic News · 2026-12-05
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-06
+  https://www.anthropic.com/news/joint-statement-cryptography
+- **Security** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/security
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-05
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-05
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-05
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-05
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/cyber-verification-program
-- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-05
+- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-06
   https://www.anthropic.com/news/barclays-scales-claude
+- **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** — Simon Willison · 2026-12-05
+  https://simonwillison.net/2026/Dec/5/datasette-agent/
+- **datasette-llm 0.2a0** — Simon Willison · 2026-12-05
+  https://simonwillison.net/2026/Dec/5/datasette-llm/
+- **Quoting Joint statement from OpenAI and Anthropic** — Simon Willison · 2026-12-05
+  https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
+- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography** — The Verge AI · 2026-12-05
+  https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 - **How to train your robot, with Odyssey CEO Oliver Cameron** — The Verge AI · 2026-12-05
   https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
 - **Monitor AWS Quick and Kiro usage and adoption across your organization** — AWS Machine Learning · 2026-12-04
@@ -79,10 +89,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
 - **datasette-graphql 3.1a0** — Simon Willison · 2026-12-03
   https://simonwillison.net/2026/Dec/3/datasette-graphql/
-- **Quoting Matthew Prince** — Simon Willison · 2026-12-03
-  https://simonwillison.net/2026/Dec/3/matthew-prince/
-- **My AI shopping agent failed me on Black Friday** — The Verge AI · 2026-12-03
-  https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test
 - **Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost** — Ars Technica AI · 2026-12-02
   https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 - **From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026** — Azure Blog · 2026-12-02
@@ -119,10 +125,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/
 - **Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture** — NVIDIA Developer · 2026-12-01
   https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/
-- **Large CSV imports in Datasette (Datasette Advent Day 1)** — Simon Willison · 2026-12-01
-  https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
-- **datasette 1.0a46** — Simon Willison · 2026-12-01
-  https://simonwillison.net/2026/Dec/1/datasette-2/
 - **Amazon takes another shot at productivity software, this time with AI agents** — Ars Technica AI · 2026-11-30
   https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
 - **Anthropic delays AI model training to address safety, "self improvement" concerns** — Ars Technica AI · 2026-11-30
@@ -179,8 +181,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
 - **The Gemini app is now available on lower-memory Android devices.** — Google AI Blog · 2026-11-18
   https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
-- **Introducing Gemini 4 Neon** — Google DeepMind · 2026-11-18
-  https://deepmind.google/blog/introducing-gemini-4-neon/
 
 ## Portfolio candidates
 

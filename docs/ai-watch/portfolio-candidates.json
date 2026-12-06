@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:46:01.426Z",
+  "generatedAt": "2026-12-06T16:46:11.233Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,13 +10,13 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "title": "November sponsors-only newsletter",
@@ -35,19 +35,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
           "date": "2026-12-05"
         },
         {
-          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GitHub Copilot server-to-server authentication is now generally available",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-          "date": "2026-12-04"
+          "title": "datasette-llm 0.2a0",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "date": "2026-12-05"
         }
       ]
     },
