@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:46:11.233Z",
+  "generatedAt": "2026-12-07T21:19:48.923Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,19 +10,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
-          "title": "November sponsors-only newsletter",
+          "title": "LLM UI Smells & How to Avoid Them",
           "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
-          "date": "2026-12-04"
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -35,19 +35,38 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
-          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-          "date": "2026-12-05"
+          "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+          "date": "2026-12-07"
         },
         {
-          "title": "datasette-llm 0.2a0",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-          "date": "2026-12-05"
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -57,22 +76,47 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Copilot usage metrics API adds user pull request activity",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
           "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "2026-12-07"
         },
         {
-          "title": "GitHub Copilot in VS Code, November 2026 releases",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "title": "November sponsors-only newsletter",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/4/november/",
           "date": "2026-12-04"
         },
         {
-          "title": "GitHub Copilot server-to-server authentication is now generally available",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-          "date": "2026-12-04"
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -92,31 +136,6 @@
           "source": "OpenAI News",
           "link": "https://openai.com/index/expanding-our-salesforce-partnership",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "November sponsors-only newsletter",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-          "date": "2026-12-01"
         }
       ]
     },

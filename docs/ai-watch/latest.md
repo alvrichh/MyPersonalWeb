@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-06
+# Daily AI maintenance report — 2026-12-07
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -15,27 +15,55 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
-- Ars Technica AI: OK (4 relevant items)
-- MIT Technology Review AI: OK (5 relevant items)
-- The Verge AI: OK (3 relevant items)
+- Ars Technica AI: OK (3 relevant items)
+- MIT Technology Review AI: OK (4 relevant items)
+- The Verge AI: OK (5 relevant items)
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-06
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Security** — Anthropic News · 2026-12-06
+- **Security** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/security
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-06
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-06
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-06
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-06
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/cyber-verification-program
-- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-06
+- **Barclays scales Claude to upgrade operations and improve client experience** — Anthropic News · 2026-12-07
   https://www.anthropic.com/news/barclays-scales-claude
-- **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** — Simon Willison · 2026-12-05
+- **High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/
+- **Unify multi-service authentication for AI agents with AgentCore Gateway** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/
+- **How Commonwealth Bank of Australia built agentic data lineage** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/
+- **Phoenix AWS Quick User Group gets hands-on with agentic AI** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/
+- **Bring dashboards, datasets, and agents into one AWS Quick conversation** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/
+- **Migrate your Microsoft Copilot agents to AWS Quick** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/
+- **Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/
+- **Best practices for reducing image summarization costs with prompt engineering strategies** — AWS Machine Learning · 2026-12-07
+  https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/
+- **Copilot Fusion: #1 among coding agents, at one-third the cost** — GitHub AI & ML Blog · 2026-12-07
+  https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+- **Join Google and Kaggle’s new AI Evaluation Intensive** — Google AI Blog · 2026-12-07
+  https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+- **LLM UI Smells & How to Avoid Them** — Simon Willison · 2026-12-07
+  https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+- **Nvidia, Microsoft, and OpenAI team up to connect AI agents** — The Verge AI · 2026-12-07
+  https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+- **Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)** — Simon Willison · 2026-12-06
+  https://simonwillison.net/2026/Dec/6/datasette-apps/
+- **Apple could build an App Store for AI agents** — The Verge AI · 2026-12-06
+  https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+- **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)** — Simon Willison · 2026-12-05
   https://simonwillison.net/2026/Dec/5/datasette-agent/
 - **datasette-llm 0.2a0** — Simon Willison · 2026-12-05
   https://simonwillison.net/2026/Dec/5/datasette-llm/
@@ -45,8 +73,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 - **How to train your robot, with Odyssey CEO Oliver Cameron** — The Verge AI · 2026-12-05
   https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-- **Monitor AWS Quick and Kiro usage and adoption across your organization** — AWS Machine Learning · 2026-12-04
-  https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/
 - **Copilot usage metrics API adds user pull request activity** — GitHub Changelog · 2026-12-04
   https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
 - **GitHub Copilot in VS Code, November 2026 releases** — GitHub Changelog · 2026-12-04
@@ -85,10 +111,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/how-we-measure-alignment
 - **Intuit and OpenAI build NightFalcon to secure complex workflows** — OpenAI News · 2026-12-03
   https://openai.com/business/customer-stories/intuit
-- **Creating tables and data entry in Datasette (Datasette Advent Day 3)** — Simon Willison · 2026-12-03
-  https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
-- **datasette-graphql 3.1a0** — Simon Willison · 2026-12-03
-  https://simonwillison.net/2026/Dec/3/datasette-graphql/
 - **Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost** — Ars Technica AI · 2026-12-02
   https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 - **From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026** — Azure Blog · 2026-12-02
@@ -129,8 +151,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/
 - **Anthropic delays AI model training to address safety, "self improvement" concerns** — Ars Technica AI · 2026-11-30
   https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
-- **Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI** — AWS Machine Learning · 2026-11-30
-  https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/
 - **More agents, fewer blind spots: Inside GitHub Copilot code review** — GitHub AI & ML Blog · 2026-11-30
   https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 - **Private vulnerability reporting is reshaping open source security on GitHub** — GitHub AI & ML Blog · 2026-11-30
@@ -143,8 +163,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 - **Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion** — Hugging Face · 2026-11-30
   https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
-- **Greater Zurich: A frontier lab for physical AI** — MIT Technology Review AI · 2026-11-30
-  https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
 - **Evaluating agents entirely on the Hub** — Hugging Face · 2026-11-28
   https://huggingface.co/blog/agent-evals-on-the-hub
 - **Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon** — Hugging Face · 2026-11-26
@@ -155,40 +173,23 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/
 - **How to choose the next safe step in application modernization** — GitHub AI & ML Blog · 2026-11-25
   https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/
-- **Amazon says hackers' AI agents found and exploited 0-day with little human input** — Ars Technica AI · 2026-11-24
-  https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/
-- **Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models** — AWS Machine Learning · 2026-11-24
-  https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/
 - **These are the gifts developers will actually want** — GitHub AI & ML Blog · 2026-11-24
   https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/
 - **A more tailored Google Search that’s uniquely yours** — Google AI Blog · 2026-11-23
   https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
 - **Finding faster quantum algorithms with agents and formal verification** — Google DeepMind · 2026-11-23
   https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-- **New in AWS Quick: More capable flows, an updated web experience, and agents that work together** — AWS Machine Learning · 2026-11-21
-  https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/
-- **Cut self-hosted LLM cost and latency with the distributed KV caching agent skill** — AWS Machine Learning · 2026-11-21
-  https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/
-- **Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters** — AWS Machine Learning · 2026-11-20
-  https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/
-- **How Standard Bank Group automates AI risk assessment for generative AI** — AWS Machine Learning · 2026-11-20
-  https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/
-- **Announcing Amazon Textract Insights: Verifiable generative AI for documents** — AWS Machine Learning · 2026-11-20
-  https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/
 - **The best things in open source are built together** — GitHub AI & ML Blog · 2026-11-19
   https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/
-- **Introducing Tool Retrieval in the Gemini API** — Google AI Blog · 2026-11-19
-  https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
-- **The Gemini app is now available on lower-memory Android devices.** — Google AI Blog · 2026-11-18
-  https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 

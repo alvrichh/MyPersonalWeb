@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T16:46:11.233Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T21:19:48.923Z",
+  "date": "2026-12-07",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -44,7 +44,7 @@
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "source": "Anthropic News",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -54,11 +54,132 @@
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     },
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore a...",
+      "tags": [
+        "Agents",
+        "Multimodal",
+        "Models"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-1.png"
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication ...",
+      "tags": [
+        "Agents",
+        "MCP",
+        "Dev Tools"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-1.png"
+    },
+    {
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language quest...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-1-1.jpeg"
+    },
+    {
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and...",
+      "tags": [
+        "Agents",
+        "Automation"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-22417-1.png"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "source": "GitHub AI & ML Blog",
+      "date": "2026-12-07",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot ...",
+      "tags": [
+        "Agents",
+        "Copilot",
+        "Dev Tools",
+        "Automation"
+      ],
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "Google AI Blog",
+      "date": "2026-12-07",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "tags": [
+        "Gemini"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "source": "Simon Willison",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI desi...",
+      "tags": [
+        "Agents",
+        "Claude",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge AI",
+      "date": "2026-12-07",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and...",
+      "tags": [
+        "Agents",
+        "ChatGPT"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "source": "Simon Willison",
+      "date": "2026-12-06",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them control...",
+      "tags": [
+        "Multimodal"
+      ],
+      "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "source": "The Verge AI",
+      "date": "2026-12-06",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "source": "Simon Willison",
       "date": "2026-12-05",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat...",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat...",
       "tags": [
         "Agents",
         "Multimodal",
@@ -78,19 +199,6 @@
         "Models"
       ],
       "image": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-    },
-    {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "source": "Simon Willison",
-      "date": "2026-12-05",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics ...",
-      "tags": [
-        "ChatGPT",
-        "Claude",
-        "Models"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -117,17 +225,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-04",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-1.png"
-    },
-    {
       "title": "Copilot usage metrics API adds user pull request activity",
       "source": "GitHub Changelog",
       "date": "2026-12-04",
@@ -149,98 +246,6 @@
         "Dev Tools"
       ],
       "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png"
-    },
-    {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "source": "GitHub Changelog",
-      "date": "2026-12-04",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Cop...",
-      "tags": [
-        "Agents",
-        "Copilot"
-      ],
-      "image": "https://blog.github.com/media/changelog/github-copilot-server-to-server-authentication-is-now-generally-available/image-1.png"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "source": "Hugging Face",
-      "date": "2026-12-04",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
-    },
-    {
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-04",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
-      "tags": [
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg"
-    },
-    {
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-04",
-      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
-      "tags": [
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "source": "OpenAI News",
-      "date": "2026-12-04",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tags": [
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI News",
-      "date": "2026-12-04",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "tags": [
-        "ChatGPT",
-        "Dev Tools"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "source": "Simon Willison",
-      "date": "2026-12-04",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , ...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/4/talk-python/"
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "source": "The Verge AI",
-      "date": "2026-12-04",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "candidates": [
@@ -253,19 +258,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
-          "title": "November sponsors-only newsletter",
+          "title": "LLM UI Smells & How to Avoid Them",
           "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
-          "date": "2026-12-04"
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -278,19 +283,38 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-06"
+          "date": "2026-12-07"
         },
         {
-          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-          "date": "2026-12-05"
+          "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+          "date": "2026-12-07"
         },
         {
-          "title": "datasette-llm 0.2a0",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-          "date": "2026-12-05"
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -300,22 +324,47 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Copilot usage metrics API adds user pull request activity",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
           "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "2026-12-07"
         },
         {
-          "title": "GitHub Copilot in VS Code, November 2026 releases",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "title": "November sponsors-only newsletter",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/4/november/",
           "date": "2026-12-04"
         },
         {
-          "title": "GitHub Copilot server-to-server authentication is now generally available",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-          "date": "2026-12-04"
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -335,31 +384,6 @@
           "source": "OpenAI News",
           "link": "https://openai.com/index/expanding-our-salesforce-partnership",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "November sponsors-only newsletter",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-          "date": "2026-12-01"
         }
       ]
     },
