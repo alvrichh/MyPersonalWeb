@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:19:48.923Z",
+  "generatedAt": "2026-12-08T19:58:43.443Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,19 +10,19 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-07"
+          "date": "2026-12-08"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-07"
+          "date": "2026-12-08"
         },
         {
-          "title": "LLM UI Smells & How to Avoid Them",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-          "date": "2026-12-07"
+          "title": "How CentralSquare builds and tests software with AI-driven development",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+          "date": "2026-12-08"
         }
       ]
     },
@@ -35,19 +35,94 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
           "date": "2026-12-07"
         },
         {
-          "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "date": "2026-12-08"
         },
         {
-          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-          "date": "2026-12-07"
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -76,12 +151,6 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Migrate your Microsoft Copilot agents to AWS Quick",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
-          "date": "2026-12-07"
-        },
-        {
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -92,75 +161,12 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
           "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "date": "2026-12-07"
         },
         {
-          "title": "November sponsors-only newsletter",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Expanding AI access for California’s public servants",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/expanding-ai-access-california-government",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "3 Gemini holiday trends — and prompts to try",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -174,12 +180,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
           "date": "2026-11-25"
-        },
-        {
-          "title": "These are the gifts developers will actually want",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-          "date": "2026-11-24"
         }
       ]
     }
