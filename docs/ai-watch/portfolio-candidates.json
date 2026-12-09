@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:58:43.443Z",
+  "generatedAt": "2026-12-09T23:00:34.462Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,13 +10,13 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
           "title": "Barclays scales Claude to upgrade operations and improve client experience",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/barclays-scales-claude",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
           "title": "How CentralSquare builds and tests software with AI-driven development",
@@ -35,44 +35,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-          "date": "2026-12-08"
+          "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+          "date": "2026-12-09"
         },
         {
-          "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-          "date": "2026-12-08"
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "date": "2026-12-09"
         }
       ]
     },
@@ -82,10 +57,48 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Creative coding from algoraves to quantum computing",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
           "source": "NVIDIA Developer",
           "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "label": "AI developer tooling",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Creative coding from algoraves to quantum computing",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Severity filters for GitHub Copilot code review",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "date": "2026-12-09"
         },
         {
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -94,10 +107,35 @@
           "date": "2026-12-07"
         },
         {
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "title": "GitHub Copilot in Visual Studio — November update",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "date": "2026-12-08"
         }
       ]
     },
@@ -107,22 +145,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "How much water and electricity does AI use?",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Millennium expands access to OpenAI models and expertise",
           "source": "OpenAI News",
           "link": "https://openai.com/index/millennium-expands-openai-access",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Expanding AI access for California’s public servants",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/expanding-ai-access-california-government",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -136,50 +174,6 @@
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
-          "date": "2026-12-07"
-        }
-      ]
-    },
-    {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Copilot usage metrics API adds user pull request activity",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GitHub Copilot in VS Code, November 2026 releases",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-          "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "label": "AI developer tooling",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Art of play in the age of AI",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-          "date": "2026-11-25"
         }
       ]
     }
