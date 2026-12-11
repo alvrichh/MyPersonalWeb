@@ -879,7 +879,8 @@ body {
   justify-items: center;
   gap: 12px;
   height: 100%;
-  overflow: auto;
+  /* Up and down only: a dialog never slides sideways out of its frame, even if a child comes out too wide. */
+  overflow: hidden auto;
   overscroll-behavior: contain;
   scrollbar-width: none;
 }
@@ -2059,7 +2060,10 @@ body {
 }
 
 .gear-row.is-notice { width: 100%; cursor: default; text-align: left; }
-.gear-row.is-notice b { font-size: 0.86rem; }
+/* A notice's title is a sentence ("New weapon in the shop's arsenal: …"), not a short name: it wraps over two or
+   three lines inside the plate instead of staying on one line (narrow phones set titles to nowrap), which made
+   the end-of-run dialog wider than its frame and let it slide sideways. */
+.gear-row.is-notice b { font-size: 0.86rem; white-space: normal; overflow-wrap: break-word; line-height: 1.15; }
 .unlocked small {
   font: 600 0.75rem/1 ui-monospace, monospace;
   color: var(--muted);
@@ -3119,6 +3123,10 @@ canvas.hero-fig { height: 150px; width: 135px; filter: none; }
 /* Item pictures (the spirit companions) where items otherwise show an emoji. */
 .item-pic { display: block; width: 1.9em; height: 1.9em; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
 .gear-row .icon .item-pic { width: 2.6em; height: 2.6em; }
+/* In a notice (end of a run) the picture scales with the plate, so on a narrow phone it stays in its round hole and
+   does not cover the start of the text. */
+.gear-row.is-notice .icon:has(> .item-pic) { width: min(2.6em, 27%); }
+.gear-row.is-notice .icon .item-pic { width: 100%; height: auto; aspect-ratio: 1; }
 .dslot .icon .item-pic { width: 1.85em; height: 1.85em; filter: none; }
 .dslot .icon.is-empty:has(.item-pic) { opacity: 1; filter: none; }
 /* An empty slot shows its own painted medallion in place of the grey ring. */
