@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.58 - 2026-12-11
+
+- Each world's outfit is now the prize for winning that same world in Sprints: Intern on call for world 1, Lava-forged for world 2 (the fire world), and so on to the dragon for world 9. Before, winning a world gave the next world's outfit and the intern was free from the start. Customise shows each outfit locked until its own world is won ("World 1 · Sprints" for the intern). Saves keep every outfit they already have.
+
 ## 1.16.57 - 2026-12-11
 
 - A world outfit won in Sprints is no longer put on at once. It joins your outfits and shows with the run's rewards at the end ("New outfit: Forged in lava · Wear it from Customise"); you wear it from Customise when you want. Outfits from the daily wheel, the shop and offers were already never put on by themselves.

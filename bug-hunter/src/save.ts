@@ -173,7 +173,7 @@ const fresh = (): Save => ({
   name: DEFAULT_NAME,
   coins: 0,
   skin: 'boy',
-  skins: ['boy', 'intern'],
+  skins: ['boy'],
   retro: false,
   owned: [],
   itemLevels: {},
@@ -280,8 +280,9 @@ export function loadSave(): Save {
     if (!SKINS.includes(save.skin)) save.skin = 'boy';
     // Skins cost coins now: the free one, plus whichever an older save already wore.
     save.skins = [...new Set<HeroSkin>(['boy', save.skin, ...(data.skins ?? [])])].filter((s) => SKINS.includes(s));
-    // alvrich's world outfits: the intern from the start, the rest for every world already won in sprints.
-    for (let n = 0; n < WORLD_SKINS.length; n++) if (n === 0 || sprintWon(save, n)) if (!save.skins.includes(WORLD_SKINS[n])) save.skins.push(WORLD_SKINS[n]);
+    // alvrich's world outfits: each world's own, for every world already won in sprints (outfits a save already
+    // owns, such as the intern that used to be everyone's from the start, are kept).
+    for (let n = 0; n < WORLD_SKINS.length; n++) if (sprintWon(save, n + 1)) if (!save.skins.includes(WORLD_SKINS[n])) save.skins.push(WORLD_SKINS[n]);
     if (!data.styleV2) { save.style = 'world'; save.styleV2 = true; }
     save.unlocked = Math.max(1, save.unlocked || 1);
     save.world = Math.min(Math.max(1, save.world || 1), save.unlocked);
@@ -328,8 +329,8 @@ export function profileLevel(xp: number) {
 /** A world won in either mode: a sprint run cleared or an on-call shift completed (the board, with no shop of its own, opens nothing). */
 /** World n won in sprints (its run has a time). */
 export const sprintWon = (save: Save, n: number) => save.bestByWorld[n]?.time !== undefined;
-/** The world outfit a sprints win of world n gives (the intern is everyone's from the start). */
-export const worldOutfit = (n: number): HeroSkin | undefined => WORLD_SKINS[n];
+/** The world outfit a sprints win of world n gives: that world's own (the intern for world 1, the dragon for world 9). */
+export const worldOutfit = (n: number): HeroSkin | undefined => WORLD_SKINS[n - 1];
 export const worldWon = (save: Save, n: number) => save.bestByWorld[n]?.time !== undefined || !!save.hordeBest[n]?.won;
 
 /** Back to a fresh start: progress, coins, gear and level go; name, skins bought, settings, masteries, star colour, the lifetime totals, the achievements and the extra charm's slot (empty: what it held goes with the items) stay. */
@@ -352,14 +353,14 @@ export function writeSave(save: Save) {
   storage.set(KEY, JSON.stringify(save));
 }
 
-/** What opens a skin for sale (the owner's rules): world skin n once world n − 1 is won in any mode (the intern, world
-    1's, from the start); a special one once its final boss falls in On call (the secret shift's Kratos for the Spartan).
+/** What opens a skin (the owner's rules): world n's outfit once world n is won in sprints (the intern with world 1); a special one once its final boss falls in On call (the secret shift's Kratos for the Spartan).
     Robot and Kitty are on sale from the start. */
 export type SkinGate = { world: number } | { boss: number } | { secret: true } | null;
 export const SKIN_GATE: Record<HeroSkin, SkinGate> = {
-  boy: null, robot: null, kitty: null, intern: null,
+  boy: null, robot: null, kitty: null,
   duck: null, box: null, hacker: null, king: null, potato: null, suit: null,
-  lava: { world: 1 }, arctic: { world: 2 }, swamp: { world: 3 }, jungle: { world: 4 }, gladiator: { world: 5 }, mech: { world: 6 }, ghost: { world: 7 }, dragon: { world: 8 },
+  // Each world's outfit is the prize for winning that world in sprints (the owner's call, 1.16.58).
+  intern: { world: 1 }, lava: { world: 2 }, arctic: { world: 3 }, swamp: { world: 4 }, jungle: { world: 5 }, gladiator: { world: 6 }, mech: { world: 7 }, ghost: { world: 8 }, dragon: { world: 9 },
   // Sold without a gate, like Kitty (the owner's call): El Weso, Medusa and the Server Vampire.
   weso: null, medusa: null, vampire: null, reaper: { boss: 8 }, kratos: { secret: true },
   // The owner's boss skins (1.14.36): each final boss beaten in On call opens its own.

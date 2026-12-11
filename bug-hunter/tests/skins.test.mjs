@@ -41,13 +41,14 @@ test('skin groups: bosses in the order of the boss that opens each (1 to 9), the
   assert.deepEqual(gates.slice(0, -1).map((g) => g.boss), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
   assert.deepEqual(gates.at(-1), { secret: true });
 });
-test('world outfits: free, one per world, opened by winning the world before in sprints', () => {
+test('world outfits: free, one per world, each the prize for winning its own world in sprints', () => {
   for (let n = 0; n < s.WORLD_SKINS.length; n++) {
     const skin = s.WORLD_SKINS[n];
     assert.equal(s.SKIN_PRICE[skin], 0);
-    assert.equal(s.worldOutfit(n), skin);
-    assert.deepEqual(s.SKIN_GATE[skin], n === 0 ? null : { world: n });
+    assert.equal(s.worldOutfit(n + 1), skin);
+    assert.deepEqual(s.SKIN_GATE[skin], { world: n + 1 });
   }
+  assert.equal(s.worldOutfit(s.WORLD_SKINS.length + 1), undefined);
 });
 test('every skin has its name and line in English and Spanish', () => {
   for (const k of s.SKINS) for (const lang of ['en', 'es']) {

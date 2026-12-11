@@ -236,7 +236,7 @@ function bankRun(g: Game): number | null {
     setWorld(g.world + 1, g.mode);
     unlocked = g.world + 1;
   }
-  // A sprints world won gives alvrich's next world outfit. It is shown with the run's rewards and left in
+  // A sprints world won gives that world's own outfit (the intern for world 1). It is shown with the run's rewards and left in
   // Customise: the player puts it on when they want (it used to be worn at once).
   const outfit = plain && won && g.mode === 'sprints' ? worldOutfit(g.world) : undefined;
   skinOpened = outfit && !save.skins.includes(outfit) ? outfit : null;
