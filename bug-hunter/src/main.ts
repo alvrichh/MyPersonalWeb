@@ -167,6 +167,8 @@ const coinsLine = (n = save.coins) => `<span class="coin">🪙</span> ${Math.flo
 
 /** The arsenal weapon the last banked run put on sale (its world won for the first time), for the end screen. */
 let arsenalOpened: SkillId | null = null;
+/** The world outfit a won sprints world just gave (shown with the run's rewards; it is not put on). */
+let skinOpened: HeroSkin | null = null;
 /** …and the shop item it put on sale (the Senior's Tome waits for the last world). */
 let itemOpened: ItemId | null = null;
 /** An item that waits for a world is on sale once that world is won in either mode. */
@@ -186,7 +188,7 @@ function playTimeText(seconds: number) {
 }
 function bankRun(g: Game): number | null {
   // The showcase is only for looking: no record, no coins, no run counted.
-  if (g.showcase) { arsenalOpened = null; itemOpened = null; return null; }
+  if (g.showcase) { arsenalOpened = null; itemOpened = null; skinOpened = null; return null; }
   const won = g.phase === 'won';
   const wasWon = worldWon(save, g.world);
   if (g.secret) {
@@ -234,9 +236,11 @@ function bankRun(g: Game): number | null {
     setWorld(g.world + 1, g.mode);
     unlocked = g.world + 1;
   }
-  // A sprints world won gives alvrich's next world outfit, worn at once.
+  // A sprints world won gives alvrich's next world outfit. It is shown with the run's rewards and left in
+  // Customise: the player puts it on when they want (it used to be worn at once).
   const outfit = plain && won && g.mode === 'sprints' ? worldOutfit(g.world) : undefined;
-  if (outfit && !save.skins.includes(outfit)) { save.skins.push(outfit); save.skin = outfit; }
+  skinOpened = outfit && !save.skins.includes(outfit) ? outfit : null;
+  if (skinOpened) save.skins.push(skinOpened);
   const weapon = ARSENAL.find((a) => a.world === g.world);
   arsenalOpened = plain && won && !wasWon && weapon && !save.arsenal.includes(weapon.id) ? weapon.id : null;
   const item = ITEMS.find((it) => it.world === g.world);
@@ -777,6 +781,7 @@ function endScreen(g: Game) {
     ${earned > 0 && ads.enabled ? '<div class="ad-slot" data-ad-slot="doubleCoins"></div>' : ''}
     ${itemOpened ? notice(picIcon(itemById(itemOpened).icon, itemById(itemOpened).pic), t('itemNew', { name: t(`${itemOpened}Name` as Key) })) : ''}
     ${arsenalOpened ? notice(picIcon(EMOJI[arsenalOpened], `skills/${arsenalOpened}.webp`), t('arsenalNew', { name: t(`${arsenalOpened}Name` as Key) })) : ''}
+    ${skinOpened ? notice(picIcon('🧑', `hero/${heroStill(skinOpened)}.webp`), t('skinNew', { name: t(`skin${cap(skinOpened)}Name` as Key) }), t('skinNewHint')) : ''}
     ${next}
     <div class="row">
       <button class="ghost is-warn" data-act="shop">🛒 ${t('shop')}</button>

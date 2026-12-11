@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.57 - 2026-12-11
+
+- A world outfit won in Sprints is no longer put on at once. It joins your outfits and shows with the run's rewards at the end ("New outfit: Forged in lava · Wear it from Customise"); you wear it from Customise when you want. Outfits from the daily wheel, the shop and offers were already never put on by themselves.
+
 ## 1.16.56 - 2026-12-11
 
 - The end-of-run dialog no longer slides sideways on a phone. A notice's title ("New weapon in the shop's arsenal: Brick", "World 2 unlocked!") was kept on one line on narrow phones, which made the dialog wider than its frame, so it could scroll sideways and show cut off. Notice titles now wrap inside their plate, a notice's weapon picture scales with the plate so it stays in its round hole, and dialogs only ever scroll up and down.
