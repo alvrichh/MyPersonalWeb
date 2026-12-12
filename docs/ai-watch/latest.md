@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-11
+# Daily AI maintenance report — 2026-12-12
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -11,30 +11,54 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Hugging Face: OK (8 relevant items)
 - Simon Willison: OK (8 relevant items)
 - GitHub AI & ML Blog: OK (8 relevant items)
-- GitHub Changelog: OK (6 relevant items)
+- GitHub Changelog: OK (8 relevant items)
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (5 relevant items)
-- MIT Technology Review AI: OK (4 relevant items)
-- The Verge AI: OK (7 relevant items)
+- MIT Technology Review AI: OK (3 relevant items)
+- The Verge AI: OK (5 relevant items)
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-11
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-11
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/risk-report-updates
-- **Security** — Anthropic News · 2026-12-11
+- **Security** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/security
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-11
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-11
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-11
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-11
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/cyber-verification-program
+- **GPT-6.3 Astra in GitHub Copilot** — GitHub Changelog · 2026-12-12
+  https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+- **Improvements to GitHub Copilot usage reporting** — GitHub Changelog · 2026-12-12
+  https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- **Introducing Claude Managed Agents for Amazon Bedrock (preview)** — AWS Machine Learning · 2026-12-11
+  https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+- **Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron** — NVIDIA Developer · 2026-12-11
+  https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
+- **Introducing GPT‑6.3 Astra** — OpenAI News · 2026-12-11
+  https://openai.com/index/introducing-gpt-6-3-astra
+- **How Mozilla used GPT-6 Cyber to find 146 Firefox bugs** — OpenAI News · 2026-12-11
+  https://openai.com/business/customer-stories/mozilla-firefox-security
+- **Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)** — Simon Willison · 2026-12-11
+  https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+- **GPT-6.3 Astra** — Simon Willison · 2026-12-11
+  https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+- **datasette-graphql 3.2a0** — Simon Willison · 2026-12-11
+  https://simonwillison.net/2026/Dec/11/datasette-graphql/
+- **Unpatched critical vulnerabilities in orjson** — Simon Willison · 2026-12-11
+  https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
+- **OpenAI says GPT-6.3 Astra now natively understands video and audio** — The Verge AI · 2026-12-11
+  https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+- **Elizabeth Warren is sharpening her knives for the AI industry** — The Verge AI · 2026-12-11
+  https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
 - **Gemini Notebook upgrade promises 93% fewer hallucinations** — Ars Technica AI · 2026-12-10
   https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
 - **How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-10
@@ -99,10 +123,8 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
 - **Google’s new Gemini transcription models are built right into the app** — The Verge AI · 2026-12-10
   https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
-- **I wore Google’s trendy new AI glasses for a week** — The Verge AI · 2026-12-10
-  https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on
-- **Enable safe agentic payments through your agent with AgentCore payments** — AWS Machine Learning · 2026-12-09
-  https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/
+- **Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications** — Azure Blog · 2026-12-09
+  https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
 - **Creative coding from algoraves to quantum computing** — GitHub AI & ML Blog · 2026-12-09
   https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
 - **12 years of the GitHub Security Bug Bounty program** — GitHub AI & ML Blog · 2026-12-09
@@ -123,20 +145,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/mazda-openai-automotive-design-astra
 - **How much water and electricity does AI use?** — OpenAI News · 2026-12-09
   https://openai.com/index/how-much-water-and-electricity-does-ai-use
-- **Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)** — Simon Willison · 2026-12-09
-  https://simonwillison.net/2026/Dec/9/running-local-llms/
-- **datasette-llama-server-mac 1.1.1a0** — Simon Willison · 2026-12-09
-  https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
-- **datasette-llama-server 0.1a0** — Simon Willison · 2026-12-09
-  https://simonwillison.net/2026/Dec/9/datasette-llama-server/
-- **datasette 1.0a48** — Simon Willison · 2026-12-09
-  https://simonwillison.net/2026/Dec/9/datasette/
-- **OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others** — The Verge AI · 2026-12-09
-  https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
-- **The transition to post-quantum cryptography is urgent but confusing** — The Verge AI · 2026-12-09
-  https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing
-- **Google is rolling out its Gemini AI agent for work** — The Verge AI · 2026-12-09
-  https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
 - **Microsoft president says AI models converse using "language" humans don't understand** — Ars Technica AI · 2026-12-08
   https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
 - **Google unveils Nano Banana 3 image model supporting transparency and layers** — Ars Technica AI · 2026-12-08
@@ -155,8 +163,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/vulnerability-response-with-ai
 - **Perplexity builds and secures AI search with Codex and Daybreak** — OpenAI News · 2026-12-08
   https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-- **Millennium expands access to OpenAI models and expertise** — OpenAI News · 2026-12-08
-  https://openai.com/index/millennium-expands-openai-access
 - **Copilot Fusion: #1 among coding agents, at one-third the cost** — GitHub AI & ML Blog · 2026-12-07
   https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
 - **Join Google and Kaggle’s new AI Evaluation Intensive** — Google AI Blog · 2026-12-07
@@ -165,8 +171,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
 - **Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization** — NVIDIA Developer · 2026-12-04
   https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/
-- **Expanding AI access for California’s public servants** — OpenAI News · 2026-12-04
-  https://openai.com/index/expanding-ai-access-california-government
 - **Introducing mid-conversation instructions in the Gemini API** — Google AI Blog · 2026-12-03
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
 - **3 Gemini holiday trends — and prompts to try** — Google AI Blog · 2026-12-03
@@ -177,19 +181,15 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 - **From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026** — Azure Blog · 2026-12-02
   https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
-- **How do you build securely when AI is writing more of the code?** — GitHub AI & ML Blog · 2026-12-02
-  https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/
-- **Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain** — NVIDIA Developer · 2026-12-02
-  https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
