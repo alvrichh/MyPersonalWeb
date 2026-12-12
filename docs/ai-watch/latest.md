@@ -17,7 +17,7 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (5 relevant items)
 - MIT Technology Review AI: OK (3 relevant items)
-- The Verge AI: OK (5 relevant items)
+- The Verge AI: OK (4 relevant items)
 
 ## Relevant AI updates
 
@@ -35,10 +35,14 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.anthropic.com/news/anthropic-cyber-mission
 - **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-12
   https://www.anthropic.com/news/cyber-verification-program
+- **Decision models in GitHub Copilot** — GitHub Changelog · 2026-12-12
+  https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
 - **GPT-6.3 Astra in GitHub Copilot** — GitHub Changelog · 2026-12-12
   https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
 - **Improvements to GitHub Copilot usage reporting** — GitHub Changelog · 2026-12-12
   https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- **OpenAI’s new water and power numbers are missing the big picture** — The Verge AI · 2026-12-12
+  https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 - **Introducing Claude Managed Agents for Amazon Bedrock (preview)** — AWS Machine Learning · 2026-12-11
   https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
 - **Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron** — NVIDIA Developer · 2026-12-11
@@ -119,18 +123,10 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/10/donate/
 - **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude** — The Verge AI · 2026-12-10
   https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
-- **Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling** — The Verge AI · 2026-12-10
-  https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-- **Google’s new Gemini transcription models are built right into the app** — The Verge AI · 2026-12-10
-  https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
-- **Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications** — Azure Blog · 2026-12-09
-  https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
 - **Creative coding from algoraves to quantum computing** — GitHub AI & ML Blog · 2026-12-09
   https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
 - **12 years of the GitHub Security Bug Bounty program** — GitHub AI & ML Blog · 2026-12-09
   https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
-- **Severity filters for GitHub Copilot code review** — GitHub Changelog · 2026-12-09
-  https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/
 - **Try your Google AI Ultra plan in eligible coding agents** — Google AI Blog · 2026-12-09
   https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
 - **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)** — Hugging Face · 2026-12-09
@@ -181,13 +177,17 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
 - **From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026** — Azure Blog · 2026-12-02
   https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
+- **How do you build securely when AI is writing more of the code?** — GitHub AI & ML Blog · 2026-12-02
+  https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/
+- **Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain** — NVIDIA Developer · 2026-12-02
+  https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.

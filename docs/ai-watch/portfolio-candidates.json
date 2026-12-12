@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:04:55.635Z",
+  "generatedAt": "2026-12-12T23:38:36.347Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -52,6 +52,31 @@
       ]
     },
     {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Decision models in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Improvements to GitHub Copilot usage reporting",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "label": "AI coding assistant workflows",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -77,35 +102,16 @@
       ]
     },
     {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Improvements to GitHub Copilot usage reporting",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Programmatic tool calling in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-          "date": "2026-12-10"
-        }
-      ]
-    },
-    {
       "label": "ChatGPT workflow design",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "date": "2026-12-12"
+        },
         {
           "title": "GPT-6.3 Astra",
           "source": "Simon Willison",
@@ -117,12 +123,6 @@
           "source": "The Verge AI",
           "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
           "date": "2026-12-10"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "date": "2026-12-09"
         }
       ]
     },
