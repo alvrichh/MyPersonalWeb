@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-12
+# Daily AI maintenance report — 2026-12-13
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -21,26 +21,32 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-12
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-12
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/risk-report-updates
-- **Security** — Anthropic News · 2026-12-12
+- **Security** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/security
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-12
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-12
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-12
+- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/anthropic-cyber-mission
-- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-12
+- **Expanding the Cyber Verification Program** — Anthropic News · 2026-12-13
   https://www.anthropic.com/news/cyber-verification-program
+- **GPT-6.3 Astra is a beast at video creation and 3D modeling** — Simon Willison · 2026-12-13
+  https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 - **Decision models in GitHub Copilot** — GitHub Changelog · 2026-12-12
   https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
 - **GPT-6.3 Astra in GitHub Copilot** — GitHub Changelog · 2026-12-12
   https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
 - **Improvements to GitHub Copilot usage reporting** — GitHub Changelog · 2026-12-12
   https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- **Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)** — Simon Willison · 2026-12-12
+  https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
+- **datasette-auth-atproto 0.1** — Simon Willison · 2026-12-12
+  https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 - **OpenAI’s new water and power numbers are missing the big picture** — The Verge AI · 2026-12-12
   https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 - **Introducing Claude Managed Agents for Amazon Bedrock (preview)** — AWS Machine Learning · 2026-12-11
@@ -115,12 +121,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/reconstructing-molecular-structures-with-ai
 - **sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)** — Simon Willison · 2026-12-10
   https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
-- **sqlite-utils 4.3** — Simon Willison · 2026-12-10
-  https://simonwillison.net/2026/Dec/10/sqlite-utils/
-- **Quoting Claude Model 4** — Simon Willison · 2026-12-10
-  https://simonwillison.net/2026/Dec/10/claude-model-4/
-- **PSF Fundraiser campaign for 2026** — Simon Willison · 2026-12-10
-  https://simonwillison.net/2026/Dec/10/donate/
 - **The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude** — The Verge AI · 2026-12-10
   https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
 - **Creative coding from algoraves to quantum computing** — GitHub AI & ML Blog · 2026-12-09
@@ -186,9 +186,9 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 

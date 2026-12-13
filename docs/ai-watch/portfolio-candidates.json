@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:38:36.347Z",
+  "generatedAt": "2026-12-13T23:26:31.435Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,18 +10,18 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "date": "2026-12-13"
         },
         {
           "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
           "date": "2026-12-11"
         }
       ]
@@ -35,7 +35,7 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -48,6 +48,31 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
           "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -98,31 +123,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
           "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "date": "2026-12-10"
         }
       ]
     },

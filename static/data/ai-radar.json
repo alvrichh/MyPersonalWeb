@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T23:38:36.347Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T23:26:31.435Z",
+  "date": "2026-12-13",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "source": "Anthropic News",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Security",
       "source": "Anthropic News",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "url": "https://www.anthropic.com/news/security",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -44,13 +44,27 @@
     {
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "source": "Anthropic News",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "date": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'l...",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Dev Tools",
+        "Multimodal"
+      ],
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     },
     {
       "title": "Decision models in GitHub Copilot",
@@ -179,18 +193,6 @@
       "image": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
     },
     {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "source": "Simon Willison",
-      "date": "2026-12-11",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to ...",
-      "tags": [
-        "ChatGPT",
-        "Models"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-    },
-    {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "The Verge AI",
       "date": "2026-12-11",
@@ -261,18 +263,18 @@
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "date": "2026-12-13"
         },
         {
           "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
           "date": "2026-12-11"
         }
       ]
@@ -286,7 +288,7 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         },
         {
           "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -299,6 +301,31 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
           "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -349,31 +376,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
           "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "date": "2026-12-10"
         }
       ]
     },
