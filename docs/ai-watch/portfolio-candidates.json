@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:24:34.262Z",
+  "generatedAt": "2026-12-16T18:36:50.959Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -38,16 +38,41 @@
           "date": "2026-12-16"
         },
         {
-          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-          "date": "2026-12-15"
+          "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-          "date": "2026-12-15"
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Meet Skydive",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -57,21 +82,65 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "MCP Apps in the GitHub Copilot app",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        },
+        {
           "title": "On-demand secret scanning expands to VS Code Chat",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
           "date": "2026-12-16"
-        },
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
         {
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "title": "MCP Apps in the GitHub Copilot app",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "MCP Apps in the GitHub Copilot app",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind",
+          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
           "date": "2026-12-15"
         }
       ]
@@ -81,6 +150,12 @@
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
+        {
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "date": "2026-12-16"
+        },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "source": "GitHub AI & ML Blog",
@@ -92,69 +167,6 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Copilot Automations: easier sharing and new tools",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Meet Skydive",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/meet-skydive",
-          "date": "2026-12-14"
         }
       ]
     },

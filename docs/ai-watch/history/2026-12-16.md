@@ -11,34 +11,70 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Hugging Face: OK (8 relevant items)
 - Simon Willison: OK (8 relevant items)
 - GitHub AI & ML Blog: OK (8 relevant items)
-- GitHub Changelog: OK (7 relevant items)
+- GitHub Changelog: OK (5 relevant items)
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (5 relevant items)
-- MIT Technology Review AI: OK (1 relevant items)
-- The Verge AI: OK (6 relevant items)
+- MIT Technology Review AI: OK (3 relevant items)
+- The Verge AI: OK (8 relevant items)
 
 ## Relevant AI updates
 
 - **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/joint-statement-cryptography
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-16
+  https://www.anthropic.com/news/risk-report-updates
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-16
+  https://www.anthropic.com/news/model-hardware-standard-arm
 - **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 - **Security** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/security
 - **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-16
-  https://www.anthropic.com/news/risk-report-updates
 - **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/expanding-partnership-gsa
 - **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-16
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **Introducing the Anthropic Cyber Mission** — Anthropic News · 2026-12-16
-  https://www.anthropic.com/news/anthropic-cyber-mission
+- **ChatGPT helped a man fight Airbnb. But his use of AI could cost him.** — Ars Technica AI · 2026-12-16
+  https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/
+- **Trust in Depth at work: Let agents do more, on your terms** — AWS Machine Learning · 2026-12-16
+  https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/
+- **How to use evals to make GitHub Copilot more effective** — GitHub AI & ML Blog · 2026-12-16
+  https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
+- **MCP Apps in the GitHub Copilot app** — GitHub Changelog · 2026-12-16
+  https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/
+- **Weekly scheduled AI scans for repositories** — GitHub Changelog · 2026-12-16
+  https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/
 - **On-demand secret scanning expands to VS Code Chat** — GitHub Changelog · 2026-12-16
   https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/
+- **Advancing frontier cyber defense with Gemini Titanium** — Google AI Blog · 2026-12-16
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- **Advancing frontier cyber defense with Gemini Titanium** — Google DeepMind · 2026-12-16
+  https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+- **Modernizing enterprise infrastructure for AI** — MIT Technology Review AI · 2026-12-16
+  https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+- **Making data security an advantage in the AI era** — MIT Technology Review AI · 2026-12-16
+  https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+- **Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills** — NVIDIA Developer · 2026-12-16
+  https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
+- **Build Your Next AI Project Using Open Models on NVIDIA Jetson** — NVIDIA Developer · 2026-12-16
+  https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
+- **How Deutsche Telekom turns conversation into connection** — OpenAI News · 2026-12-16
+  https://openai.com/business/customer-stories/deutsche-telekom-iaw
+- **How Brex is testing Daybreak to speed up security reviews** — OpenAI News · 2026-12-16
+  https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+- **datasette 1.0a49** — Simon Willison · 2026-12-16
+  https://simonwillison.net/2026/Dec/16/datasette/
+- **OpenAI thinks AI agents need to get simpler** — The Verge AI · 2026-12-16
+  https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
+- **Photoshop and Lightroom will let you disable generative AI** — The Verge AI · 2026-12-16
+  https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai
+- **States sue AI giants to halt ‘ultrahazardous’ AI development** — The Verge AI · 2026-12-16
+  https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity
+- **ChatGPT’s Skydive is a wild vision of the AI computer future** — The Verge AI · 2026-12-16
+  https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
 - **How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock** — AWS Machine Learning · 2026-12-15
   https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/
 - **Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring** — AWS Machine Learning · 2026-12-15
@@ -57,14 +93,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
 - **Kimi K3.1 Pro is now available in GitHub Copilot** — GitHub Changelog · 2026-12-15
   https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
-- **GitHub Copilot now supports computer use in cloud sessions** — GitHub Changelog · 2026-12-15
-  https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/
-- **Pull request artifacts are now in public preview** — GitHub Changelog · 2026-12-15
-  https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/
-- **Agent Merge in the cloud adds review fixes and easier rollout** — GitHub Changelog · 2026-12-15
-  https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/
-- **Copilot Automations: easier sharing and new tools** — GitHub Changelog · 2026-12-15
-  https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/
 - **A more helpful creative agent in Google Flow** — Google AI Blog · 2026-12-15
   https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
 - **How Gemini 4 is helping scientists accelerate their research** — Google AI Blog · 2026-12-15
@@ -105,10 +133,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
 - **Muse AI now has a Windows app** — The Verge AI · 2026-12-15
   https://www.theverge.com/games/1056824/meta-muse-windows-app
-- **Former Microsoft exec Joe Belfiore is back with a new AI app** — The Verge AI · 2026-12-15
-  https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch
-- **Fujifilm issues warning as vibe-coded firmware goes viral** — The Verge AI · 2026-12-15
-  https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
 - **The free Gemini Agent begins rolling out in Gemini app today** — Ars Technica AI · 2026-12-14
   https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
 - **re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands** — AWS Machine Learning · 2026-12-14
@@ -125,18 +149,10 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/is-insurance-the-answer
 - **Ollive AI keeps agents in check with the Decisions API and Codex** — OpenAI News · 2026-12-14
   https://openai.com/business/customer-stories/ollive-ai-decisions-api
-- **At CodeRabbit, a designer turns ideas into software with Codex** — OpenAI News · 2026-12-14
-  https://openai.com/business/customer-stories/coderabbit-design-production-codex
-- **How teams across MIXI build software with Codex** — OpenAI News · 2026-12-14
-  https://openai.com/business/customer-stories/mixi-codex
 - **Quoting Sarah Drasner** — Simon Willison · 2026-12-14
   https://simonwillison.net/2026/Dec/14/sarah-drasner/
 - **sqlite-utils 4.4** — Simon Willison · 2026-12-14
   https://simonwillison.net/2026/Dec/14/sqlite-utils/
-- **shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)** — Simon Willison · 2026-12-13
-  https://simonwillison.net/2026/Dec/13/shot-scraper-video/
-- **Introducing Claude Managed Agents for Amazon Bedrock (preview)** — AWS Machine Learning · 2026-12-11
-  https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
 - **Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron** — NVIDIA Developer · 2026-12-11
   https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/
 - **Gemini Notebook upgrade promises 93% fewer hallucinations** — Ars Technica AI · 2026-12-10
@@ -165,32 +181,16 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
 - **Creative coding from algoraves to quantum computing** — GitHub AI & ML Blog · 2026-12-09
   https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
-- **12 years of the GitHub Security Bug Bounty program** — GitHub AI & ML Blog · 2026-12-09
-  https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
-- **Try your Google AI Ultra plan in eligible coding agents** — Google AI Blog · 2026-12-09
-  https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-- **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)** — Hugging Face · 2026-12-09
-  https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
-- **Microsoft president says AI models converse using "language" humans don't understand** — Ars Technica AI · 2026-12-08
-  https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
-- **Google unveils Nano Banana 3 image model supporting transparency and layers** — Ars Technica AI · 2026-12-08
-  https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
-- **Secure your repository in two minutes with gh secure** — GitHub AI & ML Blog · 2026-12-08
-  https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/
-- **See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.** — Google AI Blog · 2026-12-08
-  https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-- **Create and edit images in Search with Nano Banana 3, our best image model yet.** — Google AI Blog · 2026-12-08
-  https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment

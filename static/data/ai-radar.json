@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:24:34.262Z",
+  "generatedAt": "2026-12-16T18:36:50.959Z",
   "date": "2026-12-16",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
@@ -20,6 +20,29 @@
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
     },
     {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "source": "Anthropic News",
+      "date": "2026-12-16",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "tags": [
+        "Claude"
+      ],
+      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "source": "Anthropic News",
+      "date": "2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Claude",
+        "Models"
+      ],
+      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"
+    },
+    {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
       "date": "2026-12-16",
@@ -31,26 +54,50 @@
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
     },
     {
-      "title": "Security",
-      "source": "Anthropic News",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "source": "Ars Technica AI",
       "date": "2026-12-16",
-      "url": "https://www.anthropic.com/news/security",
-      "summary": "AI update detected from an official or high-signal source.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
       "tags": [
-        "Claude"
+        "ChatGPT"
       ],
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
     },
     {
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "source": "Anthropic News",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "source": "AWS Machine Learning",
       "date": "2026-12-16",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "summary": "AI update detected from an official or high-signal source.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how ...",
       "tags": [
-        "Claude"
+        "Agents"
       ],
-      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22601-1.gif"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "source": "GitHub AI & ML Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "tags": [
+        "Copilot"
+      ],
+      "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png"
+    },
+    {
+      "title": "MCP Apps in the GitHub Copilot app",
+      "source": "GitHub Changelog",
+      "date": "2026-12-16",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+      "tags": [
+        "MCP",
+        "Copilot",
+        "Models"
+      ],
+      "image": "https://blog.github.com/changelog-social/new-releases.jpg"
     },
     {
       "title": "On-demand secret scanning expands to VS Code Chat",
@@ -65,180 +112,135 @@
       "image": "https://blog.github.com/changelog-social/new-releases.jpg"
     },
     {
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-15",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool...",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "tags": [
-        "Agents"
+        "Gemini",
+        "Models"
       ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ml-22525-fig1.png"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
     },
     {
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-15",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retriev...",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google DeepMind",
+      "date": "2026-12-16",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Gemini"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review AI",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s...",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review AI",
+      "date": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p...",
       "tags": [
         "Models"
       ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-1.png"
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600"
     },
     {
-      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-15",
-      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-      "summary": "Most teams start with a Q&amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;A to AWS Quick chat agents: what changes,...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21483-1.png"
-    },
-    {
-      "title": "Harness engineering in practice: moving Deep Insight from development to production",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-15",
-      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares ho...",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
       "tags": [
         "Agents",
         "Dev Tools"
       ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21083-1.png"
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png"
     },
     {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "source": "GitHub AI & ML Blog",
-      "date": "2026-12-15",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agen...",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
       "tags": [
         "Agents",
-        "Copilot",
-        "Dev Tools"
+        "Dev Tools",
+        "Multimodal",
+        "Models"
       ],
-      "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png"
     },
     {
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "source": "GitHub Changelog",
-      "date": "2026-12-15",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copi...",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "OpenAI News",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "tags": [
-        "Agents",
-        "Claude",
-        "Copilot",
-        "Dev Tools"
-      ],
-      "image": "https://blog.github.com/media/changelog/github-copilot-models-deprecated-on-december-14-2026/social.jpg"
-    },
-    {
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "source": "GitHub Changelog",
-      "date": "2026-12-15",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
-      "tags": [
-        "Copilot",
+        "ChatGPT",
         "Dev Tools",
         "Models"
       ],
-      "image": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "source": "GitHub Changelog",
-      "date": "2026-12-15",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub B...",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI News",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "tags": [
-        "Copilot"
+        "ChatGPT"
       ],
-      "image": "https://blog.github.com/media/changelog/github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/social.png"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "A more helpful creative agent in Google Flow",
-      "source": "Google AI Blog",
-      "date": "2026-12-15",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "source": "The Verge AI",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most ...",
       "tags": [
         "Agents",
-        "Gemini",
-        "Multimodal"
+        "ChatGPT"
       ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google AI Blog",
-      "date": "2026-12-15",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "source": "The Verge AI",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in...",
       "tags": [
-        "Gemini"
+        "AI"
       ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google DeepMind",
-      "date": "2026-12-15",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "AI update detected from an official or high-signal source.",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge AI",
+      "date": "2026-12-16",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat ...",
       "tags": [
-        "Gemini"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "source": "Google DeepMind",
-      "date": "2026-12-15",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Gemini",
+        "ChatGPT",
+        "Claude",
         "Models"
       ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "source": "Hugging Face",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "source": "Hugging Face",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "source": "Hugging Face",
-      "date": "2026-12-15",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "candidates": [
@@ -279,16 +281,41 @@
           "date": "2026-12-16"
         },
         {
-          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-          "date": "2026-12-15"
+          "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-          "date": "2026-12-15"
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Meet Skydive",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -298,21 +325,65 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "MCP Apps in the GitHub Copilot app",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        },
+        {
           "title": "On-demand secret scanning expands to VS Code Chat",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
           "date": "2026-12-16"
-        },
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
         {
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "title": "MCP Apps in the GitHub Copilot app",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "MCP Apps in the GitHub Copilot app",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind",
+          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
           "date": "2026-12-15"
         }
       ]
@@ -322,6 +393,12 @@
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
+        {
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "source": "NVIDIA Developer",
+          "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "date": "2026-12-16"
+        },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "source": "GitHub AI & ML Blog",
@@ -333,69 +410,6 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Copilot Automations: easier sharing and new tools",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Meet Skydive",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/meet-skydive",
-          "date": "2026-12-14"
         }
       ]
     },
