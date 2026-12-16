@@ -5,6 +5,7 @@ import { Header } from './components/Header';
 import { ScrollProgress, useReveal } from './components/PageEffects';
 import { About, Hero } from './sections/HeroAbout';
 import { Skills, Work } from './sections/Work';
+import { Sap } from './sections/Sap';
 import { Certificates, Education, Experience, Volunteering } from './sections/Experience';
 import { GithubActivity } from './sections/GithubActivity';
 import { Contact, Footer, OffTheClock, RadarPreview } from './sections/Closing';
@@ -28,12 +29,13 @@ function Layout({ home, children }: { home?: string; children: ReactNode }) {
 }
 
 function HomeContent() {
-  useReveal('.section-head, .work-item, .xp-item, .edu, .edu-col, .skills-grid > div, .off-body, .off-card, .contact > *');
+  useReveal('.section-head, .sap-logos, .sap-card, .work-item, .xp-item, .edu, .edu-col, .skills-grid > div, .off-body, .off-card, .contact > *');
   return (
     <Layout>
       <Hero />
       <About />
       <Experience />
+      <Sap />
       <Work />
       <section className="section wrap section-sub">
         <GithubActivity />

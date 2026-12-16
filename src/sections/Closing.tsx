@@ -70,7 +70,7 @@ export function OffTheClock() {
 
   return (
     <section className="section wrap off" id="off" aria-labelledby="off-title">
-      <SectionHead index="06" id="off-title" title="off.title" />
+      <SectionHead index="07" id="off-title" title="off.title" />
 
       <div className="off-body">
         <figure className="off-photo">

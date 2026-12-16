@@ -1,0 +1,137 @@
+/* SAP & AI: a logo strip, two cards and the agent across the full width */
+
+.sap-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 clamp(24px, 4vw, 36px);
+  padding: 0;
+  list-style: none;
+}
+
+.sap-logos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.3s var(--ease-out);
+}
+
+.sap-logos svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: currentColor;
+}
+
+.sap-logos li:hover {
+  color: var(--brand, var(--accent));
+  border-color: currentColor;
+  transform: translateY(-2px);
+}
+
+.sap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 24px);
+}
+
+.sap-card {
+  position: relative;
+  padding: clamp(20px, 3vw, 28px);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--paper-raised);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sap-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+  box-shadow: var(--shadow);
+}
+
+.sap-card h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.3rem, 2.1vw, 1.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.sap-card > p,
+.sap-agent-copy > p {
+  margin-top: 10px;
+  color: var(--ink-soft);
+}
+
+.sap-card .work-stack {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+.sap-agent {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(20px, 3vw, 36px);
+  align-items: center;
+}
+
+.sap-kicker {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sap-agent h3 {
+  margin-top: 6px;
+}
+
+.sap-agent h3 a {
+  text-decoration: none;
+}
+
+.sap-agent h3 a::after {
+  /* The whole card opens the repository. */
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.sap-agent:hover .arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+.sap-agent-img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--rule), var(--shadow);
+  transition: transform 0.4s var(--ease-out);
+}
+
+.sap-agent:hover .sap-agent-img {
+  transform: translateY(-3px) rotate(-0.5deg);
+}
+
+@media (max-width: 900px) {
+  .sap-grid,
+  .sap-agent {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.sap-card .work-points {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
