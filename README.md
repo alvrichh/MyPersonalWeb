@@ -6,6 +6,10 @@ React 19, TypeScript and SCSS, built with Vite. The pages are prerendered at
 build time, so they read fine without JavaScript, and React takes over in the
 browser. Eleven languages, light and dark themes and eight accent colours.
 
+<p align="center">
+  <a href="https://alvrich.vercel.app"><img src="./docs/readme/portfolio-preview.png" width="100%" alt="Portfolio home page in dark mode, with the avatar saying Hi" /></a>
+</p>
+
 ## Rights and licensing
 
 **Proprietary — All Rights Reserved.** The original code and content owned by
