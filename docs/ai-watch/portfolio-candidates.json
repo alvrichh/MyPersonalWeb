@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:24:08.631Z",
+  "generatedAt": "2026-12-16T03:24:34.262Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -7,22 +7,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "source": "Anthropic News",
+          "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -35,94 +35,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
           "date": "2026-12-15"
         },
         {
-          "title": "The free Gemini Agent begins rolling out in Gemini app today",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-          "date": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "The free Gemini Agent begins rolling out in Gemini app today",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "Gemini AI is getting a Muse-like agentic makeover",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-          "date": "2026-12-12"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Meet Skydive",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/meet-skydive",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "date": "2026-12-13"
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -132,22 +57,104 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Decision models in GitHub Copilot",
+          "title": "On-demand secret scanning expands to VS Code Chat",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-          "date": "2026-12-12"
+          "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "date": "2026-12-16"
         },
         {
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-          "date": "2026-12-12"
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "date": "2026-12-15"
         },
         {
-          "title": "Improvements to GitHub Copilot usage reporting",
+          "title": "GitHub Copilot models deprecated on December 14, 2026",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-          "date": "2026-12-12"
+          "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "label": "AI automation and workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Copilot Automations: easier sharing and new tools",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google DeepMind",
+          "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Gemini Decision 2: A frontier decision model",
+          "source": "Google DeepMind",
+          "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Meet Skydive",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-14"
         }
       ]
     },
