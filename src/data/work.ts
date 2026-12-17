@@ -24,6 +24,16 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    title: { key: 'sap.title' },
+    id: 'project-sap',
+    summary: 'sap.intro',
+    points: ['sap.ops.text', 'sap.ops.p3', 'sap.data.text', 'sap.data.p1', 'sap.data.p3'],
+    stack: 'SAP S/4HANA EWM · SAP ECC · SAP CPI · S/4HANA API · Snowflake · Azure Data Factory · Azure Functions · MCP · Entra ID',
+    year: '2024 –',
+    status: 'work.live',
+    image: './images/projects/sap-ai.jpg',
+  },
+  {
     title: { key: 'work.flow.title' },
     summary: 'work.bkd',
     stack: 'Flask · Azure SQL · Microsoft Graph · TSS API · Docker · Render',
