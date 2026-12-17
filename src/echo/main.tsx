@@ -3,6 +3,7 @@
 // already in echo.html, so the page reads the same without JavaScript.
 import { createRoot } from 'react-dom/client';
 import Noise from './bits/Noise';
+import ScrollFloat from './bits/ScrollFloat';
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -14,4 +15,20 @@ function mount(id: string, node: React.ReactNode) {
 // Film grain over the whole page: the black-and-white photos read like print.
 if (!reduceMotion) {
   mount('rb-noise', <Noise fixed opacity={0.09} fps={12} contrast={0.7} blendMode="overlay" zIndex={60} />);
+}
+
+// Big condensed titles float in letter by letter as they scroll into view.
+if (!reduceMotion) {
+  mount(
+    'rb-services',
+    <ScrollFloat containerClassName="services-title" effect="float" stagger={0.03} scrollStart="center bottom+=40%" scrollEnd="bottom bottom-=30%">
+      Services
+    </ScrollFloat>,
+  );
+  mount(
+    'rb-contact',
+    <ScrollFloat containerClassName="contact-title" effect="float" stagger={0.03} scrollStart="center bottom+=40%" scrollEnd="bottom bottom-=30%">
+      Get in touch
+    </ScrollFloat>,
+  );
 }
