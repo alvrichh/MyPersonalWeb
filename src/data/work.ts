@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
     title: { key: 'sap.title' },
     id: 'project-sap',
     summary: 'sap.intro',
-    points: ['sap.data.text', 'sap.data.p1', 'sap.data.p3'],
+    points: ['sap.data.p1', 'sap.data.p2', 'sap.data.p3'],
     stack: 'SAP CPI · S/4HANA API · Snowflake · Azure Data Factory · Azure Functions · MCP · Entra ID',
     year: '2024 –',
     status: 'work.live',
