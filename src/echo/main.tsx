@@ -4,6 +4,7 @@
 import { createRoot } from 'react-dom/client';
 import Noise from './bits/Noise';
 import ScrollFloat from './bits/ScrollFloat';
+import TextPressure from './bits/TextPressure';
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -32,3 +33,20 @@ if (!reduceMotion) {
     </ScrollFloat>,
   );
 }
+
+// "Let's Cook" stretches and thickens under the cursor (a slow wave on touch).
+mount(
+  'rb-cook',
+  <TextPressure
+    text="LET'S COOK"
+    textColor="#ffffff"
+    flex
+    width
+    weight
+    italic={false}
+    alpha={false}
+    idle={reduceMotion ? 'none' : 'wave'}
+    idleSpeed={0.8}
+    minFontSize={36}
+  />,
+);
