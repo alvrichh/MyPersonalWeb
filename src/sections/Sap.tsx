@@ -24,7 +24,7 @@ export function Sap() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="sap" aria-labelledby="sap-title">
-      <SectionHead index="04" id="sap-title" title="sap.title" intro="sap.intro" />
+      <SectionHead index="03" id="sap-title" title="sap.title" intro="sap.intro" />
 
       <ul className="sap-logos" aria-label={t('sap.logosLabel')}>
         {SAP_LOGOS.map((logo) => (

@@ -7,7 +7,6 @@ import { MobileMenu } from './MobileMenu';
 export const NAV: { id: string; label: MessageKey }[] = [
   { id: 'about', label: 'nav.about' },
   { id: 'tools', label: 'nav.tools' },
-  { id: 'services', label: 'nav.services' },
   { id: 'experience', label: 'nav.experience' },
   { id: 'sap', label: 'nav.sap' },
   { id: 'work', label: 'nav.work' },
