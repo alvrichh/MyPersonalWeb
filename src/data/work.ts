@@ -72,7 +72,7 @@ export const PROJECTS: Project[] = [
     stack: 'Claude Code · OpenAI Codex · MCP · Microsoft Learn · Azure AI Foundry · Bicep · Data Factory · API Management · Logic Apps · Microsoft Graph',
     year: '2026',
     status: 'work.open',
-    image: './images/projects/sap-azure-agent.svg',
+    image: './images/projects/sap-azure-agent.jpg',
   },
   {
     title: 'Meraki NetOps assistant',
