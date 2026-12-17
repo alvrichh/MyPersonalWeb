@@ -29,7 +29,7 @@ export function Work() {
   return (
     <section className="section wrap" id="work" aria-labelledby="work-title">
       <SectionHead
-        index="05"
+        index="04"
         id="work-title"
         title="work.title"
         intro="work.intro"
@@ -109,7 +109,7 @@ export function Skills() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="skills" aria-labelledby="skills-title">
-      <SectionHead index="06" id="skills-title" title="skills.title" intro="skills.intro" />
+      <SectionHead index="05" id="skills-title" title="skills.title" intro="skills.intro" />
       <dl className="skills-grid">
         {SKILLS.map((skill) => (
           <div key={skill.label}>
