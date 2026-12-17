@@ -126,6 +126,27 @@
     .service .more{grid-column:1;align-self:end;font-weight:700;text-decoration:underline;text-underline-offset:4px}
     @media(max-width:820px){.service{grid-template-columns:1fr}.service .thumb{grid-column:1;justify-self:start}}
 
+    /* ===== Seville: a few corners of home ===== */
+    .seville{background:var(--bone);padding:4vh clamp(18px,5vw,64px) 4vh}
+    .seville .services-title{margin-bottom:2vh}
+    .seville-lead{max-width:34em;color:#555;line-height:1.75;margin:0 0 6vh}
+    .seville-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(10px,1.4vw,18px)}
+    .postcard{position:relative;margin:0;overflow:hidden;background:#111;opacity:0;transform:translateY(40px);
+      transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+    .postcard.in{opacity:1;transform:none}
+    .postcard img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+    .postcard:hover img{transform:scale(1.04)}
+    .postcard figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:12px;
+      padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff;
+      font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    .postcard.setas{grid-column:span 4;aspect-ratio:3/2}
+    .postcard.giralda{grid-column:span 2}
+    .postcard.plaza{grid-column:span 6;aspect-ratio:3.38/1}
+    .postcard.skyline,.postcard.archivo{grid-column:span 3;aspect-ratio:16/10}
+    @media(max-width:820px){.seville-grid{grid-template-columns:1fr}
+      .postcard.setas,.postcard.giralda,.postcard.skyline,.postcard.archivo{grid-column:1;aspect-ratio:4/3}
+      .postcard.plaza{grid-column:1;aspect-ratio:16/9}}
+
     /* ===== let's cook ===== */
     .cook{background:var(--bone);padding:12vh clamp(18px,5vw,64px);text-align:center;overflow:hidden}
     .cook .frame{position:relative;max-width:1060px;margin:0 auto}
@@ -175,7 +196,7 @@
       justify-content:space-between;font-size:.8rem;color:#555}
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-      .service{opacity:1;transform:none}.manifesto .w{opacity:1}
+      .service,.postcard{opacity:1;transform:none}.manifesto .w{opacity:1}
     }
   </style>
 </head>
@@ -295,6 +316,20 @@
       </article>
     </section>
 
+    <!-- SEVILLE -->
+    <section class="seville" id="seville" aria-label="Sevilla">
+      <div class="rule-row"><span>Seville → Dublin</span><span>(Home)</span></div>
+      <div id="rb-seville"><h2 class="services-title">Sevilla</h2></div>
+      <p class="seville-lead">Where I studied, sold, trained teams and wrote my first lines of code. A few corners of the city I carry with me to Dublin.</p>
+      <div class="seville-grid">
+        <figure class="postcard setas"><img src="./images/seville-metropol-parasol.jpg" alt="Walkway on top of the Metropol Parasol (Las Setas), Seville" width="1800" height="1200" loading="lazy"><figcaption><span>Las Setas</span><span>Metropol Parasol</span></figcaption></figure>
+        <figure class="postcard giralda"><img src="./images/seville-cathedral.jpg" alt="Seville Cathedral and the Giralda from Plaza del Triunfo" width="1600" height="1200" loading="lazy" style="object-position:80% 50%"><figcaption><span>La Giralda</span><span>1198</span></figcaption></figure>
+        <figure class="postcard plaza"><img src="./images/seville-plaza-de-espana.jpg" alt="Panorama of Plaza de España, Seville" width="2400" height="710" loading="lazy"><figcaption><span>Plaza de España</span><span>1929</span></figcaption></figure>
+        <figure class="postcard skyline"><img src="./images/seville-from-the-giralda.jpg" alt="Seville rooftops seen from the Giralda, towards the Guadalquivir" width="1600" height="1065" loading="lazy"><figcaption><span>Desde la Giralda</span><span>Guadalquivir</span></figcaption></figure>
+        <figure class="postcard archivo"><img src="./images/seville-archivo-de-indias.jpg" alt="Seville Cathedral and the Archivo de Indias from above" width="1600" height="889" loading="lazy"><figcaption><span>Archivo de Indias</span><span>Catedral</span></figcaption></figure>
+      </div>
+    </section>
+
     <!-- LET'S COOK -->
     <section class="cook">
       <div class="frame">
@@ -331,7 +366,7 @@
     <div class="foot-card">
       <div class="foot-grid">
         <div><div class="name">Álvaro</div><div class="role">Full-Stack Developer</div></div>
-        <div><h5>Explore</h5><ul><li><a href="#work">Work</a></li><li><a href="#about">Manifesto</a></li><li><a href="#services">Services</a></li><li><a href="./game.html">Play Bug Hunter</a></li></ul></div>
+        <div><h5>Explore</h5><ul><li><a href="#work">Work</a></li><li><a href="#about">Manifesto</a></li><li><a href="#services">Services</a></li><li><a href="#seville">Sevilla</a></li><li><a href="./game.html">Play Bug Hunter</a></li></ul></div>
         <div><h5>Connect</h5><ul><li><a href="https://github.com/alvrichh" target="_blank" rel="noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/alvrich/" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://www.instagram.com/alvrichh" target="_blank" rel="noreferrer">Instagram</a></li></ul></div>
         <div><h5>Contact</h5><ul><li><a href="mailto:alvrodmol@gmail.com">alvrodmol@gmail.com</a></li><li><a href="https://calendly.com/alvrodmol" target="_blank" rel="noreferrer">Book a call</a></li><li>Seville → Dublin</li></ul></div>
       </div>
@@ -395,7 +430,7 @@
     const io = new IntersectionObserver(entries => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     }, { threshold: 0.15 });
-    document.querySelectorAll('.service').forEach(el => io.observe(el));
+    document.querySelectorAll('.service, .postcard').forEach(el => io.observe(el));
 
     // No backend: compose the email in the visitor's own mail app.
     document.getElementById('contactForm').addEventListener('submit', e => {
