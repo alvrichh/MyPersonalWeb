@@ -139,6 +139,10 @@
     .contact{background:var(--bone);padding:6vh clamp(18px,5vw,64px) 12vh}
     .contact h2{font-family:var(--cond);font-weight:400;font-size:clamp(4rem,13.5vw,13rem);line-height:.92;
       margin:0 0 5vh;text-transform:uppercase}
+    /* React Bits ScrollFloat keeps the page's own title type. */
+    h2.scroll-float.services-title{margin:0 0 6vh}
+    .contact h2.scroll-float{margin:0 0 5vh}
+    .scroll-float .scroll-float-text{font:inherit;line-height:inherit;letter-spacing:inherit;text-align:inherit}
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,7vw,110px)}
     @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
     .contact .lead{color:#444;line-height:1.75;font-size:1.05rem;max-width:30em}
@@ -260,7 +264,7 @@
         <div><h4>What I do</h4><p>Full-stack development, integrations and automation across Python, TypeScript, React, Azure and SAP S/4HANA — plus the dashboards that make operations visible.</p></div>
         <div><h4>How I work</h4><p>I listen first. Clear communication, small verifiable steps and continuous learning drive what I do, from Seville roots to an Ireland base.</p></div>
       </div>
-      <h2 class="services-title">Services</h2>
+      <div id="rb-services"><h2 class="services-title">Services</h2></div>
 
       <article class="service">
         <h3>Web Development<br>&amp; Website Redesign</h3><span class="num">( 01 )</span>
@@ -299,7 +303,7 @@
 
     <!-- CONTACT -->
     <section class="contact" id="contact">
-      <h2>Get in touch</h2>
+      <div id="rb-contact"><h2>Get in touch</h2></div>
       <div class="contact-grid">
         <div>
           <p class="lead">Tell me what hurts — a warehouse flow, a SAP screen nobody loves, an API held together with hope — and I'll tell you honestly whether I can make it boring.</p>
