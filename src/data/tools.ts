@@ -39,8 +39,8 @@ export const TOOLS: Tool[] = [
     visual: {
       kind: 'image',
       src: './images/projects/video-free-generator.jpg',
-      width: 960,
-      height: 600,
+      width: 1280,
+      height: 720,
       alt: 'tools.video.imgAlt',
       credit: {
         text: 'Footage: Lubo Ondrasko, CC BY 3.0',
