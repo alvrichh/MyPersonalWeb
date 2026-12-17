@@ -19,6 +19,12 @@
       insights.defer = true;
       insights.src = '/_vercel/insights/script.js';
       document.head.appendChild(insights);
+      // Vercel Speed Insights: real visitors' loading and responsiveness (Core Web Vitals), no cookies.
+      window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+      var speed = document.createElement('script');
+      speed.defer = true;
+      speed.src = '/_vercel/speed-insights/script.js';
+      document.head.appendChild(speed);
     }
   </script>
 </head>
