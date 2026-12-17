@@ -253,10 +253,6 @@
   "work.meraki.p1": "演示使用一家模拟的四办公室公司和真实故障：一个接入点离线、主线路在备用 4G 上运行，以及访客 VLAN 的 DHCP 地址已用尽。",
   "work.meraki.p2": "四个智能体使用相同的指令和诊断技能；Claude Code 和 Codex 已完成端到端测试。",
   "work.meraki.p3": "真实组织只需要在数据层前面加一个适配器：MCP 工具保持不变。",
-  "work.jobs.summary": "一个从头到尾负责求职的智能体：寻找职位、评估匹配度、为每个职位起草简历和求职信，并及时更新跟踪表。",
-  "work.jobs.p1": "基于 Mads Lorentzen 的开源框架 ai-job-search；我在此之上加了自己的跟踪表、PDF 简历和求职信模板，以及每日邮箱检查。",
-  "work.jobs.p2": "每个职位在投入时间之前都会得到一个匹配分数和理由。",
-  "work.jobs.p3": "个人资料和历史记录保存在私有仓库中：不会外传。",
   "sap.toolLink": "现在在“项目”栏目里有了自己的卡片",
   "work.clientsTitle": "客户网站",
   "work.clientsIntro": "为企业和个人发布的网站。"

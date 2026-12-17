@@ -253,10 +253,6 @@
   "work.meraki.p1": "Démo avec une entreprise simulée de quatre bureaux et de vraies pannes : un point d’accès hors ligne, la ligne principale sur le secours 4G et un VLAN invités à court de baux DHCP.",
   "work.meraki.p2": "Les mêmes instructions et la même skill de diagnostic pour les quatre agents ; Claude Code et Codex testés de bout en bout.",
   "work.meraki.p3": "Pour une vraie organisation, il suffit d’un adaptateur devant la couche de données : les outils MCP ne changent pas.",
-  "work.jobs.summary": "Un agent qui mène une recherche d’emploi de bout en bout : il trouve les offres, évalue l’adéquation, rédige un CV et une lettre pour chacune et tient le suivi à jour.",
-  "work.jobs.p1": "Basé sur le framework open source ai-job-search de Mads Lorentzen ; j’y ai ajouté mon propre tracker, des modèles de CV et de lettre en PDF, et une revue quotidienne de la boîte mail.",
-  "work.jobs.p2": "Chaque offre reçoit une note d’adéquation motivée avant d’y consacrer du temps.",
-  "work.jobs.p3": "Le profil et l’historique vivent dans un dépôt privé : rien n’en sort.",
   "sap.toolLink": "a désormais sa propre fiche dans Projets",
   "work.clientsTitle": "Sites pour des clients",
   "work.clientsIntro": "Sites publiés pour des entreprises et des particuliers."

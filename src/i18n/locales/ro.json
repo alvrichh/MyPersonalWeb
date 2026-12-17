@@ -253,10 +253,6 @@
   "work.meraki.p1": "Demo cu o companie simulată cu patru birouri și defecte reale: un access point offline, linia principală mergând pe backup 4G și un VLAN de oaspeți rămas fără leasing-uri DHCP.",
   "work.meraki.p2": "Aceleași instrucțiuni și același skill de triaj pentru toți cei patru agenți; Claude Code și Codex testate cap-coadă.",
   "work.meraki.p3": "O organizație reală are nevoie doar de un adaptor în fața stratului de date: uneltele MCP rămân aceleași.",
-  "work.jobs.summary": "Un agent care face căutarea unui job cap-coadă: găsește anunțuri, notează potrivirea, redactează un CV și o scrisoare de intenție pentru fiecare și ține tracker-ul la zi.",
-  "work.jobs.p1": "Construit pe framework-ul open source ai-job-search al lui Mads Lorentzen; peste el am adăugat propriul tracker, șabloane PDF pentru CV și scrisori și o revizuire zilnică a inbox-ului.",
-  "work.jobs.p2": "Fiecare anunț primește o notă de potrivire cu motivele ei înainte să se investească timp în el.",
-  "work.jobs.p3": "Profilul și istoricul stau într-un repository privat: nimic nu iese de acolo.",
   "sap.toolLink": "are acum propriul card la Proiecte",
   "work.clientsTitle": "Site-uri pentru clienți",
   "work.clientsIntro": "Site-uri publicate pentru afaceri și persoane fizice."

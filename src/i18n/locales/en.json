@@ -253,10 +253,6 @@
   "work.meraki.p1": "Demo with a simulated four-office company and real faults: an access point offline, the main line running on 4G backup and a guest VLAN out of DHCP leases.",
   "work.meraki.p2": "The same instructions and triage skill for all four agents; Claude Code and Codex tested end to end.",
   "work.meraki.p3": "A real organisation only needs an adapter in front of the data layer: the MCP tools stay the same.",
-  "work.jobs.summary": "An agent that runs a job search end to end: finds postings, scores the fit, drafts a CV and cover letter for each one and keeps the tracker up to date.",
-  "work.jobs.p1": "Built on Mads Lorentzen's open-source ai-job-search framework; on top I added my own tracker, PDF CV and letter templates, and a daily inbox review.",
-  "work.jobs.p2": "Every posting gets a fit score with its reasons before any time goes into it.",
-  "work.jobs.p3": "The profile and history live in a private repository: nothing leaves it.",
   "sap.toolLink": "now has its own entry under Work",
   "work.clientsTitle": "Client websites",
   "work.clientsIntro": "Websites published for businesses and individuals."
