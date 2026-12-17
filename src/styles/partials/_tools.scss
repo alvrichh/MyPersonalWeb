@@ -1,0 +1,190 @@
+/* Tools: the products first, one wide card each, copy beside a visual */
+
+.tool-list {
+  display: grid;
+  gap: clamp(18px, 3vw, 28px);
+}
+
+.tool-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(20px, 3.5vw, 44px);
+  align-items: center;
+  padding: clamp(20px, 3.2vw, 36px);
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+  background: var(--paper-raised);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tool-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+  box-shadow: var(--shadow);
+}
+
+/* Alternate the visual's side so the list reads as a sequence. */
+.tool-card:nth-child(even) .tool-visual {
+  order: -1;
+}
+
+.tool-kicker {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tool-card h3 {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+.tool-copy > p {
+  margin-top: 10px;
+  color: var(--ink-soft);
+}
+
+.tool-copy > .tool-pitch {
+  margin-top: 12px;
+  color: var(--ink);
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.45;
+}
+
+.tool-copy .work-points {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.tool-copy > .tool-for {
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.tool-for strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.tool-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.tool-copy .work-stack {
+  margin-top: 16px;
+  color: var(--muted);
+}
+
+.tool-visual {
+  margin: 0;
+  min-width: 0;
+}
+
+.tool-visual img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--rule), var(--shadow);
+  transition: transform 0.4s var(--ease-out);
+}
+
+.tool-card:hover .tool-visual img {
+  transform: translateY(-3px) rotate(-0.5deg);
+}
+
+.tool-visual figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+.tool-visual figcaption a {
+  color: inherit;
+}
+
+/* A short agent exchange, drawn like a terminal. */
+.tool-chat {
+  padding: clamp(16px, 2.4vw, 24px);
+  border-radius: 12px;
+  background: #0f1115;
+  color: #e6e6e6;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  box-shadow: 0 0 0 1px var(--rule), var(--shadow);
+}
+
+.tool-chat-ask {
+  color: #fff;
+}
+
+.tool-chat-ask span {
+  color: var(--accent);
+}
+
+.tool-chat ul {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  list-style: none;
+}
+
+.tool-chat li {
+  position: relative;
+  padding-left: 18px;
+  color: #c9ccd2;
+}
+
+.tool-chat li::before {
+  content: "•";
+  position: absolute;
+  left: 2px;
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .tool-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tool-card:nth-child(even) .tool-visual {
+    order: 0;
+  }
+}
+
+/* SAP section: the agent now lives in Tools, so leave a pointer. */
+.sap-tool-link {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+
+.sap-tool-link strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.sap-tool-link:hover .arrow {
+  color: var(--accent);
+  transform: translateY(-3px);
+}

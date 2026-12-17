@@ -105,3 +105,77 @@
 .work-private {
   color: var(--accent);
 }
+
+/* Client websites: smaller tiles under the main list, on purpose. */
+.client-sites {
+  margin-top: clamp(36px, 6vw, 64px);
+}
+
+.client-sites h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.2rem, 1.8vw, 1.4rem);
+}
+
+.client-sites-intro {
+  max-width: 40em;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.client-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.client-tile {
+  position: relative;
+  padding: 10px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--paper-raised);
+  transition: border-color 0.3s ease, transform 0.3s var(--ease-out);
+}
+
+.client-tile:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+  transform: translateY(-2px);
+}
+
+.client-tile img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.client-name {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.client-name a {
+  text-decoration: none;
+}
+
+.client-name a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.client-tile:hover .arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+.client-stack {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
