@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.59 - 2026-12-17
+
+- Siege Cartoon: the first battle teaches itself, as in Cartoon Siege. A round white cartoon glove points at what to press next (send a troop, the crossbow, the aim stick, the S tab for the powers) with a short line above it, and each step is passed by doing it; the last one says lightning costs mana and to bring down the enemy fortress. It shows only in the first world's battle before any victory, comes back on every try until it has been gone through once (`bugHunter.siege.cartoon.tutorial`), and never in duels, the Villain's campaign or a battle carried on.
+
 ## 1.16.58 - 2026-12-11
 
 - Each world's outfit is now the prize for winning that same world in Sprints: Intern on call for world 1, Lava-forged for world 2 (the fire world), and so on to the dragon for world 9. Before, winning a world gave the next world's outfit and the intern was free from the start. Customise shows each outfit locked until its own world is won ("World 1 · Sprints" for the intern). Saves keep every outfit they already have.

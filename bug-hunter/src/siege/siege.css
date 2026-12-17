@@ -1111,4 +1111,11 @@
 .siege-root .sg-result .sg-line p{margin:4px 0;font-weight:700}
 .siege-root .sg-result .sg-line strong{display:block;margin-top:4px;color:#ffd23f;font-weight:900}
 @media (max-height:500px){.sg-result .sg-scene{min-height:0}.sg-result .sg-speaker{height:min(40vh,200px)}}
-
+/* The first battle's coach: a round white cartoon glove, leaning to the right, pointing at what to press next, its word above it. */
+.sg-coach{position:fixed;z-index:60;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:6px;width:max-content;max-width:min(250px,calc(100vw - 16px));pointer-events:none}
+.sg-coach[hidden]{display:none}
+.sg-coach p{margin:0;padding:8px 12px;border:3px solid #1b1b1b;border-radius:14px;background:#fff8ea;color:#1b1426;font:900 clamp(13px,2.2vw,16px)/1.25 system-ui,sans-serif;text-align:center;box-shadow:0 4px 0 #1b1b1b}
+.sg-coach i{display:block;width:clamp(48px,8vw,64px);aspect-ratio:64/84;translate:calc(var(--hand,0px) + 6%) 0;rotate:200deg;filter:drop-shadow(0 -4px 3px #0009);animation:sg-coach .9s ease-in-out infinite;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 84'%3E%3Cg fill='%23fff' stroke='%231b1426' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'%3E%3Cellipse cx='12' cy='47' rx='8' ry='12.5' transform='rotate%28-32 12 47%29'/%3E%3Cpath d='M15 13a9 9 0 0 1 18 0V33a5.5 5.5 0 0 1 11 0a5.5 5.5 0 0 1 11 0V50a16 16 0 0 1-16 16H31a16 16 0 0 1-16-16Z'/%3E%3Cpath d='M33 31V45M44 34V44' fill='none' stroke-width='3'/%3E%3Crect x='18' y='62' width='34' height='18' rx='9'/%3E%3Cpath d='M26 71H44' fill='none' stroke='%23c9bddf' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E")}
+@keyframes sg-coach{50%{transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.sg-coach i{animation:none}}

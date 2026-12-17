@@ -97,6 +97,30 @@ export function openSiege(t: T, onClose: () => void, hero = { pic: '', name: '' 
      the page away (an iPhone short of memory, or the game left in the background) and loads it again, the battle can
      go on from where it was instead of being lost. Not duels: the rival's link is gone with the page. */
   const RESUME_KEY = 'bugHunter.siege.cartoon.resume';
+  /* The first battle teaches itself: a gloved finger points at what to press next (a troop, the crossbow, the aim, the
+     powers) and each step is passed by doing it. It comes back on every try until it has been gone through once. */
+  const TUTORIAL_KEY = 'bugHunter.siege.cartoon.tutorial';
+  const COACH = [['[data-sg-summon]:not(:disabled)', 'siegeCoachTroop'], ['[data-sg="fire"]', 'siegeCoachBow'], ['[data-sg-aim]', 'siegeCoachAim'], ['[data-sg-tab="special"]', 'siegeCoachPowers'], ['[data-sg="strike"]', 'siegeCoachGo']] as const;
+  let coachStep = -1, coachAim = 0, coachUntil = 0, coachShown = -1;
+  function coach() {
+    if (coachStep < 0 || !state) return;
+    const el = root.querySelector<HTMLElement>('.sg-coach'); if (!el) return;
+    const s = state;
+    if (coachStep === 0 && s.units.some(u => !u.side)) coachStep = 1;
+    if (coachStep === 1 && s.bow.drawing) { coachStep = 2; coachAim = s.aim; }
+    if (coachStep === 2 && Math.abs(s.aim - coachAim) > 60) coachStep = 3;
+    if (coachStep === 3 && tab === 'special') { coachStep = 4; coachUntil = performance.now() + 6000; storage.set(TUTORIAL_KEY, '1'); }
+    if (coachStep === 4 && performance.now() > coachUntil) { coachStep = -1; el.remove(); return; }
+    const [selector, key] = COACH[coachStep];
+    const target = root.querySelector<HTMLElement>(selector) ?? (coachStep === 0 ? root.querySelector<HTMLElement>('[data-sg-summon]') : null);
+    el.hidden = paused || s.phase !== 'fight' || !target || !!root.querySelector('.sg-overlay');
+    if (el.hidden) return;
+    if (coachShown !== coachStep) { coachShown = coachStep; el.querySelector('p')!.textContent = t(key); }
+    // The finger's tip on the target's top; the word above it, kept inside the screen.
+    const r = target!.getBoundingClientRect(), x = r.left + r.width / 2, half = el.offsetWidth / 2 + 8;
+    const cx = Math.max(half, Math.min(innerWidth - half, x));
+    el.style.left = `${cx.toFixed(1)}px`; el.style.top = `${Math.max(el.offsetHeight + 4, r.top - 2).toFixed(1)}px`; el.style.setProperty('--hand', `${(x - cx).toFixed(1)}px`);
+  }
   type Kept = { v: string; world: number; villain: boolean; selected: number[]; at: number; state: Siege };
   let keptAt = -1e9;
   function keepBattle(force = false) {
@@ -547,6 +571,8 @@ export function openSiege(t: T, onClose: () => void, hero = { pic: '', name: '' 
       <div class="sg-bar"><div class="sg-tabs" role="tablist">${(['land', 'air', 'special'] as const).map(k => `<button role="tab" data-sg-tab="${k}" aria-label="${t(k === 'land' ? 'siegeTabLand' : k === 'air' ? 'siegeTabAir' : 'siegeTabSpecial')}">${k === 'land' ? 'L' : k === 'air' ? 'A' : 'S'}</button>`).join('')}</div>
       <div class="sg-deck" data-sg-cards></div>
       <button data-sg="fire" class="sg-bow" aria-label="${t('siegeCannon')}"><img src="/images/game/arrows/fire.webp" alt=""><span data-sg-bow-label></span></button></div></div>`;
+    coachStep = !from && !duel && !villain && mode === 'cartoon' && world === 1 && !progress.victories.length && storage.get(TUTORIAL_KEY) !== '1' ? 0 : -1; coachShown = -1;
+    if (coachStep === 0) q('.sg-battle').insertAdjacentHTML('beforeend', '<div class="sg-coach" role="status" hidden><p></p><i aria-hidden="true"></i></div>');
     tab = 'land'; cards();
     window.addEventListener('resize', layoutBar, battleOptions);
     const canvas = q<HTMLCanvasElement>('canvas'); const ctx = canvas.getContext('2d')!;
@@ -733,6 +759,7 @@ export function openSiege(t: T, onClose: () => void, hero = { pic: '', name: '' 
     }
     q('[data-sg-aim]').setAttribute('aria-valuenow', String(Math.round(M.aimAt(s.aim))));
     q<HTMLInputElement>('[data-sg-camera]').value = String(Math.round(camera.x / Math.max(1, M.FIELD - camera.width) * 1000));
+    coach();
   }
   /** One of the owner's drawn moments played over the screen (`siege/fx/<name>-<frame>`): over `box` (screen pixels),
       frame by frame over `ms`, then gone. Nothing plays when motion is reduced. */
