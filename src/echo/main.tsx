@@ -27,6 +27,12 @@ if (!reduceMotion) {
     </ScrollFloat>,
   );
   mount(
+    'rb-seville',
+    <ScrollFloat containerClassName="services-title" effect="float" stagger={0.03} scrollStart="center bottom+=40%" scrollEnd="bottom bottom-=30%">
+      Sevilla
+    </ScrollFloat>,
+  );
+  mount(
     'rb-contact',
     <ScrollFloat containerClassName="contact-title" effect="float" stagger={0.03} scrollStart="center bottom+=40%" scrollEnd="bottom bottom-=30%">
       Get in touch
