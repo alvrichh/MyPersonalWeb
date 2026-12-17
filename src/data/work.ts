@@ -18,9 +18,59 @@ export type Project = {
   image?: string;
   /** A website made for a client: listed small, in its own grid. */
   client?: boolean;
+  /** Anchor id for the row, so other sections can link to it. */
+  id?: string;
 };
 
 export const PROJECTS: Project[] = [
+  {
+    title: 'Video Free Generator',
+    id: 'project-video-free-generator',
+    href: 'https://github.com/alvrichh/Video-Free-Generator',
+    external: true,
+    summary: 'work.video.summary',
+    points: ['work.video.p1', 'work.video.p2', 'work.video.p3'],
+    stack: 'Python · FFmpeg · Ollama · ComfyUI · Wikimedia Commons · Pexels · Render · ChatGPT',
+    year: '2026',
+    status: 'work.open',
+    image: './images/projects/video-free-generator.jpg',
+  },
+  {
+    title: 'sap-azure-agent',
+    id: 'project-sap-azure-agent',
+    href: 'https://github.com/alvrichh/sap-azure-agent',
+    external: true,
+    summary: 'sap.agent.text',
+    points: ['sap.agent.p1', 'sap.agent.p2', 'sap.agent.p3'],
+    stack: 'Claude Code · OpenAI Codex · MCP · Microsoft Learn · Azure AI Foundry · Bicep · Data Factory · API Management · Logic Apps · Microsoft Graph',
+    year: '2026',
+    status: 'work.open',
+    image: './images/projects/sap-azure-agent.svg',
+  },
+  {
+    title: 'Meraki NetOps assistant',
+    id: 'project-meraki-netops',
+    href: 'https://github.com/alvrichh/meraki-netops-assistant',
+    external: true,
+    summary: 'work.meraki.summary',
+    points: ['work.meraki.p1', 'work.meraki.p2', 'work.meraki.p3'],
+    stack: 'Python · MCP · Cisco Meraki Dashboard API v1 · Claude Code · Codex · Gemini CLI',
+    year: '2026',
+    status: 'work.open',
+    image: './images/projects/meraki-netops.jpg',
+  },
+  {
+    title: 'Job Search Agent',
+    id: 'project-job-search',
+    href: 'https://github.com/MadsLorentzen/ai-job-search',
+    external: true,
+    summary: 'work.jobs.summary',
+    points: ['work.jobs.p1', 'work.jobs.p2', 'work.jobs.p3'],
+    stack: 'Claude Code · Agent skills · Python · Bun · LaTeX · Gmail',
+    year: '2026',
+    status: 'work.live',
+    image: './images/projects/job-search-agent.jpg',
+  },
   {
     title: { key: 'work.flow.title' },
     summary: 'work.bkd',
@@ -95,7 +145,6 @@ export const PROJECTS: Project[] = [
     year: '2026',
     status: 'work.liveSite',
     image: './images/projects/neurolink.jpg',
-    client: true,
   },
   {
     title: 'Spain Motorcars',
