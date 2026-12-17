@@ -92,6 +92,9 @@
   object-fit: cover;
   box-shadow: 0 0 0 1px var(--rule), var(--shadow);
   transition: transform 0.4s var(--ease-out);
+  /* The hover tilt lifts the image above the row's link overlay; let clicks
+     through so the cover opens the project too. */
+  pointer-events: none;
 }
 
 .work-item:hover .work-thumb {
