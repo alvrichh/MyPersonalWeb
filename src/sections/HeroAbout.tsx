@@ -106,6 +106,9 @@ export function Hero() {
             <CalendarIcon />
             <span>{t('hero.call')}</span>
           </a>
+          <a className="button button-ghost" href="#tools">
+            <span>{t('nav.tools')}</span> <span aria-hidden="true">↓</span>
+          </a>
           <a className="button button-ghost" href="https://github.com/alvrichh" target="_blank" rel="noreferrer">
             <GitHubIcon />
             <span>GitHub</span>

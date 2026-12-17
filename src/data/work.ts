@@ -16,6 +16,8 @@ export type Project = {
   private?: boolean;
   /** Screenshot or cover, 960×600, under static/images/projects/. */
   image?: string;
+  /** A website made for a client: listed small, in its own grid. */
+  client?: boolean;
 };
 
 export const PROJECTS: Project[] = [
@@ -93,6 +95,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     status: 'work.liveSite',
     image: './images/projects/neurolink.jpg',
+    client: true,
   },
   {
     title: 'Spain Motorcars',
@@ -103,6 +106,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     status: 'work.liveSite',
     image: './images/projects/spainmotorcars.jpg',
+    client: true,
   },
   {
     title: 'Butakeando',
@@ -113,6 +117,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     status: 'work.liveSite',
     image: './images/projects/butakeando.jpg',
+    client: true,
   },
   {
     title: 'DEVOO Imports',
@@ -123,6 +128,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     status: 'work.liveSite',
     image: './images/projects/devoo.jpg',
+    client: true,
   },
   {
     title: 'This site',

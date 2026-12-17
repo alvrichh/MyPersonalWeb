@@ -15,18 +15,21 @@ export function SectionHead({ index, id, title, intro, action }: { index: string
 }
 
 // Keep the portfolio and its radar page together in the project list.
-const radarProject = PROJECTS.find(project => project.title === 'Live AI Radar');
-const displayedProjects = radarProject && PROJECTS.some(project => project.title === 'This site')
-  ? PROJECTS.filter(project => project !== radarProject).flatMap(project =>
+const mainProjects = PROJECTS.filter(project => !project.client);
+const clientSites = PROJECTS.filter(project => project.client);
+
+const radarProject = mainProjects.find(project => project.title === 'Live AI Radar');
+const displayedProjects = radarProject && mainProjects.some(project => project.title === 'This site')
+  ? mainProjects.filter(project => project !== radarProject).flatMap(project =>
       project.title === 'This site' ? [project, radarProject] : [project])
-  : PROJECTS;
+  : mainProjects;
 
 export function Work() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="work" aria-labelledby="work-title">
       <SectionHead
-        index="03"
+        index="04"
         id="work-title"
         title="work.title"
         intro="work.intro"
@@ -71,6 +74,33 @@ export function Work() {
           );
         })}
       </ol>
+
+      {clientSites.length > 0 && (
+        <div className="client-sites" aria-labelledby="client-sites-title">
+          <h3 id="client-sites-title">{t('work.clientsTitle')}</h3>
+          <p className="client-sites-intro">{t('work.clientsIntro')}</p>
+          <ul className="client-grid">
+            {clientSites.map((project) => {
+              const title = typeof project.title === 'string' ? project.title : t(project.title.key);
+              return (
+                <li className="client-tile" key={title}>
+                  {project.image && (
+                    <img src={project.image} alt="" width={960} height={600} loading="lazy" decoding="async" />
+                  )}
+                  <p className="client-name">
+                    {project.href ? (
+                      <a href={project.href} {...(project.external ? { target: '_blank', rel: 'noreferrer' } : {})}>
+                        {title} <span className="arrow" aria-hidden="true">↗</span>
+                      </a>
+                    ) : title}
+                  </p>
+                  <p className="client-stack">{project.stack}</p>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }
@@ -79,7 +109,7 @@ export function Skills() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="skills" aria-labelledby="skills-title">
-      <SectionHead index="04" id="skills-title" title="skills.title" intro="skills.intro" />
+      <SectionHead index="05" id="skills-title" title="skills.title" intro="skills.intro" />
       <dl className="skills-grid">
         {SKILLS.map((skill) => (
           <div key={skill.label}>

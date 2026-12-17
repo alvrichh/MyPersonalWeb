@@ -76,7 +76,7 @@ export function Experience() {
   return (
     <section className="section wrap" id="experience" aria-labelledby="exp-title">
       <SectionHead
-        index="01"
+        index="02"
         id="exp-title"
         title="exp.title"
         intro="exp.intro"
@@ -154,7 +154,7 @@ export function Education() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="education" aria-labelledby="edu-title">
-      <SectionHead index="05" id="edu-title" title="exp.eduTitle" intro="edu.intro" />
+      <SectionHead index="06" id="edu-title" title="exp.eduTitle" intro="edu.intro" />
 
       <ol className="edu-columns">
         {EDUCATION.map((school) => (

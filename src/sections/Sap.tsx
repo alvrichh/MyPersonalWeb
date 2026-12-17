@@ -20,13 +20,11 @@ const BLOCKS: Block[] = [
   },
 ];
 
-const AGENT_POINTS: MessageKey[] = ['sap.agent.p1', 'sap.agent.p2', 'sap.agent.p3'];
-
 export function Sap() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="sap" aria-labelledby="sap-title">
-      <SectionHead index="02" id="sap-title" title="sap.title" intro="sap.intro" />
+      <SectionHead index="03" id="sap-title" title="sap.title" intro="sap.intro" />
 
       <ul className="sap-logos" aria-label={t('sap.logosLabel')}>
         {SAP_LOGOS.map((logo) => (
@@ -51,30 +49,11 @@ export function Sap() {
           </article>
         ))}
 
-        <article className="sap-card sap-agent">
-          <div className="sap-agent-copy">
-            <p className="sap-kicker">{t('sap.agent.kicker')}</p>
-            <h3>
-              <a href="https://github.com/alvrichh/sap-azure-agent" target="_blank" rel="noreferrer">
-                sap-azure-agent <span className="arrow" aria-hidden="true">↗</span>
-              </a>
-            </h3>
-            <p>{t('sap.agent.text')}</p>
-            <ul className="work-points">
-              {AGENT_POINTS.map((point) => <li key={point}>{t(point)}</li>)}
-            </ul>
-            <p className="work-stack">Claude Code · OpenAI Codex · MCP · Microsoft Learn · Azure AI Foundry · Bicep · Data Factory · API Management · Logic Apps · Microsoft Graph</p>
-          </div>
-          <img
-            className="sap-agent-img"
-            src="./images/projects/sap-azure-agent.svg"
-            alt={t('sap.agent.imgAlt')}
-            width={1280}
-            height={820}
-            loading="lazy"
-            decoding="async"
-          />
-        </article>
+        <a className="sap-card sap-tool-link" href="#tool-sap">
+          <span className="sap-kicker">{t('sap.agent.kicker')}</span>
+          <strong>sap-azure-agent</strong>
+          <span>{t('sap.toolLink')} <span className="arrow" aria-hidden="true">↑</span></span>
+        </a>
       </div>
     </section>
   );
