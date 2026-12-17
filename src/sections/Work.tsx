@@ -29,7 +29,7 @@ export function Work() {
   return (
     <section className="section wrap" id="work" aria-labelledby="work-title">
       <SectionHead
-        index="04"
+        index="03"
         id="work-title"
         title="work.title"
         intro="work.intro"
@@ -45,7 +45,7 @@ export function Work() {
         {displayedProjects.map((project, index) => {
           const title = typeof project.title === 'string' ? project.title : t(project.title.key);
           return (
-            <li className="work-item" key={title}>
+            <li className="work-item" key={title} id={project.id}>
               <span className="work-num">{String(index + 1).padStart(2, '0')}</span>
               <div className="work-main">
                 <h3>
@@ -109,7 +109,7 @@ export function Skills() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="skills" aria-labelledby="skills-title">
-      <SectionHead index="05" id="skills-title" title="skills.title" intro="skills.intro" />
+      <SectionHead index="04" id="skills-title" title="skills.title" intro="skills.intro" />
       <dl className="skills-grid">
         {SKILLS.map((skill) => (
           <div key={skill.label}>

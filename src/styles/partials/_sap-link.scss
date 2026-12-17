@@ -1,0 +1,22 @@
+/* SAP section: the agent is listed under Projects, so leave a pointer. */
+.sap-tool-link {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+
+.sap-tool-link strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.sap-tool-link:hover .arrow {
+  color: var(--accent);
+  transform: translateY(-3px);
+}

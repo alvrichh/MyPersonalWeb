@@ -24,7 +24,7 @@ export function Sap() {
   const { t } = useI18n();
   return (
     <section className="section wrap" id="sap" aria-labelledby="sap-title">
-      <SectionHead index="03" id="sap-title" title="sap.title" intro="sap.intro" />
+      <SectionHead index="02" id="sap-title" title="sap.title" intro="sap.intro" />
 
       <ul className="sap-logos" aria-label={t('sap.logosLabel')}>
         {SAP_LOGOS.map((logo) => (
@@ -49,7 +49,7 @@ export function Sap() {
           </article>
         ))}
 
-        <a className="sap-card sap-tool-link" href="#tool-sap">
+        <a className="sap-card sap-tool-link" href="#project-sap-azure-agent">
           <span className="sap-kicker">{t('sap.agent.kicker')}</span>
           <strong>sap-azure-agent</strong>
           <span>{t('sap.toolLink')} <span className="arrow" aria-hidden="true">↑</span></span>
