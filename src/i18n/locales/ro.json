@@ -176,6 +176,7 @@
   "work.private": "Privat · întreabă-mă despre el",
   "work.radar": "O GitHub Action se trezește în fiecare dimineață, citește fluxurile oficiale despre AI și unelte pentru dezvoltatori și face commit unui fișier JSON. Această pagină îl afișează. Botul atinge datele, niciodată designul.",
   "work.site": "React și TypeScript cu SCSS, construit cu Vite și prerandat ca să se citească fără JavaScript. Unsprezece limbi, temă luminoasă și întunecată, opt culori de accent, și construit automat de GitHub Actions la fiecare push.",
+  "work.echo": "O versiune alternativă, editorială a acestui portofoliu într-un singur fișier HTML: un loader cu ochi care clipesc, tipografie condensată uriașă, o fotografie alb-negru integrată în titlu și animații la derulare. O bază reutilizabilă pentru pagini personale sau pentru clienți.",
   "work.smc": "Site-ul Spain Motorcars, un dealer care alege pe rând mașini premium de zi cu zi și câte un clasic: un site rapid de o pagină cu stocul, serviciile și procesul de cumpărare, în două limbi și cu mod întunecat.",
   "work.strattonApp": "Proiectul meu de final de studii (Dezvoltarea aplicațiilor web): o aplicație de gestionare a clienților pentru o firmă de consultanță energetică, cu un API REST securizat cu Spring Security și un frontend Angular, plus analiza din spate: cazuri de utilizare, modelul de date și prototipuri.",
   "work.sync.p1": "Autentificare corporativă cu Microsoft Entra ID, un strat suplimentar de JWT și vederi bazate pe roluri, cu e-mailuri automate când cineva primește acces la o secțiune.",

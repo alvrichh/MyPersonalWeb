@@ -34,6 +34,7 @@ export default defineConfig(({ isSsrBuild, command }) => {
             gym: 'gym.html',
             game: 'game.html',
             planning: 'planning.html',
+            echo: 'echo.html',
           },
         },
       },

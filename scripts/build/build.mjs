@@ -19,6 +19,7 @@ const requiredOutputFiles = [
   'gym.html',
   'planning.html',
   'calendar.html',
+  'echo.html',
   'game.html',
 ];
 
