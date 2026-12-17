@@ -188,6 +188,15 @@ export const PROJECTS: Project[] = [
     image: './images/projects/portfolio.jpg',
   },
   {
+    title: 'ALVRICH editorial',
+    href: './echo.html',
+    summary: 'work.echo',
+    stack: 'HTML · CSS · JavaScript',
+    year: '2026',
+    status: 'work.personal',
+    image: './images/projects/echo.jpg',
+  },
+  {
     title: { key: 'off.calTitle' },
     href: './calendar.html',
     summary: 'work.calendar',
