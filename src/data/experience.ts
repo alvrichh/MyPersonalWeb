@@ -46,7 +46,7 @@ export const JOBS: Job[] = [
       period: { start: '2026-01', type: 'fulltime', place: 'ireland', mode: 'remote' },
       summary: 'xp.synovia.summary',
       points: ['xp.synovia.p1', 'xp.synovia.p2', 'xp.synovia.p3', 'xp.synovia.p4', 'xp.synovia.p5', 'xp.synovia.p6', 'xp.sap.p1'],
-      tags: ['Python', 'FastAPI', 'Flask', 'Azure', 'Microsoft Graph', 'Entra ID', 'SAP EWM', 'SAP ECC', 'Snowflake', 'Azure Data Factory', 'Dynamics 365', 'UAT'],
+      tags: ['Python', 'FastAPI', 'Flask', 'Azure', 'Microsoft Graph', 'Entra ID', 'SAP EWM', 'SAP ECC', 'Snowflake', 'Azure Data Factory', 'Dynamics 365', 'UAT', 'Power BI', 'SharePoint'],
     }],
   },
   {
@@ -84,7 +84,7 @@ export const JOBS: Job[] = [
         period: { start: '2025-05', end: '2026-01' },
         summary: 'xp.sap.summary',
         points: ['xp.sap.monitor', 'xp.sap.training', 'xp.sap.p2', 'xp.sap.p3', 'xp.sap.p4', 'xp.sap.p5', 'xp.sap.p6', 'xp.sap.p7'],
-        tags: ['SAP S/4HANA', 'SAP EWM', 'Zebra', 'ProGlove', 'Power BI', 'SQL', 'Excel', 'SharePoint', 'Microsoft Teams', 'SOPs'],
+        tags: ['SAP S/4HANA', 'SAP EWM', 'Zebra', 'ProGlove', 'SQL', 'Excel', 'Microsoft Teams', 'SOPs'],
       },
       {
         title: 'System Admin',
