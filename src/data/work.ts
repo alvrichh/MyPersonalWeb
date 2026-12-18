@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     id: 'project-sap',
     summary: 'sap.intro',
     points: ['sap.data.p1', 'sap.data.p2'],
-    stack: 'SAP CPI · S/4HANA API · Snowflake · Azure Data Factory · Azure Functions · MCP · Entra ID',
+    stack: 'SAP CPI · S/4HANA API · Snowflake · Azure Functions',
     year: '2024 –',
     status: 'work.live',
     image: './images/projects/sap-ai.jpg',
