@@ -45,7 +45,7 @@ export const JOBS: Job[] = [
       title: 'Fusion Analyst',
       period: { start: '2026-01', type: 'fulltime', place: 'ireland', mode: 'remote' },
       summary: 'xp.synovia.summary',
-      points: ['xp.synovia.p1', 'xp.synovia.p2', 'xp.synovia.p3', 'xp.synovia.p4', 'xp.synovia.p5', 'xp.synovia.p6', 'xp.sap.p1'],
+      points: ['xp.synovia.p1', 'xp.synovia.p2', 'xp.synovia.p3', 'xp.synovia.p4', 'xp.synovia.p5', 'xp.synovia.p6', 'xp.synovia.d365', 'xp.synovia.tickets', 'xp.sap.p1'],
       tags: ['Python', 'FastAPI', 'Flask', 'Azure', 'Microsoft Graph', 'Entra ID', 'SAP EWM', 'SAP ECC', 'Snowflake', 'Azure Data Factory', 'Dynamics 365', 'UAT', 'Power BI', 'SharePoint'],
     }],
   },
