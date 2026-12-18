@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:49:50.758Z",
+  "generatedAt": "2026-12-18T14:38:21.755Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,13 +10,19 @@
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -29,44 +35,19 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
-          "title": "GitHub Copilot is now generally available in Xcode",
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-          "date": "2026-12-17"
+          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "date": "2026-12-18"
         },
         {
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "GitHub Copilot is now generally available in Xcode",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-          "source": "NVIDIA Developer",
-          "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Datasette Enrichments (Datasette Advent Day 16)",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-          "date": "2026-12-16"
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -76,22 +57,60 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "GitHub Copilot app versions now available in the usage metrics API",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "label": "AI developer tooling",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Quoting Hang Xu",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+          "date": "2026-12-18"
+        },
+        {
           "title": "GitHub Copilot is now generally available in Xcode",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
           "date": "2026-12-17"
-        },
-        {
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Enterprise teams now support up to 15,000 members",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-          "date": "2026-12-16"
         }
       ]
     },
@@ -101,22 +120,35 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "llm-openai-via-codex 0.1a1",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Quoting Gilad Edelman",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+          "date": "2026-12-18"
+        },
+        {
           "title": "PerfectTed is making AI everyone’s advantage",
           "source": "OpenAI News",
           "link": "https://openai.com/business/customer-stories/perfectted",
           "date": "2026-12-17"
-        },
+        }
+      ]
+    },
+    {
+      "label": "AI automation and workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
         {
-          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-          "date": "2026-12-16"
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -126,46 +158,15 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "List GitHub Code Quality findings with the GitHub MCP server",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+          "date": "2026-12-17"
+        },
+        {
           "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "MCP Apps in the GitHub Copilot app",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "MCP Apps in the GitHub Copilot app",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
           "date": "2026-12-16"
         }
       ]
