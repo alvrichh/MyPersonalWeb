@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:38:21.755Z",
+  "generatedAt": "2026-12-19T13:47:33.227Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,18 +10,18 @@
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-18"
+          "date": "2026-12-19"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-18"
+          "date": "2026-12-19"
         },
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "date": "2026-12-18"
         }
       ]
@@ -35,12 +35,62 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
           "date": "2026-12-18"
         },
         {
-          "title": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "source": "Ars Technica AI",
+          "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Gemini Helium in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Gemini Helium in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
           "date": "2026-12-18"
         },
         {
@@ -57,21 +107,21 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Gemini Helium in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Separate policy for Copilot in GitHub Mobile",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Corrected VS Code agent counts in Copilot usage metrics",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "GitHub Copilot app versions now available in the usage metrics API",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
           "date": "2026-12-18"
         }
       ]
@@ -90,52 +140,27 @@
       ]
     },
     {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Quoting Hang Xu",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "GitHub Copilot is now generally available in Xcode",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
       "label": "ChatGPT workflow design",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "llm-openai-via-codex 0.1a1",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Quoting Gilad Edelman",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "PerfectTed is making AI everyone’s advantage",
+          "title": "How we built Intelligent UI in ChatGPT",
           "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/perfectted",
-          "date": "2026-12-17"
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "source": "OpenAI News",
+          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -149,25 +174,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "label": "MCP / tool-connected assistants",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "List GitHub Code Quality findings with the GitHub MCP server",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-          "date": "2026-12-16"
         }
       ]
     }
