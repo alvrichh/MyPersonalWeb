@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T13:47:33.227Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T14:01:03.721Z",
+  "date": "2026-12-20",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "source": "Anthropic News",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,26 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "source": "Simon Willison",
+      "date": "2026-12-19",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded...",
+      "tags": [
+        "Agents",
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -230,17 +243,6 @@
         "Dev Tools"
       ],
       "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "tags": [
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
     }
   ],
   "candidates": [
@@ -253,19 +255,19 @@
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-19"
+          "date": "2026-12-20"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-19"
+          "date": "2026-12-20"
         },
         {
-          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "date": "2026-12-18"
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "date": "2026-12-19"
         }
       ]
     },
@@ -278,18 +280,43 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
           "date": "2026-12-19"
         },
         {
-          "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+          "title": "The year AI got better, and the backlash got worse",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
           "date": "2026-12-18"
         },
         {
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title": "Gemini Helium in GitHub Copilot",
           "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
           "date": "2026-12-18"
         }
       ]
@@ -316,31 +343,6 @@
           "source": "Google AI Blog",
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "date": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Introducing GLM 5.4 on Amazon Bedrock",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Gemini Helium in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "date": "2026-12-18"
         }
       ]
     },

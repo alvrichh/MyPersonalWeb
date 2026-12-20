@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-19
+# Daily AI maintenance report — 2026-12-20
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -17,26 +17,32 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (7 relevant items)
 - MIT Technology Review AI: OK (3 relevant items)
-- The Verge AI: OK (5 relevant items)
+- The Verge AI: OK (4 relevant items)
 
 ## Relevant AI updates
 
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-19
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/risk-report-updates
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-19
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-19
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-19
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-19
+- **Security** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-19
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-19
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-19
+- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-20
   https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
+- **How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)** — Simon Willison · 2026-12-19
+  https://simonwillison.net/2026/Dec/19/datasette-io/
+- **Quoting Maciej Cegłowski** — Simon Willison · 2026-12-19
+  https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
+- **The year AI got better, and the backlash got worse** — The Verge AI · 2026-12-19
+  https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 - **Anthropic wants to solve biology. It needs scientists’ help.** — Ars Technica AI · 2026-12-18
   https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen** — Ars Technica AI · 2026-12-18
@@ -133,14 +139,8 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
 - **datasette-enrichments-re2 0.2a0** — Simon Willison · 2026-12-17
   https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
-- **re2-pyodide v1.1.20261208** — Simon Willison · 2026-12-17
-  https://simonwillison.net/2026/Dec/17/re2-pyodide/
 - **People are going viral turning GPT-6.3 Astra into a surveillance machine** — The Verge AI · 2026-12-17
   https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
-- **You can use Claude to dictate text in other apps and websites now** — The Verge AI · 2026-12-17
-  https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
-- **Who’s responsible for what an AI agent does with your money? No one’s sure** — The Verge AI · 2026-12-17
-  https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law
 - **ChatGPT helped a man fight Airbnb. But his use of AI could cost him.** — Ars Technica AI · 2026-12-16
   https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/
 - **Build agentic customer research workflows with AWS Quick and Listen Labs** — AWS Machine Learning · 2026-12-16
@@ -163,8 +163,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
 - **Build Your Next AI Project Using Open Models on NVIDIA Jetson** — NVIDIA Developer · 2026-12-16
   https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
-- **Datasette Enrichments (Datasette Advent Day 16)** — Simon Willison · 2026-12-16
-  https://simonwillison.net/2026/Dec/16/datasette-enrichments/
 - **How GitHub Copilot Fusion can save energy on coding agent tasks** — GitHub AI & ML Blog · 2026-12-15
   https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
 - **A more helpful creative agent in Google Flow** — Google AI Blog · 2026-12-15
@@ -181,13 +179,15 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://huggingface.co/blog/phonon-small
 - **NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents** — NVIDIA Developer · 2026-12-15
   https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+- **The free Gemini Agent begins rolling out in Gemini app today** — Ars Technica AI · 2026-12-14
+  https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
