@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T14:01:03.721Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T17:30:01.486Z",
+  "date": "2026-12-21",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "source": "Anthropic News",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "tags": [
@@ -20,7 +20,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,93 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "source": "Azure Blog",
+      "date": "2026-12-21",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cl...",
+      "tags": [
+        "ChatGPT"
+      ],
+      "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "source": "GitHub AI & ML Blog",
+      "date": "2026-12-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "tags": [
+        "Copilot"
+      ],
+      "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
+    },
+    {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "source": "GitHub Changelog",
+      "date": "2026-12-21",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+      "tags": [
+        "ChatGPT",
+        "Copilot"
+      ],
+      "image": "https://blog.github.com/media/changelog/gpt-ada-is-now-in-private-preview-for-github-copilot/social.png"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "date": "2026-12-21",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI News",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "ChatGPT",
+        "Models"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge AI",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "source": "The Verge AI",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon...",
+      "tags": [
+        "ChatGPT",
+        "Models"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -160,89 +240,6 @@
         "Dev Tools"
       ],
       "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png"
-    },
-    {
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "source": "GitHub Changelog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appea...",
-      "tags": [
-        "Dev Tools"
-      ],
-      "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png"
-    },
-    {
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "source": "GitHub Changelog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The Gi...",
-      "tags": [
-        "Copilot"
-      ],
-      "image": "https://blog.github.com/media/changelog/standalone-policy-for-copilot-in-github-mobile-ga/header.jpg"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "Google AI Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "tags": [
-        "Agents",
-        "Gemini"
-      ],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "source": "Hugging Face",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Agents",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png"
-    },
-    {
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-18",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
-      "tags": [
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop-768x432.png"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Dev Tools"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
     }
   ],
   "candidates": [
@@ -255,13 +252,13 @@
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
           "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -280,19 +277,44 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
-          "title": "Quoting Maciej Cegłowski",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-          "date": "2026-12-19"
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "date": "2026-12-21"
         },
         {
-          "title": "The year AI got better, and the backlash got worse",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
           "source": "The Verge AI",
-          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-          "date": "2026-12-19"
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -347,31 +369,6 @@
       ]
     },
     {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Gemini Helium in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Separate policy for Copilot in GitHub Mobile",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
       "label": "AI developer tooling",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -402,9 +399,9 @@
           "date": "2026-12-18"
         },
         {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title": "Market beyond your means",
           "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "link": "https://openai.com/index/market-beyond-your-means",
           "date": "2026-12-18"
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:01:03.721Z",
+  "generatedAt": "2026-12-21T17:30:01.486Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,13 +10,13 @@
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
           "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -35,19 +35,44 @@
           "title": "Donating Agent Skills to the Agentic AI Foundation",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
-          "title": "Quoting Maciej Cegłowski",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-          "date": "2026-12-19"
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "date": "2026-12-21"
         },
         {
-          "title": "The year AI got better, and the backlash got worse",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
           "source": "The Verge AI",
-          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-          "date": "2026-12-19"
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -102,31 +127,6 @@
       ]
     },
     {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Gemini Helium in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Separate policy for Copilot in GitHub Mobile",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
       "label": "AI developer tooling",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -157,9 +157,9 @@
           "date": "2026-12-18"
         },
         {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title": "Market beyond your means",
           "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "link": "https://openai.com/index/market-beyond-your-means",
           "date": "2026-12-18"
         }
       ]
