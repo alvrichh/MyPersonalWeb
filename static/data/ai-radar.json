@@ -1,26 +1,15 @@
 {
-  "generatedAt": "2026-12-21T17:30:01.486Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T15:30:38.999Z",
+  "date": "2026-12-22",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
   "portfolioAngle": "Use these signals to decide whether new AI/agent capabilities deserve a future portfolio card.",
   "items": [
     {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "source": "Anthropic News",
-      "date": "2026-12-21",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "tags": [
-        "Claude"
-      ],
-      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
-    },
-    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -31,9 +20,20 @@
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
     },
     {
+      "title": "Updating Claude’s constitution",
+      "source": "Anthropic News",
+      "date": "2026-12-22",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "tags": [
+        "Claude"
+      ],
+      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
+    },
+    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,7 +45,7 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -54,15 +54,83 @@
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
     },
     {
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "source": "Azure Blog",
-      "date": "2026-12-21",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cl...",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind",
+      "date": "2026-12-22",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tags": [
-        "ChatGPT"
+        "Agents"
       ],
-      "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg"
+      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source": "The Verge AI",
+      "date": "2026-12-22",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot...",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "source": "The Verge AI",
+      "date": "2026-12-22",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge...",
+      "tags": [
+        "Agents",
+        "Models"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "tags": [
+        "Claude",
+        "Models"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png"
+    },
+    {
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime l...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-1-1.png"
+    },
+    {
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document...",
+      "tags": [
+        "Dev Tools"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-1.png"
     },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
@@ -76,6 +144,19 @@
       "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
     },
     {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "date": "2026-12-21",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitH...",
+      "tags": [
+        "Claude",
+        "Copilot",
+        "Models"
+      ],
+      "image": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png"
+    },
+    {
       "title": "GPT-Ada is now in private preview for GitHub Copilot",
       "source": "GitHub Changelog",
       "date": "2026-12-21",
@@ -86,6 +167,17 @@
         "Copilot"
       ],
       "image": "https://blog.github.com/media/changelog/gpt-ada-is-now-in-private-preview-for-github-copilot/social.png"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "source": "Google AI Blog",
+      "date": "2026-12-21",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "tags": [
+        "Gemini"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -111,135 +203,39 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "source": "The Verge AI",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh...",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "tags": [
-        "Agents"
+        "ChatGPT"
       ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "source": "The Verge AI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon...",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "tags": [
         "ChatGPT",
         "Models"
       ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Quoting Maciej Cegłowski",
+      "title": "Quoting Artificial Analysis",
       "source": "Simon Willison",
-      "date": "2026-12-19",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded...",
+      "date": "2026-12-21",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scor...",
       "tags": [
-        "Agents",
-        "Dev Tools",
+        "Claude",
         "Models"
       ],
-      "image": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-    },
-    {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "Ars Technica AI",
-      "date": "2026-12-18",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "tags": [
-        "Claude"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
-    },
-    {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "source": "Ars Technica AI",
-      "date": "2026-12-18",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "tags": [
-        "Gemini"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
-    },
-    {
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-18",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI...",
-      "tags": [
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png"
-    },
-    {
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-18",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number...",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png"
-    },
-    {
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-18",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22669/ML-22669-1.gif"
-    },
-    {
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "source": "GitHub AI & ML Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-      "tags": [
-        "Dev Tools"
-      ],
-      "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png"
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "source": "GitHub Changelog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot mod...",
-      "tags": [
-        "Agents",
-        "Copilot",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://blog.github.com/changelog-social/deprecations.jpg"
-    },
-    {
-      "title": "Gemini Helium in GitHub Copilot",
-      "source": "GitHub Changelog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Hel...",
-      "tags": [
-        "Agents",
-        "Copilot",
-        "Gemini",
-        "Dev Tools"
-      ],
-      "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png"
+      "image": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
     }
   ],
   "candidates": [
@@ -249,22 +245,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Updating Claude’s constitution",
+          "source": "Anthropic News",
+          "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-          "date": "2026-12-19"
+          "date": "2026-12-22"
         }
       ]
     },
@@ -274,22 +270,47 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Donating Agent Skills to the Agentic AI Foundation",
-          "source": "Anthropic News",
-          "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-          "date": "2026-12-21"
+          "title": "Bringing real-time security oversight to AI agents",
+          "source": "Google DeepMind",
+          "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "date": "2026-12-22"
         },
         {
-          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "title": "Meta Muses can now talk to each other",
           "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
           "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "date": "2026-12-19"
         }
       ]
     },
@@ -305,41 +326,16 @@
           "date": "2026-12-21"
         },
         {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "date": "2026-12-21"
+        },
+        {
           "title": "GPT-Ada is now in private preview for GitHub Copilot",
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
           "date": "2026-12-21"
-        },
-        {
-          "title": "GitHub Copilot models deprecated on December 18, 2026",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Quoting Maciej Cegłowski",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Introducing GLM 5.4 on Amazon Bedrock",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Gemini Helium in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -349,22 +345,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "date": "2026-12-21"
+        },
+        {
           "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
           "source": "Ars Technica AI",
           "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
           "date": "2026-12-18"
-        },
-        {
-          "title": "Gemini Helium in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "date": "2026-12-16"
         }
       ]
     },
@@ -374,10 +370,10 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Corrected VS Code agent counts in Copilot usage metrics",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-          "date": "2026-12-18"
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -386,6 +382,12 @@
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "date": "2026-12-21"
+        },
         {
           "title": "How we built Intelligent UI in ChatGPT",
           "source": "OpenAI News",
@@ -396,12 +398,6 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "source": "OpenAI News",
           "link": "https://openai.com/index/introducing-gpt-live-1-2",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Market beyond your means",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/market-beyond-your-means",
           "date": "2026-12-18"
         }
       ]

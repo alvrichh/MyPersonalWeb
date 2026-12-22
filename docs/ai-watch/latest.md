@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-21
+# Daily AI maintenance report — 2026-12-22
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -11,42 +11,76 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Hugging Face: OK (8 relevant items)
 - Simon Willison: OK (8 relevant items)
 - GitHub AI & ML Blog: OK (8 relevant items)
-- GitHub Changelog: OK (8 relevant items)
+- GitHub Changelog: OK (6 relevant items)
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
-- Ars Technica AI: OK (7 relevant items)
-- MIT Technology Review AI: OK (3 relevant items)
-- The Verge AI: OK (4 relevant items)
+- Ars Technica AI: OK (6 relevant items)
+- MIT Technology Review AI: OK (4 relevant items)
+- The Verge AI: OK (6 relevant items)
 
 ## Relevant AI updates
 
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-21
-  https://www.anthropic.com/news/risk-report-updates
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-21
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-21
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-22
+  https://www.anthropic.com/news/updating-claudes-constitution
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-21
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-21
+- **Security** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-21
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-21
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-22
+  https://www.anthropic.com/news/risk-report-updates
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-22
   https://www.anthropic.com/news/expanding-partnership-gsa
-- **Donating Agent Skills to the Agentic AI Foundation** — Anthropic News · 2026-12-21
-  https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- **GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust** — Azure Blog · 2026-12-21
-  https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/
+- **Bringing real-time security oversight to AI agents** — Google DeepMind · 2026-12-22
+  https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+- **Google admits AI search is making ‘far fewer people’ visit websites** — The Verge AI · 2026-12-22
+  https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+- **Meta Muses can now talk to each other** — The Verge AI · 2026-12-22
+  https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+- **Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
+- **Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+- **Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
+- **Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/
+- **Cyber security LLM training and long-context inference at TrendAI** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
+- **Open source local AI for text, speech, and LLMs with memory on macOS** — AWS Machine Learning · 2026-12-21
+  https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/
+- **Highlights from Git 2.98** — GitHub AI & ML Blog · 2026-12-21
+  https://blog.github.com/open-source/git/highlights-from-git-2-98/
 - **These are the Copilot skills GitHub employees use every day** — GitHub AI & ML Blog · 2026-12-21
   https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/
+- **Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot** — GitHub Changelog · 2026-12-21
+  https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/
 - **GPT-Ada is now in private preview for GitHub Copilot** — GitHub Changelog · 2026-12-21
   https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/
+- **70 of our most helpful tips and prompts of 2026** — Google AI Blog · 2026-12-21
+  https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
 - **From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano** — Hugging Face · 2026-12-21
   https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+- **Why biologists sense an AI reckoning ahead** — MIT Technology Review AI · 2026-12-21
+  https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
 - **GPT-Ada helps physicists make progress on decades-old problems** — OpenAI News · 2026-12-21
   https://openai.com/index/gpt-ada-physics
+- **Hebbia gets the right answer in 40% fewer steps with GPT-6.3** — OpenAI News · 2026-12-21
+  https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
+- **Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak** — OpenAI News · 2026-12-21
+  https://openai.com/index/introducing-gpt-6-2-cyber
+- **Quoting Artificial Analysis** — Simon Willison · 2026-12-21
+  https://simonwillison.net/2026/Dec/21/artificial-analysis/
+- **Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you** — Simon Willison · 2026-12-21
+  https://simonwillison.net/2026/Dec/21/claude-5-6/
+- **Anthropic debuts new models with controversial restrictions on AI research** — The Verge AI · 2026-12-21
+  https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
 - **Instinct is the first AI agent given access to Amazon listings** — The Verge AI · 2026-12-21
   https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
 - **OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry** — The Verge AI · 2026-12-21
@@ -65,8 +99,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/
 - **Set numeric targets in Amazon SageMaker AI inference recommendations** — AWS Machine Learning · 2026-12-18
   https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/
-- **Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-18
-  https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/
 - **Adding custom CodeQL queries to Code Scanning** — GitHub AI & ML Blog · 2026-12-18
   https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
 - **GitHub Copilot models deprecated on December 18, 2026** — GitHub Changelog · 2026-12-18
@@ -77,10 +109,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/
 - **Separate policy for Copilot in GitHub Mobile** — GitHub Changelog · 2026-12-18
   https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/
-- **Corrected VS Code agent counts in Copilot usage metrics** — GitHub Changelog · 2026-12-18
-  https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
-- **GitHub Copilot app versions now available in the usage metrics API** — GitHub Changelog · 2026-12-18
-  https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/
 - **Google’s 2026 year in review: Research breakthroughs for the agentic era** — Google AI Blog · 2026-12-18
   https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** — Hugging Face · 2026-12-18
@@ -93,14 +121,10 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/how-we-built-intelligent-ui
 - **Introducing GPT-Live-1.2 with full-duplex video** — OpenAI News · 2026-12-18
   https://openai.com/index/introducing-gpt-live-1-2
-- **Market beyond your means** — OpenAI News · 2026-12-18
-  https://openai.com/index/market-beyond-your-means
 - **How a small wealth firm puts ChatGPT, Codex, and dots to work** — OpenAI News · 2026-12-18
   https://openai.com/business/customer-stories/abundance-wealth-counselors
-- **Qodo reviews code 1.5x as fast with 50% fewer tokens** — OpenAI News · 2026-12-18
-  https://openai.com/business/customer-stories/qodo
-- **From better models to faster inference with Etched** — OpenAI News · 2026-12-18
-  https://openai.com/index/faster-inference-with-etched
+- **Market beyond your means** — OpenAI News · 2026-12-18
+  https://openai.com/index/market-beyond-your-means
 - **ijson-pyodide 3.6.0.post1** — Simon Willison · 2026-12-18
   https://simonwillison.net/2026/Dec/18/ijson-pyodide/
 - **Quoting Hang Xu** — Simon Willison · 2026-12-18
@@ -109,24 +133,12 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
 - **Quoting Gilad Edelman** — Simon Willison · 2026-12-18
   https://simonwillison.net/2026/Dec/18/gilad-edelman/
-- **ChatGPT’s Skydive voice control is now on Windows** — The Verge AI · 2026-12-18
-  https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 - **Open models had a moment this year: Here's what you need to know about them.** — Ars Technica AI · 2026-12-17
   https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
-- **Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2** — AWS Machine Learning · 2026-12-17
-  https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/
-- **Where to split large models across GPU nodes, Part 1: Training** — AWS Machine Learning · 2026-12-17
-  https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/
-- **Where to split large models across GPU nodes, Part 2: Inference** — AWS Machine Learning · 2026-12-17
-  https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/
-- **From baseline to best model: Customizing and hosting models with SageMaker AI optimizer** — AWS Machine Learning · 2026-12-17
-  https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/
 - **Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale** — Azure Blog · 2026-12-17
   https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/
 - **How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day** — GitHub AI & ML Blog · 2026-12-17
   https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
-- **List GitHub Code Quality findings with the GitHub MCP server** — GitHub Changelog · 2026-12-17
-  https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/
 - **Introducing EmbeddingGemma for Biomedicine** — Google AI Blog · 2026-12-17
   https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
 - **Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch** — Hugging Face · 2026-12-17
@@ -141,14 +153,8 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
 - **Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX** — NVIDIA Developer · 2026-12-17
   https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
-- **UK mountains in the Grand Canyon** — Simon Willison · 2026-12-17
-  https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
-- **datasette-enrichments-re2 0.2a0** — Simon Willison · 2026-12-17
-  https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
 - **ChatGPT helped a man fight Airbnb. But his use of AI could cost him.** — Ars Technica AI · 2026-12-16
   https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/
-- **Build agentic customer research workflows with AWS Quick and Listen Labs** — AWS Machine Learning · 2026-12-16
-  https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/
 - **Sovereignty you can verify: How Microsoft and Intel® build trust into every layer** — Azure Blog · 2026-12-16
   https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/
 - **How to use evals to make GitHub Copilot more effective** — GitHub AI & ML Blog · 2026-12-16
@@ -175,19 +181,13 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 - **How Gemini 4 is helping scientists accelerate their research** — Google DeepMind · 2026-12-15
   https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
-- **Gemini Decision 2: A frontier decision model** — Google DeepMind · 2026-12-15
-  https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
-- **Building Robust and Domain-Adapted Tabular Foundation Models** — Hugging Face · 2026-12-15
-  https://huggingface.co/blog/ibm-research/rad-tfm
-- **Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB** — Hugging Face · 2026-12-15
-  https://huggingface.co/blog/phonon-small
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
