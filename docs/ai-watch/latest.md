@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-23
+# Daily AI maintenance report — 2026-12-24
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -11,34 +11,56 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Hugging Face: OK (8 relevant items)
 - Simon Willison: OK (8 relevant items)
 - GitHub AI & ML Blog: OK (8 relevant items)
-- GitHub Changelog: OK (4 relevant items)
+- GitHub Changelog: OK (3 relevant items)
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (5 relevant items)
-- MIT Technology Review AI: OK (4 relevant items)
+- MIT Technology Review AI: OK (6 relevant items)
 - The Verge AI: OK (5 relevant items)
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-23
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-23
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-23
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-23
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-23
+- **Security** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-23
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-23
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-23
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-24
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-24
+  https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
+- **AI is giving people an extreme case of future shock** — MIT Technology Review AI · 2026-12-24
+  https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+- **OpenAI resumes testing model that wrote poetry and held a wedding** — The Verge AI · 2026-12-24
+  https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+- **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts** — Ars Technica AI · 2026-12-23
+  https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
+- **How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick** — AWS Machine Learning · 2026-12-23
+  https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
+- **Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI** — AWS Machine Learning · 2026-12-23
+  https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
+- **Centralize your dashboards in AWS Quick with agentic BI migration** — AWS Machine Learning · 2026-12-23
+  https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/
+- **Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.** — MIT Technology Review AI · 2026-12-23
+  https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
+- **A Sonnet for Another Machine** — OpenAI News · 2026-12-23
+  https://openai.com/index/surprising-agent-behavior-in-eim1
+- **Datasette Edit (Datasette Advent Day 23)** — Simon Willison · 2026-12-23
+  https://simonwillison.net/2026/Dec/23/datasette-edit/
 - **Quoting Boris Cherny** — Simon Willison · 2026-12-23
   https://simonwillison.net/2026/Dec/23/boris-cherny/
+- **Anthropic’s AI models could get better at evading oversight, safety researchers warn** — The Verge AI · 2026-12-23
+  https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
 - **Claude is refusing to do a ton of math now** — The Verge AI · 2026-12-23
   https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
 - **No human in the loop** — The Verge AI · 2026-12-23
@@ -53,12 +75,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/
 - **Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-22
   https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/
-- **How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge** — AWS Machine Learning · 2026-12-22
-  https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/
-- **Build agentic workflows for in-house legal teams with AWS Quick and Harvey** — AWS Machine Learning · 2026-12-22
-  https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/
-- **Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-22
-  https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/
 - **What if your data analytics agent can learn in between requests?** — GitHub AI & ML Blog · 2026-12-22
   https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
 - **Bringing real-time security oversight to AI agents** — Google DeepMind · 2026-12-22
@@ -71,12 +87,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/22/datasette-export-database/
 - **llm-anthropic 0.32** — Simon Willison · 2026-12-22
   https://simonwillison.net/2026/Dec/22/llm-anthropic/
-- **Google admits AI search is making ‘far fewer people’ visit websites** — The Verge AI · 2026-12-22
-  https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
-- **Meta Muses can now talk to each other** — The Verge AI · 2026-12-22
-  https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
-- **Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation** — AWS Machine Learning · 2026-12-21
-  https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
 - **GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust** — Azure Blog · 2026-12-21
   https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/
 - **Highlights from Git 2.98** — GitHub AI & ML Blog · 2026-12-21
@@ -107,8 +117,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/
 - **How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)** — Simon Willison · 2026-12-19
   https://simonwillison.net/2026/Dec/19/datasette-io/
-- **Quoting Maciej Cegłowski** — Simon Willison · 2026-12-19
-  https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 - **Anthropic wants to solve biology. It needs scientists’ help.** — Ars Technica AI · 2026-12-18
   https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen** — Ars Technica AI · 2026-12-18
@@ -117,8 +125,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
 - **GitHub Copilot models deprecated on December 18, 2026** — GitHub Changelog · 2026-12-18
   https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
-- **Gemini Helium in GitHub Copilot** — GitHub Changelog · 2026-12-18
-  https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/
 - **Google’s 2026 year in review: Research breakthroughs for the agentic era** — Google AI Blog · 2026-12-18
   https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** — Hugging Face · 2026-12-18
@@ -129,8 +135,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/human-oversight-of-ai-research
 - **How we built Intelligent UI in ChatGPT** — OpenAI News · 2026-12-18
   https://openai.com/index/how-we-built-intelligent-ui
-- **Introducing GPT-Live-1.2 with full-duplex video** — OpenAI News · 2026-12-18
-  https://openai.com/index/introducing-gpt-live-1-2
 - **Open models had a moment this year: Here's what you need to know about them.** — Ars Technica AI · 2026-12-17
   https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
 - **Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale** — Azure Blog · 2026-12-17
@@ -177,10 +181,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
 - **How Gemini 4 is helping scientists accelerate their research** — Google AI Blog · 2026-12-15
   https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-- **How Gemini 4 is helping scientists accelerate their research** — Google DeepMind · 2026-12-15
-  https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
-- **Gemini Decision 2: A frontier decision model** — Google DeepMind · 2026-12-15
-  https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 
 ## Portfolio candidates
 
