@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T15:21:46.428Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T15:26:07.520Z",
+  "date": "2026-12-25",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Updating Claude’s constitution",
       "source": "Anthropic News",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,26 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "Simon Willison",
+      "date": "2026-12-25",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of...",
+      "tags": [
+        "Claude",
+        "Dev Tools",
+        "Multimodal"
+      ],
+      "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
     },
     {
       "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -65,6 +78,41 @@
         "Models"
       ],
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png"
+    },
+    {
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "source": "GitHub Changelog",
+      "date": "2026-12-24",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation...",
+      "tags": [
+        "MCP",
+        "Copilot",
+        "Automation"
+      ],
+      "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "Simon Willison",
+      "date": "2026-12-24",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasett...",
+      "tags": [
+        "Multimodal"
+      ],
+      "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg"
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge AI",
+      "date": "2026-12-24",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -185,17 +233,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "source": "The Verge AI",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to ...",
-      "tags": [
-        "Dev Tools"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "What if your data analytics agent can learn in between requests?",
       "source": "GitHub AI & ML Blog",
       "date": "2026-12-22",
@@ -205,41 +242,6 @@
         "Agents"
       ],
       "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "source": "Google DeepMind",
-      "date": "2026-12-22",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI News",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Models"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI News",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "tags": [
-        "ChatGPT"
-      ],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
     }
   ],
   "candidates": [
@@ -252,19 +254,19 @@
           "title": "Updating Claude’s constitution",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         }
       ]
     },
@@ -280,16 +282,73 @@
           "date": "2026-12-24"
         },
         {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "date": "2026-12-24"
+        },
+        {
           "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
           "source": "The Verge AI",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
           "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "label": "MCP / tool-connected assistants",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "label": "GitHub Copilot developer loop",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "date": "2026-12-24"
         },
         {
-          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-          "date": "2026-12-23"
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "label": "AI automation and workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -344,31 +403,6 @@
       ]
     },
     {
-      "label": "GitHub Copilot developer loop",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "GPT-Ada is now in private preview for GitHub Copilot",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
       "label": "Gemini multimodal exploration",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -390,32 +424,6 @@
           "source": "Ars Technica AI",
           "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
           "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "label": "AI developer tooling",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "date": "2026-12-17"
         }
       ]
     }

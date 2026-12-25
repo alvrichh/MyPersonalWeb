@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-24
+# Daily AI maintenance report — 2026-12-25
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -11,7 +11,7 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - Hugging Face: OK (8 relevant items)
 - Simon Willison: OK (8 relevant items)
 - GitHub AI & ML Blog: OK (8 relevant items)
-- GitHub Changelog: OK (3 relevant items)
+- GitHub Changelog: OK (4 relevant items)
 - Azure Blog: OK (8 relevant items)
 - AWS Machine Learning: OK (8 relevant items)
 - NVIDIA Developer: OK (8 relevant items)
@@ -21,26 +21,34 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-24
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-24
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-24
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-24
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-24
+- **Security** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-24
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-24
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-24
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-25
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **How I build and release Datasette plugins (Datasette Advent Day 25)** — Simon Willison · 2026-12-25
+  https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - **Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-24
   https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
+- **Automations cron trigger and more in Copilot for JetBrains** — GitHub Changelog · 2026-12-24
+  https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
 - **AI is giving people an extreme case of future shock** — MIT Technology Review AI · 2026-12-24
   https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+- **Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)** — Simon Willison · 2026-12-24
+  https://simonwillison.net/2026/Dec/24/dbshare-town/
+- **Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul** — The Verge AI · 2026-12-24
+  https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
 - **OpenAI resumes testing model that wrote poetry and held a wedding** — The Verge AI · 2026-12-24
   https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 - **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts** — Ars Technica AI · 2026-12-23
@@ -65,8 +73,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
 - **No human in the loop** — The Verge AI · 2026-12-23
   https://www.theverge.com/features/1055139/no-human-in-the-loop
-- **This $99 phone has a vibe-codable OS** — The Verge AI · 2026-12-23
-  https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
 - **Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI** — AWS Machine Learning · 2026-12-22
   https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/
 - **From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock** — AWS Machine Learning · 2026-12-22
@@ -113,10 +119,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://simonwillison.net/2026/Dec/21/artificial-analysis/
 - **Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you** — Simon Willison · 2026-12-21
   https://simonwillison.net/2026/Dec/21/claude-5-6/
-- **Fetching and streaming user-provided URLs with safehttpx** — Simon Willison · 2026-12-21
-  https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/
-- **How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)** — Simon Willison · 2026-12-19
-  https://simonwillison.net/2026/Dec/19/datasette-io/
 - **Anthropic wants to solve biology. It needs scientists’ help.** — Ars Technica AI · 2026-12-18
   https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen** — Ars Technica AI · 2026-12-18
@@ -179,19 +181,17 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
 - **A more helpful creative agent in Google Flow** — Google AI Blog · 2026-12-15
   https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
-- **How Gemini 4 is helping scientists accelerate their research** — Google AI Blog · 2026-12-15
-  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
 
