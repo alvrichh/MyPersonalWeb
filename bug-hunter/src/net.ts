@@ -53,7 +53,43 @@ const ICE: RTCIceServer[] = [
   ...(env.VITE_TURN_URL ? [{ urls: env.VITE_TURN_URL.split(',').map((u) => u.trim()).filter(Boolean), username: env.VITE_TURN_USER, credential: env.VITE_TURN_PASS }] : []),
   { urls: ['turn:eu-0.turn.peerjs.com:3478', 'turn:us-0.turn.peerjs.com:3478'], username: 'peerjs', credential: 'peerjsp' },
 ];
-const makePeer = (id?: string) => (id ? new Peer(id, { config: { iceServers: ICE } }) : new Peer({ config: { iceServers: ICE } }));
+/** The one configuration every Peer shares. PeerJS reads it each time it opens a connection, so the relay
+    credentials fetched below reach every link made after they arrive, the friend-waiting Peer made at start too. */
+const PEER_CONFIG: RTCConfiguration = { iceServers: ICE };
+const makePeer = (id?: string) => (id ? new Peer(id, { config: PEER_CONFIG }) : new Peer({ config: PEER_CONFIG }));
+
+/** Short-lived TURN credentials (Cloudflare) from the portfolio's `/api/turn` (repository root, `api/turn.js`): the
+    relay that gets two phones on mobile data through. Asked for when the game opens and again before making or
+    joining a game once they are old; while they are missing (no key set, offline, the request blocked) the public
+    servers above are all there is, as before. Another address can be set at build time (`VITE_TURN_API`). */
+const TURN_API = env.VITE_TURN_API ?? 'https://alvrich.vercel.app/api/turn';
+let iceUntil = 0;
+let iceLoading: Promise<void> | null = null;
+const iceUrl = (u: unknown): u is string => typeof u === 'string' && /^(stun|turns?):/.test(u);
+export function loadIce(): Promise<void> {
+  if (Date.now() < iceUntil || typeof fetch !== 'function') return Promise.resolve();
+  if (iceLoading) return iceLoading;
+  const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+  const stop = window.setTimeout(() => ctrl?.abort(), 5000);
+  iceLoading = fetch(TURN_API, { cache: 'no-store', signal: ctrl?.signal })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d: { iceServers?: unknown; ttl?: unknown } | null) => {
+      const got = (Array.isArray(d?.iceServers) ? d.iceServers : []).flatMap((x: unknown): RTCIceServer[] => {
+        const o = x as { urls?: unknown; username?: unknown; credential?: unknown } | null;
+        const urls = (Array.isArray(o?.urls) ? o.urls : [o?.urls]).filter(iceUrl);
+        return urls.length ? [{ urls, ...(typeof o?.username === 'string' ? { username: o.username, credential: String(o.credential ?? '') } : {}) }] : [];
+      });
+      if (!got.length) return;
+      // The relay first (with its own STUN), then the public servers as a fallback.
+      PEER_CONFIG.iceServers = [...got, ...ICE];
+      // Asked again ten minutes before they run out.
+      iceUntil = Date.now() + Math.max(60, (Number(d?.ttl) || 3600) - 600) * 1000;
+    })
+    .catch(() => { /* offline or blocked: the public servers stay */ })
+    .finally(() => { window.clearTimeout(stop); iceLoading = null; });
+  return iceLoading;
+}
+if (typeof window !== 'undefined') void loadIce();
 /** The introduction server said nobody holds the id called: a wrong code. Without that, the game is there and only
     the phones could not reach each other (`no-route`). */
 let noSuchPeer = false;
@@ -172,6 +208,7 @@ function watchPeer(p: Peer, h: NetHandlers) {
 
 /** Makes a game and waits for the other phone: the code comes through `h.code`. */
 export function hostGame(h: NetHandlers) {
+  void loadIce();
   leave();
   quitting = false;
   joined = false;
@@ -191,6 +228,7 @@ export function hostGame(h: NetHandlers) {
 
 /** Joins the game with that code. */
 export function joinGame(to: string, h: NetHandlers) {
+  void loadIce();
   leave();
   quitting = false;
   joined = false;
@@ -230,6 +268,7 @@ export const presenceReady = () => present && !!peer?.open;
 
 /** Calls a saved friend from your own id; `h.error` comes if they are not there within a few seconds. */
 export function dial(friendId: string, h: NetHandlers) {
+  void loadIce();
   if (!peer || !present || conn?.open) { h.error('busy'); return; }
   role = 'guest';
   joined = false;

@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.60 - 2026-12-26
+
+- Online play on mobile data: two phones behind their carriers' NAT could not reach each other, because the only relay was PeerJS's free public TURN server (often full or down). The game now asks the portfolio's `/api/turn` (repository root, `api/turn.js`) for short-lived Cloudflare Realtime TURN credentials when it opens and before making or joining a game, and puts that relay first; the key stays on the server (Vercel environment variables `CLOUDFLARE_TURN_KEY_ID` and `CLOUDFLARE_TURN_KEY_API_TOKEN`) and only the game's own pages may ask. Without the key, or offline, the public servers are used as before. Works for the game on Vercel and on Render.
+
 ## 1.16.59 - 2026-12-17
 
 - Siege Cartoon: the first battle teaches itself, as in Cartoon Siege. A round white cartoon glove points at what to press next (send a troop, the crossbow, the aim stick, the S tab for the powers) with a short line above it, and each step is passed by doing it; the last one says lightning costs mana and to bring down the enemy fortress. It shows only in the first world's battle before any victory, comes back on every try until it has been gone through once (`bugHunter.siege.cartoon.tutorial`), and never in duels, the Villain's campaign or a battle carried on.
