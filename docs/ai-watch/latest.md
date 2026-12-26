@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-25
+# Daily AI maintenance report — 2026-12-26
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -21,22 +21,26 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-25
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-25
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-25
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-25
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-25
+- **Security** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-25
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-25
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-25
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-26
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **Quoting Sholto Douglas, Anthropic** — Simon Willison · 2026-12-26
+  https://simonwillison.net/2026/Dec/26/sholto-douglas/
+- **Pelican brass band Christmas carols** — Simon Willison · 2026-12-25
+  https://simonwillison.net/2026/Dec/25/pelican-brass-band/
 - **How I build and release Datasette plugins (Datasette Advent Day 25)** — Simon Willison · 2026-12-25
   https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - **Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-24
@@ -115,10 +119,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
 - **Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak** — OpenAI News · 2026-12-21
   https://openai.com/index/introducing-gpt-6-2-cyber
-- **Quoting Artificial Analysis** — Simon Willison · 2026-12-21
-  https://simonwillison.net/2026/Dec/21/artificial-analysis/
-- **Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you** — Simon Willison · 2026-12-21
-  https://simonwillison.net/2026/Dec/21/claude-5-6/
 - **Anthropic wants to solve biology. It needs scientists’ help.** — Ars Technica AI · 2026-12-18
   https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen** — Ars Technica AI · 2026-12-18
