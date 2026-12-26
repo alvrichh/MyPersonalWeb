@@ -45,8 +45,8 @@ export const JOBS: Job[] = [
       title: 'Fusion Analyst',
       period: { start: '2026-01', type: 'fulltime', place: 'ireland', mode: 'remote' },
       summary: 'xp.synovia.summary',
-      points: ['xp.synovia.p1', 'xp.synovia.p2', 'xp.synovia.p3', 'xp.synovia.p4', 'xp.synovia.p5', 'xp.synovia.p6'],
-      tags: ['Python', 'FastAPI', 'Flask', 'Azure', 'Microsoft Graph', 'Entra ID', 'SAP EWM', 'Snowflake'],
+      points: ['xp.synovia.p1', 'xp.synovia.p2', 'xp.synovia.p3', 'xp.synovia.p4', 'xp.synovia.p5', 'xp.synovia.p6', 'xp.synovia.d365', 'xp.synovia.tickets', 'xp.sap.p1'],
+      tags: ['Python', 'FastAPI', 'Flask', 'Azure', 'Microsoft Graph', 'Entra ID', 'SAP EWM', 'SAP ECC', 'Snowflake', 'Azure Data Factory', 'Dynamics 365', 'UAT', 'Power BI', 'SharePoint'],
     }],
   },
   {
@@ -83,8 +83,8 @@ export const JOBS: Job[] = [
         title: 'SAP Administrator',
         period: { start: '2025-05', end: '2026-01' },
         summary: 'xp.sap.summary',
-        points: ['xp.sap.p1', 'xp.sap.p2', 'xp.sap.p3', 'xp.sap.p4', 'xp.sap.p5', 'xp.sap.p6', 'xp.sap.p7'],
-        tags: ['SAP S/4HANA', 'SAP EWM', 'Power BI', 'SQL', 'Excel', 'SharePoint', 'Microsoft Teams', 'UAT', 'SOPs'],
+        points: ['xp.sap.monitor', 'xp.sap.training', 'xp.sap.p2', 'xp.sap.p3', 'xp.sap.p4', 'xp.sap.p5', 'xp.sap.p6', 'xp.sap.p7'],
+        tags: ['SAP S/4HANA', 'SAP EWM', 'Zebra', 'ProGlove', 'SQL', 'Excel', 'Microsoft Teams', 'SOPs'],
       },
       {
         title: 'System Admin',
