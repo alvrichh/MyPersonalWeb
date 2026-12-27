@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-26
+# Daily AI maintenance report — 2026-12-27
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -21,22 +21,32 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-26
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-26
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-26
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-26
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-26
+- **Security** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-26
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-26
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-26
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-27
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **Dedicated cryptanalysis safeguards for Gemini** — Google DeepMind · 2026-12-27
+  https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- **Publishing Git repos with a static site generator** — Simon Willison · 2026-12-27
+  https://simonwillison.net/2026/Dec/27/git-repos-static/
+- **Endings and Beginnings** — Simon Willison · 2026-12-27
+  https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+- **You Can't Force People to Fix Things: An Interview with Colin Percival** — Simon Willison · 2026-12-27
+  https://simonwillison.net/2026/Dec/27/hn-51072289/
+- **Secret scanning adds Anthropic and Baseten detectors** — GitHub Changelog · 2026-12-26
+  https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/
 - **Quoting Sholto Douglas, Anthropic** — Simon Willison · 2026-12-26
   https://simonwillison.net/2026/Dec/26/sholto-douglas/
 - **Pelican brass band Christmas carols** — Simon Willison · 2026-12-25
@@ -69,8 +79,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/surprising-agent-behavior-in-eim1
 - **Datasette Edit (Datasette Advent Day 23)** — Simon Willison · 2026-12-23
   https://simonwillison.net/2026/Dec/23/datasette-edit/
-- **Quoting Boris Cherny** — Simon Willison · 2026-12-23
-  https://simonwillison.net/2026/Dec/23/boris-cherny/
 - **Anthropic’s AI models could get better at evading oversight, safety researchers warn** — The Verge AI · 2026-12-23
   https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
 - **Claude is refusing to do a ton of math now** — The Verge AI · 2026-12-23
@@ -93,10 +101,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://openai.com/index/chatgpt-financial-services-updates
 - **An update on OpenAI’s approach to safety cases** — OpenAI News · 2026-12-22
   https://openai.com/index/openai-safety-cases-update
-- **datasette-export-database 0.3a3** — Simon Willison · 2026-12-22
-  https://simonwillison.net/2026/Dec/22/datasette-export-database/
-- **llm-anthropic 0.32** — Simon Willison · 2026-12-22
-  https://simonwillison.net/2026/Dec/22/llm-anthropic/
 - **GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust** — Azure Blog · 2026-12-21
   https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/
 - **Highlights from Git 2.98** — GitHub AI & ML Blog · 2026-12-21
@@ -125,8 +129,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
 - **Adding custom CodeQL queries to Code Scanning** — GitHub AI & ML Blog · 2026-12-18
   https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
-- **GitHub Copilot models deprecated on December 18, 2026** — GitHub Changelog · 2026-12-18
-  https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
 - **Google’s 2026 year in review: Research breakthroughs for the agentic era** — Google AI Blog · 2026-12-18
   https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** — Hugging Face · 2026-12-18
@@ -179,19 +181,17 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - **How GitHub Copilot Fusion can save energy on coding agent tasks** — GitHub AI & ML Blog · 2026-12-15
   https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
-- **A more helpful creative agent in Google Flow** — Google AI Blog · 2026-12-15
-  https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
 
