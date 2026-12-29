@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:27:37.226Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T16:10:20.975Z",
+  "date": "2026-12-29",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Updating Claude’s constitution",
       "source": "Anthropic News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,48 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "GitHub AI & ML Blog",
+      "date": "2026-12-29",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypo...",
+      "tags": [
+        "Agents",
+        "Dev Tools"
+      ],
+      "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "source": "The Verge AI",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But...",
+      "tags": [
+        "Claude"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge AI",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und...",
+      "tags": [
+        "Claude",
+        "Dev Tools"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -207,41 +242,6 @@
         "Automation"
       ],
       "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge AI",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv...",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge AI",
-      "date": "2026-12-24",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and...",
-      "tags": [
-        "Agents",
-        "ChatGPT",
-        "Models"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "source": "Ars Technica AI",
-      "date": "2026-12-23",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
     }
   ],
   "candidates": [
@@ -254,19 +254,19 @@
           "title": "Updating Claude’s constitution",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         }
       ]
     },
@@ -275,6 +275,12 @@
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "date": "2026-12-29"
+        },
         {
           "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
           "source": "AWS Machine Learning",
@@ -286,12 +292,19 @@
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
           "date": "2026-12-28"
-        },
+        }
+      ]
+    },
+    {
+      "label": "AI developer tooling",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
         {
-          "title": "Endings and Beginnings",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-          "date": "2026-12-27"
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -411,31 +424,6 @@
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "label": "ChatGPT workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/chatgpt-financial-services-updates",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "How we built Intelligent UI in ChatGPT",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/how-we-built-intelligent-ui",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-          "date": "2026-12-16"
         }
       ]
     }
