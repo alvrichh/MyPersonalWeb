@@ -131,6 +131,7 @@ export function Contact() {
       <ul className="contact-links">
         <li><a href="https://www.linkedin.com/in/alvrich/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://github.com/alvrichh" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.instagram.com/alvrich.dev/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://wa.link/41utbj" target="_blank" rel="noreferrer">WhatsApp <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://openwebinars.net/@QVN2PXMV/" target="_blank" rel="noreferrer"><span>{t('contact.certs')}</span> <span aria-hidden="true">↗</span></a></li>
         <li><a href="./cv/alvaro-molina-cv.pdf" download><span>{t('hero.cv')}</span> <span aria-hidden="true">↓</span></a></li>
