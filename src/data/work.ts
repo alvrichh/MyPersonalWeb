@@ -156,6 +156,17 @@ export const PROJECTS: Project[] = [
     client: true,
   },
   {
+    title: 'Nano GS',
+    href: 'https://nanogs-magic.onrender.com',
+    external: true,
+    summary: 'work.nano',
+    stack: 'HTML · CSS · JavaScript · Render',
+    year: '2026',
+    status: 'work.liveSite',
+    image: './images/projects/nano-gs.jpg',
+    client: true,
+  },
+  {
     title: 'Butakeando',
     href: 'https://buta-keando.vercel.app',
     external: true,

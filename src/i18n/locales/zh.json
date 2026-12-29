@@ -178,6 +178,7 @@
   "work.site": "React 和 TypeScript 搭配 SCSS，使用 Vite 构建并预渲染，即使没有 JavaScript 也能阅读。支持十一种语言、深浅色主题和八种强调色，每次 push 后由 GitHub Actions 自动构建。",
   "work.echo": "这个作品集的另一种杂志风格版本，只用一个 HTML 文件：眨眼的加载动画、巨大的窄体字、融入标题的黑白照片以及滚动动画。可复用于个人或客户的落地页。",
   "work.smc": "Spain Motorcars 的官网，这家车行逐一挑选日常用的高端车和少量经典车：一个快速的单页网站，包含库存、服务和购车流程，支持双语和深色模式。",
+  "work.nano": "魔术师 Nano GS 的网站，他教授纸牌魔术、近景魔术和心灵魔术：黑红配色的单页网站，包含滚动驱动的动画、他的 TikTok 视频、课程介绍，以及通往他 Instagram 聊天的联系表单。",
   "work.strattonApp": "我的毕业项目（Web 应用开发）：为一家能源咨询公司开发的客户管理应用，REST API 由 Spring Security 保护，前端使用 Angular，并附有背后的分析：用例、数据模型和原型。",
   "work.sync.p1": "使用 Microsoft Entra ID 企业登录，额外的 JWT 安全层和基于角色的视图；用户获得某个模块的访问权限时会自动收到邮件。",
   "work.sync.p2": "通过 API 抓取工单并写入多个内部数据库，用于监控和分析每个人的支持工作，并内置反馈系统。",
