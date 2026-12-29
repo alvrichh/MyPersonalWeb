@@ -1,4 +1,5 @@
 import type { MessageKey } from '../i18n/I18nContext';
+import { BUG_HUNTER } from './contact';
 
 // Selected work, in the order it appears on the home page.
 
@@ -88,7 +89,8 @@ export const PROJECTS: Project[] = [
   },
   {
     title: 'Bug Hunter',
-    href: './game.html',
+    href: BUG_HUNTER,
+    external: true,
     summary: 'work.bugHunter',
     stack: 'TypeScript · Canvas 2D · Web Audio · PeerJS (WebRTC) · Vite',
     year: '2026',

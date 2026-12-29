@@ -2,7 +2,7 @@ import { useI18n, type MessageKey } from '../i18n/I18nContext';
 import { decodeEntities, useRadar } from '../lib/radar';
 import { formatDay } from '../lib/format';
 import { CalendarIcon, OffIcon, type OFF_ICONS } from '../components/icons';
-import { CALENDLY } from '../data/contact';
+import { BUG_HUNTER, CALENDLY } from '../data/contact';
 import { SectionHead } from './Work';
 
 const RADAR_PREVIEW = 5;
@@ -60,7 +60,7 @@ const OFF_CARDS: OffCard[] = [
   { icon: 'calendar', title: 'off.planTitle', text: 'off.planText', chips: ['off.planC1', 'off.planC2', 'Eisenhower'], href: './planning.html', link: 'off.planLink', arrow: '↗' },
   { icon: 'sparkles', title: 'off.aiTitle', text: 'off.aiText', chips: ['off.aiC1', 'LLMs', 'Dev tools'], href: '#radar', link: 'off.aiLink', arrow: '↘' },
   { icon: 'calendarMonth', title: 'off.calTitle', text: 'off.calText', chips: ['off.calC1', 'off.calC2', 'off.calC3', 'off.calC4'], href: './calendar.html', link: 'off.calLink', arrow: '↗', wide: true },
-  { icon: 'gamepad', title: 'off.gameTitle', text: 'off.gameText', chips: ['off.gameC1', 'off.gameC2', 'TypeScript', 'Canvas'], href: './game.html', link: 'off.gameLink', arrow: '↗', wide: true },
+  { icon: 'gamepad', title: 'off.gameTitle', text: 'off.gameText', chips: ['off.gameC1', 'off.gameC2', 'TypeScript', 'Canvas'], href: BUG_HUNTER, link: 'off.gameLink', arrow: '↗', wide: true },
 ];
 
 export function OffTheClock() {
@@ -101,7 +101,7 @@ export function OffTheClock() {
             <ul className="off-chips">
               {card.chips.map((value) => <li key={value}>{chip(value)}</li>)}
             </ul>
-            <a className="off-card-link" href={card.href}><span>{t(card.link)}</span> <span aria-hidden="true">{card.arrow}</span></a>
+            <a className="off-card-link" href={card.href} {...(card.href.startsWith('https:') ? { target: '_blank', rel: 'noreferrer' } : {})}><span>{t(card.link)}</span> <span aria-hidden="true">{card.arrow}</span></a>
           </li>
         ))}
       </ul>
@@ -138,7 +138,7 @@ export function Contact() {
 
       <p className="contact-game">
         <span aria-hidden="true">🎮</span>
-        <a href="./game.html">{t('contact.game')} <span aria-hidden="true">↗</span></a>
+        <a href={BUG_HUNTER} target="_blank" rel="noreferrer">{t('contact.game')} <span aria-hidden="true">↗</span></a>
       </p>
     </section>
   );

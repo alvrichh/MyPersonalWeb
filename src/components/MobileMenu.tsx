@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ACCENTS, LANGUAGES, useI18n, type Accent, type MessageKey } from '../i18n/I18nContext';
 import { CloseIcon, DownloadIcon, MoonIcon, SunIcon } from './icons';
 import { NAV } from './Header';
+import { BUG_HUNTER } from '../data/contact';
 
 type Props = {
   home: string;
@@ -108,7 +109,7 @@ export function MobileMenu({ home, current, accent, setAccent, theme, toggleThem
           </div>
 
           {/* Bug Hunter, the game, right under the CV button. */}
-          <a className="mobile-menu-game" href="./game.html" data-menu-close>
+          <a className="mobile-menu-game" href={BUG_HUNTER} target="_blank" rel="noreferrer" data-menu-close>
             <img src="./images/game/icon-32.png" alt="" width={24} height={24} />
             <span>{t('nav.game')}</span>
           </a>
