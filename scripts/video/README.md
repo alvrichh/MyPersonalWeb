@@ -34,3 +34,41 @@ which is git-ignored. `SITE` records another deployment; `OUT` changes the outpu
 The avatar's lines come from `src/i18n/bubble.json`: before the last click the recorder pokes the
 avatar off camera until it shows "Oh, and try clicking my photo.", so the click lands on
 "Hey! That tickles.". If those lines change, update that check in `record.mjs`.
+
+## Vertical version (1080×1920)
+
+For Reels, TikTok, Shorts or a LinkedIn post on a phone: the same 60 seconds and the same music, on the
+site's phone layout.
+
+```bash
+scripts/video/render-vertical.sh      # writes .cache/video/portfolio-tour-vertical.mp4
+```
+
+It records a local build (`npm run build`, served with `vite preview`), because the live site's
+security checkpoint turns an automated browser away; set `SITE` to record another address.
+
+What it shows, with a drawn fingertip instead of a cursor:
+
+1. The site in light mode and Spanish. A tap on the portrait (ripples), the Disco accent, another tap
+   (confetti), then English.
+2. The phone menu: its sections, and dark mode at its foot.
+3. Scroll to the bottom: a stop at Experience, slowly through the first projects, a stop on the
+   GitHub contributions.
+4. Menu → Life: the calendar, paged back three years.
+5. Work → "News": the reading list.
+6. Back home, up to the top; a last tap on the portrait and the video ends zooming into it.
+
+How `record-vertical.mjs` differs from the wide recorder:
+
+- The viewport is 432×768 at 2.5× (1080×1920 pixels). The DevTools screencast only gives CSS pixels,
+  so every frame is a screenshot, and Chromium is started with `--force-device-scale-factor` so a
+  screenshot is not rendered a second time.
+- A full-size screenshot takes a few tenths of a second, so the page runs in slow motion (`SLOW`,
+  15 by default: animations through the DevTools playback rate, timers through a wrapped
+  `setTimeout`) and exactly one screenshot is taken per slot. Each screenshot is one video frame, so
+  the lengths are set in the recorder itself (no `build.cjs`). A run takes about 20 minutes; it
+  prints how many frames came late (a few are fine; many means `SLOW` should be higher).
+- The last zoom runs four times slower still: zoomed in, the portrait's glow takes over a second to
+  draw for each frame.
+- Page loads happen off camera at real speed. To try a change, `UNTIL=<part>` stops after that
+  part, and `FROM=to-news` or `FROM=up` records again from that part on, keeping the earlier frames.
