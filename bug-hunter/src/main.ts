@@ -460,6 +460,24 @@ function watchAd(spot: AdSpot) {
   adPlays.delete(spot);
   return play ? play() : Promise.resolve(false);
 }
+/* An interstitial between runs (ads.ts): «Again» or «Next world» on an end screen first lets Google show one if it
+   decides to (at most one every 30 s, the frequency hint in game.html); the run begins once it is over. A second tap
+   while it is on its way does nothing. */
+let adBreakWait = false;
+let adBreakPass = false;
+function adBreakFirst(button: HTMLElement) {
+  if (adBreakPass) { adBreakPass = false; return false; }
+  if (adBreakWait) return true;
+  if (!ads.enabled) return false;
+  adBreakWait = true;
+  void ads.interstitial('next-run').then(() => {
+    adBreakWait = false;
+    if (!button.isConnected) return;
+    adBreakPass = true;
+    button.click();
+  });
+  return true;
+}
 /** 3 h 20 min, 4 h, 35 min. */
 const waitText = (ms: number) => {
   const mins = Math.ceil(ms / 60e3);
@@ -3495,6 +3513,7 @@ screen.addEventListener('click', (event) => {
   if (swiped) { swiped = false; return; }
   audio.unlock();
   const act = target.dataset.act;
+  if ((act === 'play-same' || act === 'play-next' || act === 'board-again') && adBreakFirst(target)) return;
   if (act !== 'mute') audio.play('click');
   if (act === 'extra-hub') extraHubScreen();
   else if (act === 'siege-preview') siegeChoiceScreen();

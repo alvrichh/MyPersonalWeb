@@ -1,6 +1,8 @@
-/* Rewarded ads: the player chooses to watch one for a reward (get back up,
-   double the run's coins, one more reroll, a gift of coins). Nothing plays by
-   itself and nothing shows during play.
+/* Ads. Rewarded ads: the player chooses to watch one for a reward (get back
+   up, double the run's coins, one more reroll, a gift of coins). Interstitials:
+   between runs only (`interstitial(name)`, when the player starts the next run
+   from an end screen), and Google decides whether one shows. Nothing shows
+   during play.
 
    `prepare(spot)` asks the provider for an ad; it resolves with a function
    that plays it (true once it was watched to the end), or with null when no
@@ -13,7 +15,13 @@
 
 export type AdSpot = 'revive' | 'doubleCoins' | 'reroll' | 'gift';
 export type PlayAd = () => Promise<boolean>;
-type Provider = { name: 'none' | 'dev' | 'h5'; prepare: (spot: AdSpot) => Promise<PlayAd | null> };
+type Provider = {
+  name: 'none' | 'dev' | 'h5';
+  prepare: (spot: AdSpot) => Promise<PlayAd | null>;
+  /** Lets an interstitial show if one is due; resolves once it is over, or at once when there is none. */
+  interstitial: (name: string) => Promise<void>;
+};
+const noBreak = async () => {};
 
 /** What the page does around an ad: quiet the music, and the fake ad's text. */
 const hooks = {
@@ -25,12 +33,13 @@ export function configureAds(h: Partial<typeof hooks>) {
   Object.assign(hooks, h);
 }
 
-const none: Provider = { name: 'none', prepare: async () => null };
+const none: Provider = { name: 'none', prepare: async () => null, interstitial: noBreak };
 
 /* A stand-in ad for trying the buttons on localhost: a dark screen counting
    down three seconds. Closing it early gives nothing. */
 const dev: Provider = {
   name: 'dev',
+  interstitial: noBreak,
   prepare: async () => () =>
     new Promise<boolean>((resolve) => {
       hooks.pause();
@@ -82,6 +91,25 @@ function h5(test: boolean): Provider {
   push({ preloadAdBreaks: 'on', sound: 'on' });
   return {
     name: 'h5',
+    interstitial: (name) =>
+      new Promise<void>((resolve) => {
+        let started = false;
+        let over = false;
+        const end = () => {
+          if (over) return;
+          over = true;
+          resolve();
+        };
+        // No word from Google in time (the ad script blocked or slow): carry on without one.
+        window.setTimeout(() => { if (!started) end(); }, 1500);
+        push({
+          type: 'next',
+          name,
+          beforeAd: () => { started = true; hooks.pause(); },
+          afterAd: () => hooks.resume(),
+          adBreakDone: end,
+        });
+      }),
     prepare: (spot) =>
       new Promise((resolve) => {
         let offered = false;
@@ -136,4 +164,5 @@ export const ads = {
     return current().name !== 'none';
   },
   prepare: (spot: AdSpot) => current().prepare(spot),
+  interstitial: (name: string) => current().interstitial(name),
 };

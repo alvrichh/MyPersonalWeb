@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.61 - 2026-12-29
+
+- Ads between runs: «Again» and «Next world» on an end screen (runs and the board) now first let Google's H5 Games Ads show an interstitial (`adBreak` type `next`, named `next-run`); the next run begins once it is over. Google decides whether one is due (at most one every 30 s, the frequency hint already in `game.html`); with no ad, or if the ad script does not answer within 1.5 s, the run begins at once. Nothing shows during play, and nothing on builds without `VITE_ADSENSE_CLIENT` or on localhost.
+
 ## 1.16.60 - 2026-12-26
 
 - Online play on mobile data: two phones behind their carriers' NAT could not reach each other, because the only relay was PeerJS's free public TURN server (often full or down). The game now asks the portfolio's `/api/turn` (repository root, `api/turn.js`) for short-lived Cloudflare Realtime TURN credentials when it opens and before making or joining a game, and puts that relay first; the key stays on the server (Vercel environment variables `CLOUDFLARE_TURN_KEY_ID` and `CLOUDFLARE_TURN_KEY_API_TOKEN`) and only the game's own pages may ask. Without the key, or offline, the public servers are used as before. Works for the game on Vercel and on Render.
