@@ -4,6 +4,10 @@
 
 This changelog tracks game-version changes starting with v1.12.55. Earlier releases are not reconstructed here.
 
+## 1.16.62 - 2026-12-30
+
+- The cover no longer opens with the «Siege Cartoon is here!» notice (Try it / Later): the mode has been out for a while and the notice stood between the player and the cover. Siege is reached as before, from the cover's last slot and from the guide. Its strings, styles and the save's `siegeNewsSeen` flag are gone; an older save that still carries the flag loads as before.
+
 ## 1.16.61 - 2026-12-29
 
 - Ads between runs: «Again» and «Next world» on an end screen (runs and the board) now first let Google's H5 Games Ads show an interstitial (`adBreak` type `next`, named `next-run`); the next run begins once it is over. Google decides whether one is due (at most one every 30 s, the frequency hint already in `game.html`); with no ad, or if the ad script does not answer within 1.5 s, the run begins at once. Nothing shows during play, and nothing on builds without `VITE_ADSENSE_CLIENT` or on localhost.

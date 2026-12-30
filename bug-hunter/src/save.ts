@@ -87,8 +87,6 @@ export type Save = {
   adGiftAt: number;
   /** The guide (the book on the cover) has been opened once: until then the first visit dims the cover round it. */
   bookSeen: boolean;
-  /** The cover's word of Siege Cartoon (shown once) has been seen or put off. */
-  siegeNewsSeen: boolean;
   /** Your id among players, made once: friends find you by it (`bughunter-p-<id>`, `presence` in `net.ts`). */
   netId: string;
   /** The friends you have linked with, to find again without a code. */
@@ -180,7 +178,6 @@ const fresh = (): Save => ({
   arsenal: [],
   adGiftAt: 0,
   bookSeen: false,
-  siegeNewsSeen: false,
   netId: '',
   friends: [],
   dailyAt: 0,
@@ -338,7 +335,7 @@ export const worldWon = (save: Save, n: number) => save.bestByWorld[n]?.time !==
     masteries, achievements, purchases); a mastery (`keepCoins`) keeps the coins too, a reset does not. */
 export function wipeProgress(save: Save, keepCoins = false) {
   const coins = keepCoins ? save.coins : 0;
-  const keep = { name: save.name, skin: save.skin, skins: [...save.skins], retro: save.retro, style: save.style, scene: save.scene, song: save.song, music: save.music, sfx: save.sfx, mode: save.mode, masteries: save.masteries, extraSlot: save.extraSlot, starColor: save.starColor, playTime: save.playTime, dailyAt: save.dailyAt, purchases: [...save.purchases], stats: save.stats, achieved: save.achieved, achNew: save.achNew, bookSeen: save.bookSeen, siegeNewsSeen: save.siegeNewsSeen, netId: save.netId, friends: [...save.friends] };
+  const keep = { name: save.name, skin: save.skin, skins: [...save.skins], retro: save.retro, style: save.style, scene: save.scene, song: save.song, music: save.music, sfx: save.sfx, mode: save.mode, masteries: save.masteries, extraSlot: save.extraSlot, starColor: save.starColor, playTime: save.playTime, dailyAt: save.dailyAt, purchases: [...save.purchases], stats: save.stats, achieved: save.achieved, achNew: save.achNew, bookSeen: save.bookSeen, netId: save.netId, friends: [...save.friends] };
   Object.assign(save, fresh(), keep, { coins });
   // `fresh()` has no `extra`, so the item the charm held would stay worn without being owned.
   delete save.extra;
