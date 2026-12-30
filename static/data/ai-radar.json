@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:10:20.975Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T15:44:05.593Z",
+  "date": "2026-12-30",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Updating Claude’s constitution",
       "source": "Anthropic News",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,108 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "source": "Simon Willison",
+      "date": "2026-12-30",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of th...",
+      "tags": [
+        "Gemini",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    },
+    {
+      "title": "Jarvis",
+      "source": "Simon Willison",
+      "date": "2026-12-30",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generat...",
+      "tags": [
+        "ChatGPT",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "source": "Simon Willison",
+      "date": "2026-12-30",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no ...",
+      "tags": [
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t...",
+      "tags": [
+        "Gemini",
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch...",
+      "tags": [
+        "Models"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in...",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-29",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces...",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-1-1.png"
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "date": "2026-12-29",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through...",
+      "tags": [
+        "Agents",
+        "Dev Tools",
+        "Models"
+      ],
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-21862-figure1.png"
     },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -66,6 +161,17 @@
       "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"
     },
     {
+      "title": "60 of our biggest announcements in 2026",
+      "source": "Google AI Blog",
+      "date": "2026-12-29",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "tags": [
+        "Gemini"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp"
+    },
+    {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "source": "The Verge AI",
       "date": "2026-12-29",
@@ -75,18 +181,6 @@
         "Claude"
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge AI",
-      "date": "2026-12-29",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und...",
-      "tags": [
-        "Claude",
-        "Dev Tools"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -126,17 +220,6 @@
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png"
     },
     {
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-28",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecyc...",
-      "tags": [
-        "Models"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png"
-    },
-    {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "source": "GitHub AI & ML Blog",
       "date": "2026-12-28",
@@ -157,91 +240,6 @@
         "Gemini"
       ],
       "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "source": "Simon Willison",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which suppor...",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
-    },
-    {
-      "title": "Endings and Beginnings",
-      "source": "Simon Willison",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who ha...",
-      "tags": [
-        "Agents",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "source": "Simon Willison",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone...",
-      "tags": [
-        "Agents",
-        "Dev Tools"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
-    },
-    {
-      "title": "Secret scanning adds Anthropic and Baseten detectors",
-      "source": "GitHub Changelog",
-      "date": "2026-12-26",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
-      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
-      "tags": [
-        "Claude"
-      ],
-      "image": "https://blog.github.com/changelog-social/improvements.jpg"
-    },
-    {
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "source": "Simon Willison",
-      "date": "2026-12-26",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are ma...",
-      "tags": [
-        "Claude",
-        "Models"
-      ],
-      "image": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-    },
-    {
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "date": "2026-12-24",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final all...",
-      "tags": [
-        "Agents",
-        "Dev Tools",
-        "Models"
-      ],
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png"
-    },
-    {
-      "title": "Automations cron trigger and more in Copilot for JetBrains",
-      "source": "GitHub Changelog",
-      "date": "2026-12-24",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automation...",
-      "tags": [
-        "MCP",
-        "Copilot",
-        "Automation"
-      ],
-      "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
     }
   ],
   "candidates": [
@@ -254,18 +252,43 @@
           "title": "Updating Claude’s constitution",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Quoting Helen Toner",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "source": "Google AI Blog",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
           "date": "2026-12-29"
         }
       ]
@@ -276,22 +299,72 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
+          "title": "Reuse Layer: What compounds when AI engineers leave the room",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
           "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-29"
         },
         {
-          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-          "date": "2026-12-28"
+          "title": "Datasette video advent calendar retrospective",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "date": "2026-12-29"
         },
         {
-          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-          "date": "2026-12-28"
+          "title": "Endings and Beginnings",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "label": "ChatGPT workflow design",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Datasette video advent calendar retrospective",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -334,56 +407,6 @@
       ]
     },
     {
-      "label": "Gemini multimodal exploration",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "source": "Google DeepMind",
-          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "source": "Ars Technica AI",
-          "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Endings and Beginnings",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "source": "Hugging Face",
-          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
       "label": "GitHub Copilot developer loop",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -405,25 +428,6 @@
           "source": "GitHub Changelog",
           "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
           "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Automations cron trigger and more in Copilot for JetBrains",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "date": "2026-12-17"
         }
       ]
     }

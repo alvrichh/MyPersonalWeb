@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-29
+# Daily AI maintenance report — 2026-12-30
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -17,28 +17,48 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (6 relevant items)
 - MIT Technology Review AI: OK (6 relevant items)
-- The Verge AI: OK (4 relevant items)
+- The Verge AI: OK (5 relevant items)
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-29
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-29
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-29
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-29
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-29
+- **Security** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-29
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-29
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-29
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-30
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **Quoting Helen Toner** — Simon Willison · 2026-12-30
+  https://simonwillison.net/2026/Dec/30/helen-toner/
+- **Jarvis** — Simon Willison · 2026-12-30
+  https://simonwillison.net/2026/Dec/30/jarvis/
+- **Quoting Amos Wenger** — Simon Willison · 2026-12-30
+  https://simonwillison.net/2026/Dec/30/amos-wenger/
+- **Google’s Gemini AI code breach is being investigated by the FBI** — The Verge AI · 2026-12-30
+  https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- **Nvidia funded an explosion of AI companies — now it might leave them hanging** — The Verge AI · 2026-12-30
+  https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+- **The year AI hacked it all** — The Verge AI · 2026-12-30
+  https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+- **Reuse Layer: What compounds when AI engineers leave the room** — AWS Machine Learning · 2026-12-29
+  https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/
+- **No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-29
+  https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/
 - **Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong** — GitHub AI & ML Blog · 2026-12-29
   https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+- **60 of our biggest announcements in 2026** — Google AI Blog · 2026-12-29
+  https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+- **Datasette video advent calendar retrospective** — Simon Willison · 2026-12-29
+  https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
 - **Claude’s office suite is a logical step toward workplace slopification** — The Verge AI · 2026-12-29
   https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
 - **Anthropic removes Claude feature that silently scanned your devices** — The Verge AI · 2026-12-29
@@ -53,8 +73,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/
 - **Re-architecting GitHub’s DNS: Building a simpler, more resilient stack** — GitHub AI & ML Blog · 2026-12-28
   https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
-- **The year AI broke our faith in the written world** — The Verge AI · 2026-12-28
-  https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
 - **Dedicated cryptanalysis safeguards for Gemini** — Google DeepMind · 2026-12-27
   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 - **Publishing Git repos with a static site generator** — Simon Willison · 2026-12-27
@@ -67,36 +85,22 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/
 - **Quoting Sholto Douglas, Anthropic** — Simon Willison · 2026-12-26
   https://simonwillison.net/2026/Dec/26/sholto-douglas/
-- **Pelican brass band Christmas carols** — Simon Willison · 2026-12-25
-  https://simonwillison.net/2026/Dec/25/pelican-brass-band/
-- **How I build and release Datasette plugins (Datasette Advent Day 25)** — Simon Willison · 2026-12-25
-  https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - **Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-24
   https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
 - **Automations cron trigger and more in Copilot for JetBrains** — GitHub Changelog · 2026-12-24
   https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
 - **AI is giving people an extreme case of future shock** — MIT Technology Review AI · 2026-12-24
   https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
-- **Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)** — Simon Willison · 2026-12-24
-  https://simonwillison.net/2026/Dec/24/dbshare-town/
-- **Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul** — The Verge AI · 2026-12-24
-  https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
 - **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts** — Ars Technica AI · 2026-12-23
   https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
 - **How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick** — AWS Machine Learning · 2026-12-23
   https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
 - **Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI** — AWS Machine Learning · 2026-12-23
   https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
-- **Centralize your dashboards in AWS Quick with agentic BI migration** — AWS Machine Learning · 2026-12-23
-  https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/
 - **Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.** — MIT Technology Review AI · 2026-12-23
   https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
 - **A Sonnet for Another Machine** — OpenAI News · 2026-12-23
   https://openai.com/index/surprising-agent-behavior-in-eim1
-- **Datasette Edit (Datasette Advent Day 23)** — Simon Willison · 2026-12-23
-  https://simonwillison.net/2026/Dec/23/datasette-edit/
-- **Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI** — AWS Machine Learning · 2026-12-22
-  https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/
 - **What if your data analytics agent can learn in between requests?** — GitHub AI & ML Blog · 2026-12-22
   https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
 - **Bringing real-time security oversight to AI agents** — Google DeepMind · 2026-12-22
@@ -177,21 +181,17 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 - **Modernizing enterprise infrastructure for AI** — MIT Technology Review AI · 2026-12-16
   https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
-- **Making data security an advantage in the AI era** — MIT Technology Review AI · 2026-12-16
-  https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
-- **Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills** — NVIDIA Developer · 2026-12-16
-  https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
 
