@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2026-12-30
+# Daily AI maintenance report — 2026-12-31
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -21,22 +21,36 @@ This file is generated automatically by the daily maintenance workflow. It updat
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-30
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2026-12-30
+- **Updating Claude’s constitution** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-30
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-30
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2026-12-30
+- **Security** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-30
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-30
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-30
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2026-12-31
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-31
+  https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/
+- **Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-31
+  https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/
+- **Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters** — AWS Machine Learning · 2026-12-30
+  https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
+- **How Senpex built a logistics MCP server on Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-30
+  https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/
+- **Dropbox transforms product launch process with AWS Quick** — AWS Machine Learning · 2026-12-30
+  https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/
+- **From first sign-in to working app: AWS Quick User Group – Bengaluru** — AWS Machine Learning · 2026-12-30
+  https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/
+- **Coding agents, automation, and Git under the hood: Top blog posts of 2026** — GitHub AI & ML Blog · 2026-12-30
+  https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
 - **Quoting Helen Toner** — Simon Willison · 2026-12-30
   https://simonwillison.net/2026/Dec/30/helen-toner/
 - **Jarvis** — Simon Willison · 2026-12-30
@@ -65,12 +79,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
 - **2026 was the year that AI changed security forever** — Ars Technica AI · 2026-12-28
   https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
-- **How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-28
-  https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/
-- **Introducing Amazon Bedrock Managed Agents for OpenAI (preview)** — AWS Machine Learning · 2026-12-28
-  https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/
-- **Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock** — AWS Machine Learning · 2026-12-28
-  https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/
 - **Re-architecting GitHub’s DNS: Building a simpler, more resilient stack** — GitHub AI & ML Blog · 2026-12-28
   https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
 - **Dedicated cryptanalysis safeguards for Gemini** — Google DeepMind · 2026-12-27
@@ -85,18 +93,12 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/
 - **Quoting Sholto Douglas, Anthropic** — Simon Willison · 2026-12-26
   https://simonwillison.net/2026/Dec/26/sholto-douglas/
-- **Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-24
-  https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
 - **Automations cron trigger and more in Copilot for JetBrains** — GitHub Changelog · 2026-12-24
   https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
 - **AI is giving people an extreme case of future shock** — MIT Technology Review AI · 2026-12-24
   https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
 - **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts** — Ars Technica AI · 2026-12-23
   https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
-- **How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick** — AWS Machine Learning · 2026-12-23
-  https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
-- **Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI** — AWS Machine Learning · 2026-12-23
-  https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
 - **Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.** — MIT Technology Review AI · 2026-12-23
   https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
 - **A Sonnet for Another Machine** — OpenAI News · 2026-12-23
@@ -171,8 +173,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/
 - **Sovereignty you can verify: How Microsoft and Intel® build trust into every layer** — Azure Blog · 2026-12-16
   https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/
-- **How to use evals to make GitHub Copilot more effective** — GitHub AI & ML Blog · 2026-12-16
-  https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
 - **Advancing frontier cyber defense with Gemini Titanium** — Google AI Blog · 2026-12-16
   https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** — Google DeepMind · 2026-12-16
@@ -185,13 +185,13 @@ This file is generated automatically by the daily maintenance workflow. It updat
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI developer tooling** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 
 ## AI enrichment
 
