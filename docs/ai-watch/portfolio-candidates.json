@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:56:11.144Z",
+  "generatedAt": "2027-01-01T16:18:31.525Z",
   "candidates": [
     {
       "label": "Claude research and documentation flow",
@@ -10,19 +10,44 @@
           "title": "Updating Claude’s constitution",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "label": "Gemini multimodal exploration",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "Grok 5 and River-1-Base",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
           "date": "2026-12-31"
+        },
+        {
+          "title": "Quoting Helen Toner",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "source": "The Verge AI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -32,47 +57,22 @@
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-          "date": "2026-12-31"
-        },
-        {
           "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
           "date": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "label": "AI automation and workflow design",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
+        },
         {
-          "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+          "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
           "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-          "date": "2026-12-31"
+          "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+          "date": "2026-12-30"
         },
         {
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "source": "GitHub AI & ML Blog",
           "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
           "date": "2026-12-30"
-        },
-        {
-          "title": "Automations cron trigger and more in Copilot for JetBrains",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-          "date": "2026-12-24"
         }
       ]
     },
@@ -88,10 +88,16 @@
           "date": "2026-12-30"
         },
         {
-          "title": "Automations cron trigger and more in Copilot for JetBrains",
-          "source": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-          "date": "2026-12-24"
+          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -121,27 +127,27 @@
       ]
     },
     {
-      "label": "Gemini multimodal exploration",
+      "label": "AI automation and workflow design",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Quoting Helen Toner",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
           "date": "2026-12-30"
         },
         {
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "date": "2026-12-30"
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "date": "2026-12-24"
         },
         {
-          "title": "60 of our biggest announcements in 2026",
-          "source": "Google AI Blog",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "date": "2026-12-29"
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -171,15 +177,27 @@
       ]
     },
     {
-      "label": "AI developer tooling",
+      "label": "GitHub Copilot developer loop",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
       "examples": [
         {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "source": "The Verge AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "date": "2026-12-29"
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "date": "2026-12-21"
         }
       ]
     }
