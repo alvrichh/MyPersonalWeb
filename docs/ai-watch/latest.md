@@ -1,4 +1,4 @@
-# Daily AI maintenance report — 2027-01-01
+# Daily AI maintenance report — 2027-01-02
 
 This file is generated automatically by the daily maintenance workflow. It updates safe research/data files and feeds the AI Radar card inside Portfolio.
 
@@ -17,28 +17,36 @@ This file is generated automatically by the daily maintenance workflow. It updat
 - NVIDIA Developer: OK (8 relevant items)
 - Ars Technica AI: OK (6 relevant items)
 - MIT Technology Review AI: OK (6 relevant items)
-- The Verge AI: OK (5 relevant items)
+- The Verge AI: OK (6 relevant items)
 
 ## Relevant AI updates
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2027-01-01
+- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/joint-statement-cryptography
-- **Updating Claude’s constitution** — Anthropic News · 2027-01-01
+- **Updating Claude’s constitution** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/updating-claudes-constitution
-- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2027-01-01
+- **Advancing the Model Hardware Standard with Arm** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/model-hardware-standard-arm
-- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2027-01-01
+- **Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- **Security** — Anthropic News · 2027-01-01
+- **Security** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/security
-- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2027-01-01
+- **Policy principles for embedding independent evaluators in frontier AI companies** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/policy-principles-embedded-evaluators
-- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2027-01-01
+- **Updating the alignment and AI R&D risk assessments from our August Risk Report** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/risk-report-updates
-- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2027-01-01
+- **Expanding our partnership with GSA to bring Claude to all levels of government** — Anthropic News · 2027-01-02
   https://www.anthropic.com/news/expanding-partnership-gsa
+- **No more trivial problems** — Simon Willison · 2027-01-02
+  https://simonwillison.net/2027/Jan/2/trivial/
+- **Plaud says a hacker may have accessed your private recordings and conversations** — The Verge AI · 2027-01-01
+  https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+- **Anthropic says it ‘unintentionally’ sent chat and location data to a third party** — The Verge AI · 2027-01-01
+  https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
 - **Meet the new tech laws of 2027** — The Verge AI · 2027-01-01
   https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+- **Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data** — Hugging Face · 2026-12-31
+  https://huggingface.co/blog/agentic-resource-discovery
 - **unkernel** — Simon Willison · 2026-12-31
   https://simonwillison.net/2026/Dec/31/unkernel/
 - **Grok 5 and River-1-Base** — Simon Willison · 2026-12-31
@@ -53,8 +61,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/
 - **Coding agents, automation, and Git under the hood: Top blog posts of 2026** — GitHub AI & ML Blog · 2026-12-30
   https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
-- **Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data** — Hugging Face · 2026-12-30
-  https://huggingface.co/blog/agentic-resource-discovery
 - **Quoting Helen Toner** — Simon Willison · 2026-12-30
   https://simonwillison.net/2026/Dec/30/helen-toner/
 - **Jarvis** — Simon Willison · 2026-12-30
@@ -77,8 +83,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 - **Datasette video advent calendar retrospective** — Simon Willison · 2026-12-29
   https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
-- **Claude’s office suite is a logical step toward workplace slopification** — The Verge AI · 2026-12-29
-  https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
 - **2026 was the year that AI changed security forever** — Ars Technica AI · 2026-12-28
   https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
 - **How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore** — AWS Machine Learning · 2026-12-28
@@ -91,8 +95,6 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 - **Publishing Git repos with a static site generator** — Simon Willison · 2026-12-27
   https://simonwillison.net/2026/Dec/27/git-repos-static/
-- **Endings and Beginnings** — Simon Willison · 2026-12-27
-  https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
 - **Secret scanning adds Anthropic and Baseten detectors** — GitHub Changelog · 2026-12-26
   https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/
 - **Automations cron trigger and more in Copilot for JetBrains** — GitHub Changelog · 2026-12-24
@@ -179,16 +181,14 @@ This file is generated automatically by the daily maintenance workflow. It updat
   https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** — Google DeepMind · 2026-12-16
   https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
-- **Advancing frontier cyber defense with Gemini Titanium** — Google DeepMind · 2026-12-16
-  https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 
 ## Portfolio candidates
 
 - **Claude research and documentation flow** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI agents / automation workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
-- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI coding assistant workflows** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **Gemini multimodal exploration** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
+- **MCP / tool-connected assistants** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **AI automation and workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **ChatGPT workflow design** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.
 - **GitHub Copilot developer loop** — Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.

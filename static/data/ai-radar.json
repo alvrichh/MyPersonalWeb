@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:18:31.525Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T15:00:22.693Z",
+  "date": "2027-01-02",
   "mode": "rss-rules-fallback",
   "headline": "AI radar update",
   "insight": "Recent AI, agent and developer-tooling signals collected from official and high-signal feeds.",
@@ -9,7 +9,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "Anthropic News",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to mov...",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "title": "Updating Claude’s constitution",
       "source": "Anthropic News",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "tags": [
@@ -33,7 +33,7 @@
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "source": "Anthropic News",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
@@ -45,13 +45,46 @@
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "source": "Anthropic News",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "summary": "AI update detected from an official or high-signal source.",
       "tags": [
         "Claude"
       ],
       "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge AI",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where...",
+      "tags": [
+        "AI"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "date": "2027-01-01",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a...",
+      "tags": [
+        "Claude"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "AI update detected from an official or high-signal source.",
+      "tags": [
+        "Agents"
+      ],
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
     },
     {
       "title": "unkernel",
@@ -126,17 +159,6 @@
       "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png"
     },
     {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face",
-      "date": "2026-12-30",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "AI update detected from an official or high-signal source.",
-      "tags": [
-        "Agents"
-      ],
-      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
-    },
-    {
       "title": "Quoting Helen Toner",
       "source": "Simon Willison",
       "date": "2026-12-30",
@@ -185,17 +207,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "The year AI hacked it all",
-      "source": "The Verge AI",
-      "date": "2026-12-30",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in...",
-      "tags": [
-        "AI"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Reuse Layer: What compounds when AI engineers leave the room",
       "source": "AWS Machine Learning",
       "date": "2026-12-29",
@@ -228,17 +239,6 @@
         "Gemini"
       ],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "source": "The Verge AI",
-      "date": "2026-12-29",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But...",
-      "tags": [
-        "Claude"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
     }
   ],
   "candidates": [
@@ -251,19 +251,69 @@
           "title": "Updating Claude’s constitution",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
           "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
           "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
           "source": "Anthropic News",
           "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "date": "2027-01-01"
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "label": "AI agents / automation workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "No more trivial problems",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "source": "Hugging Face",
+          "link": "https://huggingface.co/blog/agentic-resource-discovery",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "label": "AI coding assistant workflows",
+      "status": "safe-data-candidate",
+      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
+      "examples": [
+        {
+          "title": "No more trivial problems",
+          "source": "Simon Willison",
+          "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "source": "GitHub AI & ML Blog",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "source": "AWS Machine Learning",
+          "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -293,31 +343,6 @@
       ]
     },
     {
-      "label": "AI agents / automation workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-          "date": "2026-12-30"
-        }
-      ]
-    },
-    {
       "label": "MCP / tool-connected assistants",
       "status": "safe-data-candidate",
       "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
@@ -339,31 +364,6 @@
           "source": "AWS Machine Learning",
           "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
           "date": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "label": "AI coding assistant workflows",
-      "status": "safe-data-candidate",
-      "reason": "Detected in AI/news feeds. Displayed as radar data, not as a personal certification claim.",
-      "examples": [
-        {
-          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "source": "GitHub AI & ML Blog",
-          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-          "source": "AWS Machine Learning",
-          "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Datasette video advent calendar retrospective",
-          "source": "Simon Willison",
-          "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-          "date": "2026-12-29"
         }
       ]
     },
